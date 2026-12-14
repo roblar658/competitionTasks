@@ -1,4 +1,5 @@
 ## FH11
+Benchmark: 0.154 sec (python3)
 
 <img width="347" height="304" alt="image" src="https://github.com/user-attachments/assets/e20c6bda-7c14-4574-bb03-0e25b02c828f" />
 
