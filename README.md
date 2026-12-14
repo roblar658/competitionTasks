@@ -1,8 +1,9 @@
 ## E07
+Benchmark: 0.083 sec (first solution, python3), 0.074 sec (second solution, python3)
 <img width="543" height="162" alt="image" src="https://github.com/user-attachments/assets/09b41585-3c1a-4eb4-a9c4-447527ccddcb" />
 
 ## E10
-Benchmark: 0.093 sec
+Benchmark: 0.093 sec (python3)
 
 <img width="537" height="91" alt="image" src="https://github.com/user-attachments/assets/07c13210-ffee-4870-9a42-12cf8c1210b7" />
 
