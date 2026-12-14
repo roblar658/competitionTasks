@@ -1,3 +1,7 @@
+## XH17
+
+<img width="388" height="196" alt="image" src="https://github.com/user-attachments/assets/745b3f7a-2e75-4708-97d0-2ef765e67e76" />
+
 ## FH11
 Benchmark: 0.018 sec (rust), 0.154 sec (python3), 0.168 sec (first solution, python3+numpy), 0.168 sec (second solution, python3+numpy)
 
