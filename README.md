@@ -1,5 +1,6 @@
 ## E07
 Benchmark: 0.083 sec (first solution, python3), 0.074 sec (second solution, python3)
+
 <img width="543" height="162" alt="image" src="https://github.com/user-attachments/assets/09b41585-3c1a-4eb4-a9c4-447527ccddcb" />
 
 ## E10
