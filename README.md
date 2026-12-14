@@ -3,6 +3,7 @@
 
 ## E10
 Benchmark: 0.093 sec
+
 <img width="537" height="91" alt="image" src="https://github.com/user-attachments/assets/07c13210-ffee-4870-9a42-12cf8c1210b7" />
 
 ## M02
