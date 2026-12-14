@@ -19,7 +19,7 @@ Benchmark: 0.019 sec (c++20), 0.075 sec (python3)
 <img width="547" height="131" alt="image" src="https://github.com/user-attachments/assets/11dbfc62-67da-4350-baaf-a2eefa52d1d6" />
 
 ## M08
-Benchmark:  0.075 sec (python3)
+Benchmark:  0.075 sec (python3),0.180 sec (python3 + numpy)
 
 <img width="422" height="170" alt="image" src="https://github.com/user-attachments/assets/735e7404-897c-4f59-bb07-e914ca9b9222" />
 
