@@ -1,3 +1,7 @@
+## FH11
+
+<img width="347" height="304" alt="image" src="https://github.com/user-attachments/assets/e20c6bda-7c14-4574-bb03-0e25b02c828f" />
+
 ## E07
 Benchmark: 0.083 sec (first solution, python3), 0.074 sec (second solution, python3)
 
