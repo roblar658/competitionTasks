@@ -6,6 +6,7 @@
 
 ## M02
 Benchmark: 0.19 sec (c++20), 0.75 sec (python3)
+
 <img width="547" height="131" alt="image" src="https://github.com/user-attachments/assets/11dbfc62-67da-4350-baaf-a2eefa52d1d6" />
 
 ## V07
