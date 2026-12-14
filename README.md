@@ -1,5 +1,5 @@
 ## FH11
-Benchmark: 0.154 sec (python3), 0.168 sec (first solution, python3+numpy), 0.168 sec (second solution, python3+numpy)
+Benchmark: 0.018 sec (rust), 0.154 sec (python3), 0.168 sec (first solution, python3+numpy), 0.168 sec (second solution, python3+numpy)
 
 <img width="347" height="304" alt="image" src="https://github.com/user-attachments/assets/e20c6bda-7c14-4574-bb03-0e25b02c828f" />
 
