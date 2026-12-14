@@ -5,6 +5,7 @@
 <img width="537" height="91" alt="image" src="https://github.com/user-attachments/assets/07c13210-ffee-4870-9a42-12cf8c1210b7" />
 
 ## M02
+Benchmark: 0.19 sec (c++20), 0.75 sec (python3)
 <img width="547" height="131" alt="image" src="https://github.com/user-attachments/assets/11dbfc62-67da-4350-baaf-a2eefa52d1d6" />
 
 ## V07
