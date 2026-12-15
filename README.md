@@ -1,5 +1,5 @@
 ## V13
-Benchmark: 0.185 sec (python3)
+Benchmark: 0.185 sec (python3),0.028 sec (rust)
 
 <img width="299" height="71" alt="image" src="https://github.com/user-attachments/assets/abdd9a4c-2fba-41c2-9e48-d93fae275b6c" />
 
