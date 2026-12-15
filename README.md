@@ -1,5 +1,5 @@
 ## FH01
-Benchmark: 0.142 sec (python3), 0.170 sec (python3+numpy)
+Benchmark: 0.142 sec (python3), 0.170 sec (python3+numpy), 0.028 sec (rust)
 <img width="444" height="235" alt="image" src="https://github.com/user-attachments/assets/f3a81f52-6f4d-409a-889e-00c52c2c89d1" />
 
 ## XH17
