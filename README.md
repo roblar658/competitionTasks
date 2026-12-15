@@ -1,5 +1,5 @@
 ## XE13
-Benchmark: 0.176 sec (python3)
+Benchmark: 0.176 sec (python3), 0.038 sec (rust)
 
 <img width="290" height="116" alt="image" src="https://github.com/user-attachments/assets/8fd1a22b-a329-4f34-b1c6-e2206c0e8c16" />
 
