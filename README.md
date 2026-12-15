@@ -1,6 +1,6 @@
 ## FH01
 
-<img width="427" height="238" alt="image" src="https://github.com/user-attachments/assets/9bd2ddac-b55e-45b3-bc43-64ca641dd949" />
+<img width="444" height="235" alt="image" src="https://github.com/user-attachments/assets/f3a81f52-6f4d-409a-889e-00c52c2c89d1" />
 
 ## XH17
 
