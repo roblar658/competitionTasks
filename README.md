@@ -1,3 +1,7 @@
+## V20
+0.090 sec (python3),0.175 sec (python3+numpy)
+<img width="288" height="155" alt="image" src="https://github.com/user-attachments/assets/e8494fde-8b9b-4b89-bd13-64bd35a93dd2" />
+
 ## FE05
 Benchmark: 0.079 sec (python3)
 <img width="368" height="133" alt="image" src="https://github.com/user-attachments/assets/d38c4681-26dc-427f-b02c-7cc4a326637f" />
