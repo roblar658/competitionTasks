@@ -1,3 +1,13 @@
+## FH10
+Benchmark: 0.076 sec (python3), 0.017 sec (rust)
+
+<img width="424" height="289" alt="image" src="https://github.com/user-attachments/assets/5de3d3d4-44f6-429b-b69c-7095c9a51058" />
+
+## FH12
+Benchmark: 0.080 sec (python3), 0.018 sec (rust)
+
+<img width="431" height="279" alt="image" src="https://github.com/user-attachments/assets/b54573f8-216f-4a71-99c6-9ea33a5bdfb0" />
+
 ## FH15
 Benchmark: 0.090 sec (python3), 0.175 sec (python3+numpy), 0.017 sec (rust)
 
