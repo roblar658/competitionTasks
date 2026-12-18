@@ -1,3 +1,8 @@
+## FH07
+Benchmark: 0.080 sec (python3), 0.016 sec (rust)
+
+<img width="424" height="173" alt="image" src="https://github.com/user-attachments/assets/30eb0ee7-fc7c-45be-9f6e-67af1d88963a" />
+
 ## FH20
 Benchmark: 0.067 sec (python3), 0.016 sec (rust)
 
