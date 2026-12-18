@@ -1,3 +1,7 @@
+## FH02
+
+<img width="434" height="181" alt="image" src="https://github.com/user-attachments/assets/c07f6b22-b2ef-495a-ade2-1e28327fd783" />
+
 ## FH10
 Benchmark: 0.076 sec (python3), 0.017 sec (rust)
 
