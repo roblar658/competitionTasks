@@ -1,5 +1,5 @@
 ## XH20
-Benchmark:0.071 sec (python3)
+Benchmark:0.071 sec (python3), 0.018 sec (rust)
 
 <img width="346" height="237" alt="image" src="https://github.com/user-attachments/assets/0668af17-7768-4388-95ba-f1db3a955d3e" />
 
