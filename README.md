@@ -1,5 +1,5 @@
 ## FH05
-Benchmark:0.069 sec (python3),
+Benchmark:0.069 sec (python3),0.017 sec (rust)
 
 <img width="338" height="326" alt="image" src="https://github.com/user-attachments/assets/eccd62b0-da51-41b4-90d4-c9b5db479f44" />
 
