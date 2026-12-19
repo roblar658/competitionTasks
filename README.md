@@ -1,3 +1,8 @@
+## XH06
+Benchmark:0.069 sec (python3),0.015 sec (rust)
+
+<img width="335" height="114" alt="image" src="https://github.com/user-attachments/assets/dbe7c7da-aa51-4a73-b72e-f8c48545ca95" />
+
 ## XH08
 Benchmark: 0.068 sec (python3),0.016 sec (rust)
 
