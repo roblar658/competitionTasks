@@ -1,3 +1,8 @@
+## XM08
+Benchmark: 0.071 sec (python3), 0.017 sec (rust)
+
+<img width="339" height="122" alt="image" src="https://github.com/user-attachments/assets/e4e07191-f226-4fca-9700-8415a3d2cb31" />
+
 ## V19
 Benchmark: 0.068 sec (python3), 0.017 sec (rust)
 
