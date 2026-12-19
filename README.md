@@ -1,3 +1,8 @@
+## V19
+Benchmark: 0.068 sec (python3), 0.017 sec (rust)
+
+<img width="388" height="65" alt="image" src="https://github.com/user-attachments/assets/8da566d6-3c0a-44dc-aee2-4a08180dc227" />
+
 ## V12
 Benchmark: 0.08 sec (python3), 0.017 sec (rust)
 
