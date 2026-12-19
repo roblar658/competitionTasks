@@ -1,5 +1,5 @@
 ## XH08
-Benchmark: 0.068 sec (python3)
+Benchmark: 0.068 sec (python3),0.016 sec (rust)
 
 <img width="353" height="287" alt="image" src="https://github.com/user-attachments/assets/b5602ebe-5631-4942-ae5f-446c9713f0f0" />
 
