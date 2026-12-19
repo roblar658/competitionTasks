@@ -3,6 +3,12 @@ Benchmark: 0.138 sec (python3), 0.020 sec (rust)
 
 <img width="434" height="52" alt="image" src="https://github.com/user-attachments/assets/b74834c7-4249-40da-a548-c49e0b831543" />
 
+## V14
+
+Benchmark: 0.069 sec (python3), 0.016 sec (rust)
+
+<img width="422" height="170" alt="image" src="https://github.com/user-attachments/assets/d4ad09ae-db0f-4352-8a99-b590c0ff1103" />
+
 ## FH09
 Benchmark: 0.136 sec (python3), 0.022 sec (rust)
 
