@@ -1,3 +1,8 @@
+## V12
+Benchmark: 0.08 sec (python3)
+
+<img width="383" height="119" alt="image" src="https://github.com/user-attachments/assets/bb0249af-9ce8-4eec-9499-5bada04c7fd0" />
+
 ## XH06
 Benchmark:0.069 sec (python3),0.015 sec (rust)
 
