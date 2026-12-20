@@ -6,7 +6,7 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 - **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 180 problems (**540 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
 - **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
 - **Uncontended final 10× benchmark:** All **360 winning solutions** (180 Python 3 + 180 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
-- **IEEE Technical Papers (FFT Series):** All 18 problems in [`solution/FFT/`](solution/FFT) include a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and engineering/scientific applications.
+- **IEEE Technical Papers (FFT, Fourier & Wavelet Series — 55 Papers):** All problems in [`solution/FFT/`](solution/FFT) (18), [`solution/Fourier/`](solution/Fourier) (18), and [`solution/Wavelet/`](solution/Wavelet) (19) include a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and engineering/scientific applications.
 
 ### Overall Summary
 
@@ -40,9 +40,11 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | [`solution/Transform/`](solution/Transform) | 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
 | [`solution/Wavelet/`](solution/Wavelet) | 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
 
-### IEEE Technical Papers — FFT Series (18 Papers, 2 Pages Each)
+### IEEE Technical Papers (55 Papers, 2 Pages Each)
 
-*Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications for every problem in [`solution/FFT/`](solution/FFT).*
+*Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications.*
+
+#### FFT Series (18 Papers — [`solution/FFT/`](solution/FFT))
 
 | Code | Difficulty | Topic | IEEE Paper (2 pp.) |
 | :--- | :--- | :--- | :--- |
@@ -64,6 +66,53 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | **FH17** | Hard | Big Integer Multiplication (Up to 40,000 Digits) via FFT/NTT | [FH17_IEEE.pdf](solution/FFT/FH17_IEEE.pdf) |
 | **FH19** | Hard | Online Convolution via CDQ Divide-and-Conquer + NTT | [FH19_IEEE.pdf](solution/FFT/FH19_IEEE.pdf) |
 | **XH18** | Hard | Polynomial Division and Remainder Modulo 998244353 via NTT | [XH18_IEEE.pdf](solution/FFT/XH18_IEEE.pdf) |
+
+#### Fourier Series (18 Papers — [`solution/Fourier/`](solution/Fourier))
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **FE01** | Easy | DC Component, Total Energy, and Parseval AC Energy | [FE01_IEEE.pdf](solution/Fourier/FE01_IEEE.pdf) |
+| **FE05** | Easy | Nyquist Frequency and Exact Folding (Aliasing) | [FE05_IEEE.pdf](solution/Fourier/FE05_IEEE.pdf) |
+| **FE11** | Easy | Hermitian Symmetry for Real DFT Spectra | [FE11_IEEE.pdf](solution/Fourier/FE11_IEEE.pdf) |
+| **FE14** | Easy | Dominant Frequency Bin via DFT | [FE14_IEEE.pdf](solution/Fourier/FE14_IEEE.pdf) |
+| **FE18** | Easy | Goertzel Detector for a Single Frequency | [FE18_IEEE.pdf](solution/Fourier/FE18_IEEE.pdf) |
+| **XE17** | Easy | Exact Spectral Centroid (Reduced Fraction) | [XE17_IEEE.pdf](solution/Fourier/XE17_IEEE.pdf) |
+| **FM03** | Medium | Hann Window and Peak-to-Sidelobe Ratio (PSLR) | [FM03_IEEE.pdf](solution/Fourier/FM03_IEEE.pdf) |
+| **FM09** | Medium | Short-Time Fourier Transform (STFT) Spectrogram Tracking | [FM09_IEEE.pdf](solution/Fourier/FM09_IEEE.pdf) |
+| **FM12** | Medium | Ideal FFT Bandpass Filter on an Integer Signal | [FM12_IEEE.pdf](solution/Fourier/FM12_IEEE.pdf) |
+| **FM16** | Medium | Fundamental Period (Pitch) via FFT Autocorrelation | [FM16_IEEE.pdf](solution/Fourier/FM16_IEEE.pdf) |
+| **FM20** | Medium | Orthonormal 1D DCT-II — Top-K Frequency Indices | [FM20_IEEE.pdf](solution/Fourier/FM20_IEEE.pdf) |
+| **XM17** | Medium | Orthonormal 1D DST-II — Top-K Frequency Indices | [XM17_IEEE.pdf](solution/Fourier/XM17_IEEE.pdf) |
+| **FH01** | Hard | Bluestein's Arbitrary-Length FFT (Chirp Z-Transform) | [FH01_IEEE.pdf](solution/Fourier/FH01_IEEE.pdf) |
+| **FH02** | Hard | 2D FFT Circular Image Shift (Image Registration) | [FH02_IEEE.pdf](solution/Fourier/FH02_IEEE.pdf) |
+| **FH07** | Hard | Exact Spectral Circular Deconvolution via FFT | [FH07_IEEE.pdf](solution/Fourier/FH07_IEEE.pdf) |
+| **FH11** | Hard | Blockwise 8 × 8 2D DCT-II and Zigzag AC Energy | [FH11_IEEE.pdf](solution/Fourier/FH11_IEEE.pdf) |
+| **FH15** | Hard | Echo Detection via Real Power Cepstrum | [FH15_IEEE.pdf](solution/Fourier/FH15_IEEE.pdf) |
+| **XH17** | Hard | Sub-Sample Circular Time Delay via Fourier Phase (0.01 Precision) | [XH17_IEEE.pdf](solution/Fourier/XH17_IEEE.pdf) |
+
+#### Wavelet Series (19 Papers — [`solution/Wavelet/`](solution/Wavelet))
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **FE03** | Easy | 1-Level Lossless Integer Haar S-Transform | [FE03_IEEE.pdf](solution/Wavelet/FE03_IEEE.pdf) |
+| **FE07** | Easy | Multi-Level Integer Haar S-Transform | [FE07_IEEE.pdf](solution/Wavelet/FE07_IEEE.pdf) |
+| **FE13** | Easy | 1-Level Lossless Le Gall 5/3 Integer Lifting | [FE13_IEEE.pdf](solution/Wavelet/FE13_IEEE.pdf) |
+| **FE15** | Easy | 1-Level 2D Integer Haar S-Transform | [FE15_IEEE.pdf](solution/Wavelet/FE15_IEEE.pdf) |
+| **FE19** | Easy | Edge and Step Detector with Haar Details | [FE19_IEEE.pdf](solution/Wavelet/FE19_IEEE.pdf) |
+| **XE19** | Easy | Wavelet Detail Sparsity Across Multiple Thresholds | [XE19_IEEE.pdf](solution/Wavelet/XE19_IEEE.pdf) |
+| **FM07** | Medium | Multi-Level Orthogonal Daubechies-4 (db2) Periodic DWT | [FM07_IEEE.pdf](solution/Wavelet/FM07_IEEE.pdf) |
+| **FM10** | Medium | Multi-Level Mallat 2D Integer Haar DWT | [FM10_IEEE.pdf](solution/Wavelet/FM10_IEEE.pdf) |
+| **FM11** | Medium | Inverse Multi-Level Mallat 2D Integer Haar DWT | [FM11_IEEE.pdf](solution/Wavelet/FM11_IEEE.pdf) |
+| **FM15** | Medium | Top-K Haar Coefficients and Exact Squared Reconstruction Error | [FM15_IEEE.pdf](solution/Wavelet/FM15_IEEE.pdf) |
+| **FM19** | Medium | Multi-Scale Energy Concentration in DWT | [FM19_IEEE.pdf](solution/Wavelet/FM19_IEEE.pdf) |
+| **M15** | Medium | 1D Integer Haar Wavelet Lifting | [M15_IEEE.pdf](solution/Wavelet/M15_IEEE.pdf) |
+| **XM19** | Medium | Multi-Level Orthogonal Coiflet-1 (coif1) Periodic DWT | [XM19_IEEE.pdf](solution/Wavelet/XM19_IEEE.pdf) |
+| **FH03** | Hard | 1D Haar Wavelet Packet Best-Basis (Coifman-Wickerhauser DP) | [FH03_IEEE.pdf](solution/Wavelet/FH03_IEEE.pdf) |
+| **FH06** | Hard | 2D Separable Orthogonal Daubechies-4 (db2) Periodic DWT | [FH06_IEEE.pdf](solution/Wavelet/FH06_IEEE.pdf) |
+| **FH08** | Hard | 2D Haar Bitplane Coding Under a Bit Budget (SPIHT/EZW Simulation) | [FH08_IEEE.pdf](solution/Wavelet/FH08_IEEE.pdf) |
+| **FH13** | Hard | Continuous Morlet Wavelet Scalogram (CWT via FFT) | [FH13_IEEE.pdf](solution/Wavelet/FH13_IEEE.pdf) |
+| **FH18** | Hard | Multi-Level Periodic Daubechies-6 (db3) DWT | [FH18_IEEE.pdf](solution/Wavelet/FH18_IEEE.pdf) |
+| **XH19** | Hard | 2D Separable Orthogonal Daubechies-6 (db3) Periodic DWT | [XH19_IEEE.pdf](solution/Wavelet/XH19_IEEE.pdf) |
 
 ### Complete Runtime Table — All 180 Problems (10× Benchmark, in seconds)
 
@@ -154,24 +203,24 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | FFT | **FH17** | Hard | Big Integer Multiplication (Up to 40,000 Digits) via FFT/NTT | `0.0540` | `0.0196` | `2.7×` | `0.714` | `0.245` | [PY](solution/FFT/FH17_solution.py) · [RS](solution/FFT/FH17_solution.rs) · [IEEE](solution/FFT/FH17_IEEE.pdf) |
 | FFT | **FH19** | Hard | Online Convolution via CDQ Divide-and-Conquer + NTT | `0.2017` | `0.0175` | `11.5×` | `1.125` | `0.226` | [PY](solution/FFT/FH19_solution.py) · [RS](solution/FFT/FH19_solution.rs) · [IEEE](solution/FFT/FH19_IEEE.pdf) |
 | FFT | **XH18** | Hard | Polynomial Division and Remainder Modulo 998244353 via NTT | `0.1467` | `0.0107` | `13.6×` | `0.752` | `0.116` | [PY](solution/FFT/XH18_solution.py) · [RS](solution/FFT/XH18_solution.rs) · [IEEE](solution/FFT/XH18_IEEE.pdf) |
-| Fourier | **FE01** | Easy | DC Component, Total Energy, and Parseval AC Energy | `0.0432` | `0.0149` | `2.9×` | `0.619` | `0.213` | [PY](solution/Fourier/FE01_solution.py) · [RS](solution/Fourier/FE01_solution.rs) |
-| Fourier | **FE05** | Easy | Nyquist Frequency and Exact Folding (Aliasing) | `0.0446` | `0.0165` | `2.7×` | `0.593` | `0.220` | [PY](solution/Fourier/FE05_solution.py) · [RS](solution/Fourier/FE05_solution.rs) |
-| Fourier | **FE11** | Easy | Hermitian Symmetry for Real DFT Spectra | `0.0367` | `0.0152` | `2.4×` | `0.555` | `0.213` | [PY](solution/Fourier/FE11_solution.py) · [RS](solution/Fourier/FE11_solution.rs) |
-| Fourier | **FE14** | Easy | Dominant Frequency Bin via DFT | `0.0450` | `0.0147` | `3.1×` | `0.608` | `0.216` | [PY](solution/Fourier/FE14_solution.py) · [RS](solution/Fourier/FE14_solution.rs) |
-| Fourier | **FE18** | Easy | Goertzel Detector for a Single Frequency | `0.0366` | `0.0155` | `2.4×` | `0.545` | `0.213` | [PY](solution/Fourier/FE18_solution.py) · [RS](solution/Fourier/FE18_solution.rs) |
-| Fourier | **XE17** | Easy | Exact Spectral Centroid (Reduced Fraction) | `0.0408` | `0.0149` | `2.7×` | `0.571` | `0.205` | [PY](solution/Fourier/XE17_solution.py) · [RS](solution/Fourier/XE17_solution.rs) |
-| Fourier | **FM03** | Medium | Hann Window and Peak-to-Sidelobe Ratio (PSLR) | `0.0483` | `0.0160` | `3.0×` | `0.618` | `0.211` | [PY](solution/Fourier/FM03_solution.py) · [RS](solution/Fourier/FM03_solution.rs) |
-| Fourier | **FM09** | Medium | Short-Time Fourier Transform (STFT) Spectrogram Tracking | `0.0515` | `0.0163` | `3.2×` | `0.631` | `0.221` | [PY](solution/Fourier/FM09_solution.py) · [RS](solution/Fourier/FM09_solution.rs) |
-| Fourier | **FM12** | Medium | Ideal FFT Bandpass Filter on an Integer Signal | `0.0520` | `0.0156` | `3.3×` | `0.691` | `0.217` | [PY](solution/Fourier/FM12_solution.py) · [RS](solution/Fourier/FM12_solution.rs) |
-| Fourier | **FM16** | Medium | Fundamental Period (Pitch) via FFT Autocorrelation | `0.0917` | `0.0159` | `5.8×` | `0.669` | `0.221` | [PY](solution/Fourier/FM16_solution.py) · [RS](solution/Fourier/FM16_solution.rs) |
-| Fourier | **FM20** | Medium | Orthonormal 1D DCT-II — Top-K Frequency Indices | `0.0490` | `0.0169` | `2.9×` | `0.652` | `0.223` | [PY](solution/Fourier/FM20_solution.py) · [RS](solution/Fourier/FM20_solution.rs) |
-| Fourier | **XM17** | Medium | Orthonormal 1D DST-II — Top-K Frequency Indices | `0.0304` | `0.0154` | `2.0×` | `0.438` | `0.206` | [PY](solution/Fourier/XM17_solution.py) · [RS](solution/Fourier/XM17_solution.rs) |
-| Fourier | **FH01** | Hard | Bluestein's Arbitrary-Length FFT (Chirp Z-Transform) | `0.1310` | `0.0186` | `7.0×` | `0.776` | `0.232` | [PY](solution/Fourier/FH01_solution.py) · [RS](solution/Fourier/FH01_solution.rs) |
-| Fourier | **FH02** | Hard | 2D FFT Circular Image Shift (Image Registration) | `0.0666` | `0.0166` | `4.0×` | `0.644` | `0.217` | [PY](solution/Fourier/FH02_solution.py) · [RS](solution/Fourier/FH02_solution.rs) |
-| Fourier | **FH07** | Hard | Exact Spectral Circular Deconvolution via FFT | `0.0480` | `0.0159` | `3.0×` | `0.608` | `0.212` | [PY](solution/Fourier/FH07_solution.py) · [RS](solution/Fourier/FH07_solution.rs) |
-| Fourier | **FH11** | Hard | Blockwise 8 x 8 2D DCT-II and Zigzag AC Energy | `0.0462` | `0.0152` | `3.0×` | `0.606` | `0.214` | [PY](solution/Fourier/FH11_solution.py) · [RS](solution/Fourier/FH11_solution.rs) |
-| Fourier | **FH15** | Hard | Echo Detection via Real Power Cepstrum | `0.0456` | `0.0152` | `3.0×` | `0.634` | `0.216` | [PY](solution/Fourier/FH15_solution.py) · [RS](solution/Fourier/FH15_solution.rs) |
-| Fourier | **XH17** | Hard | Sub-Sample Circular Time Delay via Fourier Phase (0.01 Precision) | `0.0346` | `0.0073` | `4.8×` | `0.459` | `0.106` | [PY](solution/Fourier/XH17_solution.py) · [RS](solution/Fourier/XH17_solution.rs) |
+| Fourier | **FE01** | Easy | DC Component, Total Energy, and Parseval AC Energy | `0.0432` | `0.0149` | `2.9×` | `0.619` | `0.213` | [PY](solution/Fourier/FE01_solution.py) · [RS](solution/Fourier/FE01_solution.rs) · [IEEE](solution/Fourier/FE01_IEEE.pdf) |
+| Fourier | **FE05** | Easy | Nyquist Frequency and Exact Folding (Aliasing) | `0.0446` | `0.0165` | `2.7×` | `0.593` | `0.220` | [PY](solution/Fourier/FE05_solution.py) · [RS](solution/Fourier/FE05_solution.rs) · [IEEE](solution/Fourier/FE05_IEEE.pdf) |
+| Fourier | **FE11** | Easy | Hermitian Symmetry for Real DFT Spectra | `0.0367` | `0.0152` | `2.4×` | `0.555` | `0.213` | [PY](solution/Fourier/FE11_solution.py) · [RS](solution/Fourier/FE11_solution.rs) · [IEEE](solution/Fourier/FE11_IEEE.pdf) |
+| Fourier | **FE14** | Easy | Dominant Frequency Bin via DFT | `0.0450` | `0.0147` | `3.1×` | `0.608` | `0.216` | [PY](solution/Fourier/FE14_solution.py) · [RS](solution/Fourier/FE14_solution.rs) · [IEEE](solution/Fourier/FE14_IEEE.pdf) |
+| Fourier | **FE18** | Easy | Goertzel Detector for a Single Frequency | `0.0366` | `0.0155` | `2.4×` | `0.545` | `0.213` | [PY](solution/Fourier/FE18_solution.py) · [RS](solution/Fourier/FE18_solution.rs) · [IEEE](solution/Fourier/FE18_IEEE.pdf) |
+| Fourier | **XE17** | Easy | Exact Spectral Centroid (Reduced Fraction) | `0.0408` | `0.0149` | `2.7×` | `0.571` | `0.205` | [PY](solution/Fourier/XE17_solution.py) · [RS](solution/Fourier/XE17_solution.rs) · [IEEE](solution/Fourier/XE17_IEEE.pdf) |
+| Fourier | **FM03** | Medium | Hann Window and Peak-to-Sidelobe Ratio (PSLR) | `0.0483` | `0.0160` | `3.0×` | `0.618` | `0.211` | [PY](solution/Fourier/FM03_solution.py) · [RS](solution/Fourier/FM03_solution.rs) · [IEEE](solution/Fourier/FM03_IEEE.pdf) |
+| Fourier | **FM09** | Medium | Short-Time Fourier Transform (STFT) Spectrogram Tracking | `0.0515` | `0.0163` | `3.2×` | `0.631` | `0.221` | [PY](solution/Fourier/FM09_solution.py) · [RS](solution/Fourier/FM09_solution.rs) · [IEEE](solution/Fourier/FM09_IEEE.pdf) |
+| Fourier | **FM12** | Medium | Ideal FFT Bandpass Filter on an Integer Signal | `0.0520` | `0.0156` | `3.3×` | `0.691` | `0.217` | [PY](solution/Fourier/FM12_solution.py) · [RS](solution/Fourier/FM12_solution.rs) · [IEEE](solution/Fourier/FM12_IEEE.pdf) |
+| Fourier | **FM16** | Medium | Fundamental Period (Pitch) via FFT Autocorrelation | `0.0917` | `0.0159` | `5.8×` | `0.669` | `0.221` | [PY](solution/Fourier/FM16_solution.py) · [RS](solution/Fourier/FM16_solution.rs) · [IEEE](solution/Fourier/FM16_IEEE.pdf) |
+| Fourier | **FM20** | Medium | Orthonormal 1D DCT-II — Top-K Frequency Indices | `0.0490` | `0.0169` | `2.9×` | `0.652` | `0.223` | [PY](solution/Fourier/FM20_solution.py) · [RS](solution/Fourier/FM20_solution.rs) · [IEEE](solution/Fourier/FM20_IEEE.pdf) |
+| Fourier | **XM17** | Medium | Orthonormal 1D DST-II — Top-K Frequency Indices | `0.0304` | `0.0154` | `2.0×` | `0.438` | `0.206` | [PY](solution/Fourier/XM17_solution.py) · [RS](solution/Fourier/XM17_solution.rs) · [IEEE](solution/Fourier/XM17_IEEE.pdf) |
+| Fourier | **FH01** | Hard | Bluestein's Arbitrary-Length FFT (Chirp Z-Transform) | `0.1310` | `0.0186` | `7.0×` | `0.776` | `0.232` | [PY](solution/Fourier/FH01_solution.py) · [RS](solution/Fourier/FH01_solution.rs) · [IEEE](solution/Fourier/FH01_IEEE.pdf) |
+| Fourier | **FH02** | Hard | 2D FFT Circular Image Shift (Image Registration) | `0.0666` | `0.0166` | `4.0×` | `0.644` | `0.217` | [PY](solution/Fourier/FH02_solution.py) · [RS](solution/Fourier/FH02_solution.rs) · [IEEE](solution/Fourier/FH02_IEEE.pdf) |
+| Fourier | **FH07** | Hard | Exact Spectral Circular Deconvolution via FFT | `0.0480` | `0.0159` | `3.0×` | `0.608` | `0.212` | [PY](solution/Fourier/FH07_solution.py) · [RS](solution/Fourier/FH07_solution.rs) · [IEEE](solution/Fourier/FH07_IEEE.pdf) |
+| Fourier | **FH11** | Hard | Blockwise 8 x 8 2D DCT-II and Zigzag AC Energy | `0.0462` | `0.0152` | `3.0×` | `0.606` | `0.214` | [PY](solution/Fourier/FH11_solution.py) · [RS](solution/Fourier/FH11_solution.rs) · [IEEE](solution/Fourier/FH11_IEEE.pdf) |
+| Fourier | **FH15** | Hard | Echo Detection via Real Power Cepstrum | `0.0456` | `0.0152` | `3.0×` | `0.634` | `0.216` | [PY](solution/Fourier/FH15_solution.py) · [RS](solution/Fourier/FH15_solution.rs) · [IEEE](solution/Fourier/FH15_IEEE.pdf) |
+| Fourier | **XH17** | Hard | Sub-Sample Circular Time Delay via Fourier Phase (0.01 Precision) | `0.0346` | `0.0073` | `4.8×` | `0.459` | `0.106` | [PY](solution/Fourier/XH17_solution.py) · [RS](solution/Fourier/XH17_solution.rs) · [IEEE](solution/Fourier/XH17_IEEE.pdf) |
 | Huffman | **XE09** | Easy | Encoding and Bit Counting with a Given Prefix Codebook | `0.0432` | `0.0154` | `2.8×` | `0.619` | `0.220` | [PY](solution/Huffman/XE09_solution.py) · [RS](solution/Huffman/XE09_solution.rs) |
 | Huffman | **XE10** | Easy | Prefix-Free Validator for Binary Codebooks | `0.0421` | `0.0181` | `2.3×` | `0.562` | `0.220` | [PY](solution/Huffman/XE10_solution.py) · [RS](solution/Huffman/XE10_solution.rs) |
 | Huffman | **M01** | Medium | Optimal Huffman Total Bit Length | `0.0976` | `0.0188` | `5.2×` | `0.758` | `0.225` | [PY](solution/Huffman/M01_solution.py) · [RS](solution/Huffman/M01_solution.rs) |
@@ -230,25 +279,25 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | Transform | **XM16** | Medium | Bzip2 Bijective Zero-Run Coding (RUNA / RUNB) | `0.0274` | `0.0217` | `1.3×` | `0.406` | `0.234` | [PY](solution/Transform/XM16_solution.py) · [RS](solution/Transform/XM16_solution.rs) |
 | Transform | **V07** | Hard | Fenwick-Accelerated Move-To-Front for Large Alphabets | `0.3075` | `0.0207` | `14.9×` | `1.592` | `0.242` | [PY](solution/Transform/V07_solution.py) · [RS](solution/Transform/V07_solution.rs) |
 | Transform | **XH16** | Hard | Sequency-Ordered (Paley-Gray) Walsh-Hadamard Transform | `0.0381` | `0.0068` | `5.6×` | `0.462` | `0.103` | [PY](solution/Transform/XH16_solution.py) · [RS](solution/Transform/XH16_solution.rs) |
-| Wavelet | **FE03** | Easy | 1-Level Lossless Integer Haar S-Transform | `0.0571` | `0.0146` | `3.9×` | `0.631` | `0.207` | [PY](solution/Wavelet/FE03_solution.py) · [RS](solution/Wavelet/FE03_solution.rs) |
-| Wavelet | **FE07** | Easy | Multi-Level Integer Haar S-Transform | `0.0544` | `0.0168` | `3.2×` | `0.583` | `0.223` | [PY](solution/Wavelet/FE07_solution.py) · [RS](solution/Wavelet/FE07_solution.rs) |
-| Wavelet | **FE13** | Easy | 1-Level Lossless Le Gall 5/3 Integer Lifting | `0.0435` | `0.0168` | `2.6×` | `0.579` | `0.211` | [PY](solution/Wavelet/FE13_solution.py) · [RS](solution/Wavelet/FE13_solution.rs) |
-| Wavelet | **FE15** | Easy | 1-Level 2D Integer Haar S-Transform | `0.0453` | `0.0170` | `2.7×` | `0.619` | `0.219` | [PY](solution/Wavelet/FE15_solution.py) · [RS](solution/Wavelet/FE15_solution.rs) |
-| Wavelet | **FE19** | Easy | Edge and Step Detector with Haar Details | `0.0380` | `0.0168` | `2.3×` | `0.561` | `0.214` | [PY](solution/Wavelet/FE19_solution.py) · [RS](solution/Wavelet/FE19_solution.rs) |
-| Wavelet | **XE19** | Easy | Wavelet Detail Sparsity Across Multiple Thresholds | `0.0534` | `0.0201` | `2.7×` | `0.608` | `0.232` | [PY](solution/Wavelet/XE19_solution.py) · [RS](solution/Wavelet/XE19_solution.rs) |
-| Wavelet | **FM07** | Medium | Multi-Level Orthogonal Daubechies-4 (db2) Periodic DWT | `0.0472` | `0.0170` | `2.8×` | `0.618` | `0.212` | [PY](solution/Wavelet/FM07_solution.py) · [RS](solution/Wavelet/FM07_solution.rs) |
-| Wavelet | **FM10** | Medium | Multi-Level Mallat 2D Integer Haar DWT | `0.0534` | `0.0161` | `3.3×` | `0.636` | `0.216` | [PY](solution/Wavelet/FM10_solution.py) · [RS](solution/Wavelet/FM10_solution.rs) |
-| Wavelet | **FM11** | Medium | Inverse Multi-Level Mallat 2D Integer Haar DWT | `0.0559` | `0.0164` | `3.4×` | `0.615` | `0.209` | [PY](solution/Wavelet/FM11_solution.py) · [RS](solution/Wavelet/FM11_solution.rs) |
-| Wavelet | **FM15** | Medium | Top-K Haar Coefficients and Exact Squared Reconstruction Error | `0.0529` | `0.0152` | `3.5×` | `0.637` | `0.218` | [PY](solution/Wavelet/FM15_solution.py) · [RS](solution/Wavelet/FM15_solution.rs) |
-| Wavelet | **FM19** | Medium | Multi-Scale Energy Concentration in DWT | `0.0422` | `0.0155` | `2.7×` | `0.575` | `0.209` | [PY](solution/Wavelet/FM19_solution.py) · [RS](solution/Wavelet/FM19_solution.rs) |
-| Wavelet | **M15** | Medium | 1D Integer Haar Wavelet Lifting | `0.0593` | `0.0153` | `3.9×` | `0.617` | `0.191` | [PY](solution/Wavelet/M15_solution.py) · [RS](solution/Wavelet/M15_solution.rs) |
-| Wavelet | **XM19** | Medium | Multi-Level Orthogonal Coiflet-1 (coif1) Periodic DWT | `0.0272` | `0.0144` | `1.9×` | `0.399` | `0.209` | [PY](solution/Wavelet/XM19_solution.py) · [RS](solution/Wavelet/XM19_solution.rs) |
-| Wavelet | **FH03** | Hard | 1D Haar Wavelet Packet Best-Basis (Coifman-Wickerhauser DP) | `0.0441` | `0.0157` | `2.8×` | `0.592` | `0.215` | [PY](solution/Wavelet/FH03_solution.py) · [RS](solution/Wavelet/FH03_solution.rs) |
-| Wavelet | **FH06** | Hard | 2D Separable Orthogonal Daubechies-4 (db2) Periodic DWT | `0.0414` | `0.0170` | `2.4×` | `0.574` | `0.221` | [PY](solution/Wavelet/FH06_solution.py) · [RS](solution/Wavelet/FH06_solution.rs) |
-| Wavelet | **FH08** | Hard | 2D Haar Bitplane Coding Under a Bit Budget (SPIHT/EZW Simulation) | `0.0488` | `0.0149` | `3.3×` | `0.618` | `0.212` | [PY](solution/Wavelet/FH08_solution.py) · [RS](solution/Wavelet/FH08_solution.rs) |
-| Wavelet | **FH13** | Hard | Continuous Morlet Wavelet Scalogram (CWT via FFT) | `0.0813` | `0.0129` | `6.3×` | `0.718` | `0.188` | [PY](solution/Wavelet/FH13_solution.py) · [RS](solution/Wavelet/FH13_solution.rs) |
-| Wavelet | **FH18** | Hard | Multi-Level Periodic Daubechies-6 (db3) DWT | `0.0414` | `0.0162` | `2.6×` | `0.582` | `0.224` | [PY](solution/Wavelet/FH18_solution.py) · [RS](solution/Wavelet/FH18_solution.rs) |
-| Wavelet | **XH19** | Hard | 2D Separable Orthogonal Daubechies-6 (db3) Periodic DWT | `0.0325` | `0.0097` | `3.3×` | `0.426` | `0.122` | [PY](solution/Wavelet/XH19_solution.py) · [RS](solution/Wavelet/XH19_solution.rs) |
+| Wavelet | **FE03** | Easy | 1-Level Lossless Integer Haar S-Transform | `0.0571` | `0.0146` | `3.9×` | `0.631` | `0.207` | [PY](solution/Wavelet/FE03_solution.py) · [RS](solution/Wavelet/FE03_solution.rs) · [IEEE](solution/Wavelet/FE03_IEEE.pdf) |
+| Wavelet | **FE07** | Easy | Multi-Level Integer Haar S-Transform | `0.0544` | `0.0168` | `3.2×` | `0.583` | `0.223` | [PY](solution/Wavelet/FE07_solution.py) · [RS](solution/Wavelet/FE07_solution.rs) · [IEEE](solution/Wavelet/FE07_IEEE.pdf) |
+| Wavelet | **FE13** | Easy | 1-Level Lossless Le Gall 5/3 Integer Lifting | `0.0435` | `0.0168` | `2.6×` | `0.579` | `0.211` | [PY](solution/Wavelet/FE13_solution.py) · [RS](solution/Wavelet/FE13_solution.rs) · [IEEE](solution/Wavelet/FE13_IEEE.pdf) |
+| Wavelet | **FE15** | Easy | 1-Level 2D Integer Haar S-Transform | `0.0453` | `0.0170` | `2.7×` | `0.619` | `0.219` | [PY](solution/Wavelet/FE15_solution.py) · [RS](solution/Wavelet/FE15_solution.rs) · [IEEE](solution/Wavelet/FE15_IEEE.pdf) |
+| Wavelet | **FE19** | Easy | Edge and Step Detector with Haar Details | `0.0380` | `0.0168` | `2.3×` | `0.561` | `0.214` | [PY](solution/Wavelet/FE19_solution.py) · [RS](solution/Wavelet/FE19_solution.rs) · [IEEE](solution/Wavelet/FE19_IEEE.pdf) |
+| Wavelet | **XE19** | Easy | Wavelet Detail Sparsity Across Multiple Thresholds | `0.0534` | `0.0201` | `2.7×` | `0.608` | `0.232` | [PY](solution/Wavelet/XE19_solution.py) · [RS](solution/Wavelet/XE19_solution.rs) · [IEEE](solution/Wavelet/XE19_IEEE.pdf) |
+| Wavelet | **FM07** | Medium | Multi-Level Orthogonal Daubechies-4 (db2) Periodic DWT | `0.0472` | `0.0170` | `2.8×` | `0.618` | `0.212` | [PY](solution/Wavelet/FM07_solution.py) · [RS](solution/Wavelet/FM07_solution.rs) · [IEEE](solution/Wavelet/FM07_IEEE.pdf) |
+| Wavelet | **FM10** | Medium | Multi-Level Mallat 2D Integer Haar DWT | `0.0534` | `0.0161` | `3.3×` | `0.636` | `0.216` | [PY](solution/Wavelet/FM10_solution.py) · [RS](solution/Wavelet/FM10_solution.rs) · [IEEE](solution/Wavelet/FM10_IEEE.pdf) |
+| Wavelet | **FM11** | Medium | Inverse Multi-Level Mallat 2D Integer Haar DWT | `0.0559` | `0.0164` | `3.4×` | `0.615` | `0.209` | [PY](solution/Wavelet/FM11_solution.py) · [RS](solution/Wavelet/FM11_solution.rs) · [IEEE](solution/Wavelet/FM11_IEEE.pdf) |
+| Wavelet | **FM15** | Medium | Top-K Haar Coefficients and Exact Squared Reconstruction Error | `0.0529` | `0.0152` | `3.5×` | `0.637` | `0.218` | [PY](solution/Wavelet/FM15_solution.py) · [RS](solution/Wavelet/FM15_solution.rs) · [IEEE](solution/Wavelet/FM15_IEEE.pdf) |
+| Wavelet | **FM19** | Medium | Multi-Scale Energy Concentration in DWT | `0.0422` | `0.0155` | `2.7×` | `0.575` | `0.209` | [PY](solution/Wavelet/FM19_solution.py) · [RS](solution/Wavelet/FM19_solution.rs) · [IEEE](solution/Wavelet/FM19_IEEE.pdf) |
+| Wavelet | **M15** | Medium | 1D Integer Haar Wavelet Lifting | `0.0593` | `0.0153` | `3.9×` | `0.617` | `0.191` | [PY](solution/Wavelet/M15_solution.py) · [RS](solution/Wavelet/M15_solution.rs) · [IEEE](solution/Wavelet/M15_IEEE.pdf) |
+| Wavelet | **XM19** | Medium | Multi-Level Orthogonal Coiflet-1 (coif1) Periodic DWT | `0.0272` | `0.0144` | `1.9×` | `0.399` | `0.209` | [PY](solution/Wavelet/XM19_solution.py) · [RS](solution/Wavelet/XM19_solution.rs) · [IEEE](solution/Wavelet/XM19_IEEE.pdf) |
+| Wavelet | **FH03** | Hard | 1D Haar Wavelet Packet Best-Basis (Coifman-Wickerhauser DP) | `0.0441` | `0.0157` | `2.8×` | `0.592` | `0.215` | [PY](solution/Wavelet/FH03_solution.py) · [RS](solution/Wavelet/FH03_solution.rs) · [IEEE](solution/Wavelet/FH03_IEEE.pdf) |
+| Wavelet | **FH06** | Hard | 2D Separable Orthogonal Daubechies-4 (db2) Periodic DWT | `0.0414` | `0.0170` | `2.4×` | `0.574` | `0.221` | [PY](solution/Wavelet/FH06_solution.py) · [RS](solution/Wavelet/FH06_solution.rs) · [IEEE](solution/Wavelet/FH06_IEEE.pdf) |
+| Wavelet | **FH08** | Hard | 2D Haar Bitplane Coding Under a Bit Budget (SPIHT/EZW Simulation) | `0.0488` | `0.0149` | `3.3×` | `0.618` | `0.212` | [PY](solution/Wavelet/FH08_solution.py) · [RS](solution/Wavelet/FH08_solution.rs) · [IEEE](solution/Wavelet/FH08_IEEE.pdf) |
+| Wavelet | **FH13** | Hard | Continuous Morlet Wavelet Scalogram (CWT via FFT) | `0.0813` | `0.0129` | `6.3×` | `0.718` | `0.188` | [PY](solution/Wavelet/FH13_solution.py) · [RS](solution/Wavelet/FH13_solution.rs) · [IEEE](solution/Wavelet/FH13_IEEE.pdf) |
+| Wavelet | **FH18** | Hard | Multi-Level Periodic Daubechies-6 (db3) DWT | `0.0414` | `0.0162` | `2.6×` | `0.582` | `0.224` | [PY](solution/Wavelet/FH18_solution.py) · [RS](solution/Wavelet/FH18_solution.rs) · [IEEE](solution/Wavelet/FH18_IEEE.pdf) |
+| Wavelet | **XH19** | Hard | 2D Separable Orthogonal Daubechies-6 (db3) Periodic DWT | `0.0325` | `0.0097` | `3.3×` | `0.426` | `0.122` | [PY](solution/Wavelet/XH19_solution.py) · [RS](solution/Wavelet/XH19_solution.rs) · [IEEE](solution/Wavelet/XH19_IEEE.pdf) |
 
 ---
 
