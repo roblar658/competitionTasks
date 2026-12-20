@@ -1,3 +1,233 @@
+# LocalJudge — All 180 Solutions (Python 3 & Rust)
+
+Complete, verified solutions for all **180 competitive programming problems** (2,880 test cases, 16 tests per problem) from [LocalJudge](https://github.com/roblar658/localJudge), organized by category inside [`solution/`](solution/).
+
+### Methodology
+- **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 180 problems (**540 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
+- **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
+- **Uncontended final 10× benchmark:** All **360 winning solutions** (180 Python 3 + 180 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
+
+### Overall Summary
+
+| Metric | Python 3 | Rust (`rustc -O`) | Rust Speedup |
+| :--- | ---: | ---: | ---: |
+| **Problems solved (16/16 AC)** | 180 / 180 | 180 / 180 | — |
+| **Median peak test time** | `0.0462 s` | `0.0161 s` | `2.93×` |
+| **Mean peak test time** | `0.0610 s` | `0.0168 s` | `3.57×` |
+| **Sum of peak test times (180 problems)** | `10.974 s` | `3.030 s` | `3.62×` |
+| **Sum of all 2,880 tests (total time)** | `113.993 s` | `38.884 s` | `2.93×` |
+
+### Summary by Category (`solution/<Category>/`)
+
+| Category Folder | Problems | Avg Python 3 Peak (s) | Avg Rust Peak (s) | Avg Speedup |
+| :--- | :---: | ---: | ---: | ---: |
+| [`solution/ANS/`](solution/ANS) | 6 | `0.0438 s` | `0.0160 s` | `2.73×` |
+| [`solution/Arithmetic/`](solution/Arithmetic) | 6 | `0.0723 s` | `0.0168 s` | `4.30×` |
+| [`solution/BWT/`](solution/BWT) | 8 | `0.0637 s` | `0.0191 s` | `3.34×` |
+| [`solution/Bit_Coding/`](solution/Bit_Coding) | 13 | `0.0546 s` | `0.0189 s` | `2.88×` |
+| [`solution/DWT/`](solution/DWT) | 18 | `0.0495 s` | `0.0152 s` | `3.25×` |
+| [`solution/Dictionary/`](solution/Dictionary) | 9 | `0.0813 s` | `0.0180 s` | `4.52×` |
+| [`solution/Entropy/`](solution/Entropy) | 7 | `0.0437 s` | `0.0168 s` | `2.60×` |
+| [`solution/FFT/`](solution/FFT) | 18 | `0.1014 s` | `0.0178 s` | `5.70×` |
+| [`solution/Fourier/`](solution/Fourier) | 18 | `0.0523 s` | `0.0154 s` | `3.40×` |
+| [`solution/Huffman/`](solution/Huffman) | 10 | `0.0485 s` | `0.0168 s` | `2.88×` |
+| [`solution/Image/`](solution/Image) | 10 | `0.0478 s` | `0.0172 s` | `2.79×` |
+| [`solution/LZ/`](solution/LZ) | 7 | `0.0814 s` | `0.0223 s` | `3.65×` |
+| [`solution/Optimal_Parsing/`](solution/Optimal_Parsing) | 9 | `0.0644 s` | `0.0161 s` | `4.00×` |
+| [`solution/Prediction/`](solution/Prediction) | 7 | `0.0532 s` | `0.0165 s` | `3.21×` |
+| [`solution/RLE/`](solution/RLE) | 8 | `0.0490 s` | `0.0140 s` | `3.49×` |
+| [`solution/Transform/`](solution/Transform) | 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
+| [`solution/Wavelet/`](solution/Wavelet) | 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
+
+### Complete Runtime Table — All 180 Problems (10× Benchmark, in seconds)
+
+| Category | Code | Difficulty | Problem | Python 3 Peak (s) | Rust Peak (s) | Speedup | Python 3 Total 16t (s) | Rust Total 16t (s) | Solutions |
+| :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| ANS | **XE01** | Easy | rANS State Encoding (Without Renormalization) | `0.0510` | `0.0158` | `3.2×` | `0.627` | `0.217` | [PY](solution/ANS/XE01_solution.py) · [RS](solution/ANS/XE01_solution.rs) |
+| ANS | **XE02** | Easy | rANS State Decoding (LIFO Without Renormalization) | `0.0386` | `0.0166` | `2.3×` | `0.559` | `0.212` | [PY](solution/ANS/XE02_solution.py) · [RS](solution/ANS/XE02_solution.rs) |
+| ANS | **XM01** | Medium | tANS (FSE) Table Spread and Bitstream Encoding | `0.0374` | `0.0169` | `2.2×` | `0.555` | `0.228` | [PY](solution/ANS/XM01_solution.py) · [RS](solution/ANS/XM01_solution.rs) |
+| ANS | **V08** | Hard | Streaming rANS Encoding (Asymmetric Numeral Systems) | `0.0579` | `0.0158` | `3.7×` | `0.645` | `0.206` | [PY](solution/ANS/V08_solution.py) · [RS](solution/ANS/V08_solution.rs) |
+| ANS | **V09** | Hard | Streaming rANS Decoding in O(N) | `0.0496` | `0.0138` | `3.6×` | `0.633` | `0.191` | [PY](solution/ANS/V09_solution.py) · [RS](solution/ANS/V09_solution.rs) |
+| ANS | **XH01** | Hard | 4-Way Parallel (SIMD-Interleaved) Streaming rANS Coding | `0.0279` | `0.0174` | `1.6×` | `0.402` | `0.230` | [PY](solution/ANS/XH01_solution.py) · [RS](solution/ANS/XH01_solution.rs) |
+| Arithmetic | **XE03** | Easy | Exact Rational Interval in Arithmetic Coding | `0.0390` | `0.0154` | `2.5×` | `0.556` | `0.216` | [PY](solution/Arithmetic/XE03_solution.py) · [RS](solution/Arithmetic/XE03_solution.rs) |
+| Arithmetic | **XE04** | Easy | Frequency Table Normalization for Arithmetic Coding | `0.0369` | `0.0166` | `2.2×` | `0.551` | `0.223` | [PY](solution/Arithmetic/XE04_solution.py) · [RS](solution/Arithmetic/XE04_solution.rs) |
+| Arithmetic | **XM02** | Medium | Adaptive Order-0 32-Bit Arithmetic Coding | `0.0631` | `0.0148` | `4.3×` | `0.635` | `0.218` | [PY](solution/Arithmetic/XM02_solution.py) · [RS](solution/Arithmetic/XM02_solution.rs) |
+| Arithmetic | **V05** | Hard | 32-Bit Integer Arithmetic Coding (E1/E2/E3) | `0.0971` | `0.0179` | `5.4×` | `0.817` | `0.221` | [PY](solution/Arithmetic/V05_solution.py) · [RS](solution/Arithmetic/V05_solution.rs) |
+| Arithmetic | **V06** | Hard | Decoding 32-Bit Arithmetic Coding | `0.1700` | `0.0166` | `10.2×` | `0.817` | `0.221` | [PY](solution/Arithmetic/V06_solution.py) · [RS](solution/Arithmetic/V06_solution.rs) |
+| Arithmetic | **XH02** | Hard | Context-Adaptive Binary Arithmetic Coding (Order-K CABAC Core) | `0.0275` | `0.0196` | `1.4×` | `0.408` | `0.258` | [PY](solution/Arithmetic/XH02_solution.py) · [RS](solution/Arithmetic/XH02_solution.rs) |
+| BWT | **XE05** | Easy | Cyclic BWT Matrix for Short Strings | `0.0426` | `0.0168` | `2.5×` | `0.566` | `0.214` | [PY](solution/BWT/XE05_solution.py) · [RS](solution/BWT/XE05_solution.rs) |
+| BWT | **XE06** | Easy | First Column (F) and LF Pointer Table | `0.0390` | `0.0149` | `2.6×` | `0.570` | `0.208` | [PY](solution/BWT/XE06_solution.py) · [RS](solution/BWT/XE06_solution.rs) |
+| BWT | **M11** | Medium | Burrows-Wheeler Transform (BWT) | `0.0437` | `0.0187` | `2.3×` | `0.578` | `0.213` | [PY](solution/BWT/M11_solution.py) · [RS](solution/BWT/M11_solution.rs) |
+| BWT | **M12** | Medium | Inverse BWT via LF-Mapping | `0.0754` | `0.0192` | `3.9×` | `0.643` | `0.234` | [PY](solution/BWT/M12_solution.py) · [RS](solution/BWT/M12_solution.rs) |
+| BWT | **XM03** | Medium | Bijective BWT (Duval Lyndon Factorization) | `0.0404` | `0.0164` | `2.5×` | `0.562` | `0.215` | [PY](solution/BWT/XM03_solution.py) · [RS](solution/BWT/XM03_solution.rs) |
+| BWT | **V03** | Hard | Fast BWT with Suffix Array — O(N log N) | `0.1610` | `0.0223` | `7.2×` | `1.134` | `0.244` | [PY](solution/BWT/V03_solution.py) · [RS](solution/BWT/V03_solution.rs) |
+| BWT | **V04** | Hard | FM-Index: Searching Directly in BWT-Compressed Text | `0.0722` | `0.0164` | `4.4×` | `0.734` | `0.219` | [PY](solution/BWT/V04_solution.py) · [RS](solution/BWT/V04_solution.rs) |
+| BWT | **XH03** | Hard | Pattern Matching Directly on RLE-Compressed BWT (RLBWT / FM-Index) | `0.0356` | `0.0278` | `1.3×` | `0.449` | `0.285` | [PY](solution/BWT/XH03_solution.py) · [RS](solution/BWT/XH03_solution.rs) |
+| Bit Coding | **E05** | Easy | ZigZag Encoding to Unsigned Integers | `0.0815` | `0.0262` | `3.1×` | `0.659` | `0.238` | [PY](solution/Bit_Coding/E05_solution.py) · [RS](solution/Bit_Coding/E05_solution.rs) |
+| Bit Coding | **E06** | Easy | ZigZag Decoding Back to Signed Integers | `0.0949` | `0.0268` | `3.5×` | `0.766` | `0.252` | [PY](solution/Bit_Coding/E06_solution.py) · [RS](solution/Bit_Coding/E06_solution.rs) |
+| Bit Coding | **E07** | Easy | Unary Coding of Small Values | `0.0480` | `0.0155` | `3.1×` | `0.639` | `0.215` | [PY](solution/Bit_Coding/E07_solution.py) · [RS](solution/Bit_Coding/E07_solution.rs) |
+| Bit Coding | **E08** | Easy | Elias Gamma Encoding | `0.0446` | `0.0167` | `2.7×` | `0.598` | `0.217` | [PY](solution/Bit_Coding/E08_solution.py) · [RS](solution/Bit_Coding/E08_solution.rs) |
+| Bit Coding | **E09** | Easy | Elias Gamma Decoding | `0.0425` | `0.0158` | `2.7×` | `0.585` | `0.221` | [PY](solution/Bit_Coding/E09_solution.py) · [RS](solution/Bit_Coding/E09_solution.rs) |
+| Bit Coding | **E10** | Easy | Variable-Length Byte Encoding (LEB128) | `0.0683` | `0.0163` | `4.2×` | `0.627` | `0.213` | [PY](solution/Bit_Coding/E10_solution.py) · [RS](solution/Bit_Coding/E10_solution.rs) |
+| Bit Coding | **E11** | Easy | Decoding an LEB128 Stream | `0.0728` | `0.0250` | `2.9×` | `0.717` | `0.223` | [PY](solution/Bit_Coding/E11_solution.py) · [RS](solution/Bit_Coding/E11_solution.rs) |
+| Bit Coding | **E14** | Easy | Fixed-Width Bit Packing | `0.0541` | `0.0177` | `3.1×` | `0.631` | `0.230` | [PY](solution/Bit_Coding/E14_solution.py) · [RS](solution/Bit_Coding/E14_solution.rs) |
+| Bit Coding | **M04** | Medium | Elias Delta Coding for Large Integers | `0.0434` | `0.0154` | `2.8×` | `0.594` | `0.220` | [PY](solution/Bit_Coding/M04_solution.py) · [RS](solution/Bit_Coding/M04_solution.rs) |
+| Bit Coding | **M05** | Medium | Optimal Golomb-Rice Parameter | `0.0504` | `0.0163` | `3.1×` | `0.648` | `0.219` | [PY](solution/Bit_Coding/M05_solution.py) · [RS](solution/Bit_Coding/M05_solution.rs) |
+| Bit Coding | **XM05** | Medium | Fibonacci Coding and Decoding (Zeckendorf) | `0.0420` | `0.0153` | `2.7×` | `0.580` | `0.208` | [PY](solution/Bit_Coding/XM05_solution.py) · [RS](solution/Bit_Coding/XM05_solution.rs) |
+| Bit Coding | **XH05** | Hard | Elias-Fano Compressed Monotone Integer Sequence (Access & NextGEQ) | `0.0373` | `0.0206` | `1.8×` | `0.429` | `0.269` | [PY](solution/Bit_Coding/XH05_solution.py) · [RS](solution/Bit_Coding/XH05_solution.rs) |
+| Bit Coding | **XH06** | Hard | Optimal Prefix Code with Unequal Bit Costs (Golin-Rote DP) | `0.0296` | `0.0184` | `1.6×` | `0.444` | `0.253` | [PY](solution/Bit_Coding/XH06_solution.py) · [RS](solution/Bit_Coding/XH06_solution.rs) |
+| DWT | **FE04** | Easy | Inverse 1-Level Integer Haar DWT | `0.0450` | `0.0158` | `2.9×` | `0.609` | `0.208` | [PY](solution/DWT/FE04_solution.py) · [RS](solution/DWT/FE04_solution.rs) |
+| DWT | **FE08** | Easy | Hard and Soft Wavelet Thresholding (Denoising) | `0.0454` | `0.0149` | `3.0×` | `0.576` | `0.214` | [PY](solution/DWT/FE08_solution.py) · [RS](solution/DWT/FE08_solution.rs) |
+| DWT | **FE12** | Easy | Dyadic Subband Energy in a DWT Tree | `0.0487` | `0.0140` | `3.5×` | `0.623` | `0.210` | [PY](solution/DWT/FE12_solution.py) · [RS](solution/DWT/FE12_solution.rs) |
+| DWT | **FE17** | Easy | Zero-Tree Detector in 1D DWT | `0.0376` | `0.0144` | `2.6×` | `0.555` | `0.206` | [PY](solution/DWT/FE17_solution.py) · [RS](solution/DWT/FE17_solution.rs) |
+| DWT | **FE20** | Easy | Inverse 1-Level Le Gall 5/3 Integer Lifting | `0.0468` | `0.0160` | `2.9×` | `0.582` | `0.214` | [PY](solution/DWT/FE20_solution.py) · [RS](solution/DWT/FE20_solution.rs) |
+| DWT | **XE20** | Easy | DWT Pyramid Dimensions for Arbitrary 2D Images | `0.0481` | `0.0180` | `2.7×` | `0.575` | `0.239` | [PY](solution/DWT/XE20_solution.py) · [RS](solution/DWT/XE20_solution.rs) |
+| DWT | **FM04** | Medium | Multi-Level Lossless Le Gall 5/3 Integer DWT (Including Odd Lengths) | `0.0459` | `0.0162` | `2.8×` | `0.622` | `0.223` | [PY](solution/DWT/FM04_solution.py) · [RS](solution/DWT/FM04_solution.rs) |
+| DWT | **FM05** | Medium | Inverse Multi-Level Lossless Le Gall 5/3 Integer DWT | `0.0497` | `0.0149` | `3.3×` | `0.652` | `0.200` | [PY](solution/DWT/FM05_solution.py) · [RS](solution/DWT/FM05_solution.rs) |
+| DWT | **FM13** | Medium | Stationary Wavelet Transform (SWT / À Trous Shift-Invariant Haar) | `0.0447` | `0.0174` | `2.6×` | `0.599` | `0.216` | [PY](solution/DWT/FM13_solution.py) · [RS](solution/DWT/FM13_solution.rs) |
+| DWT | **FM17** | Medium | 2D Lossless Le Gall 5/3 Integer DWT (1 Level) | `0.0462` | `0.0158` | `2.9×` | `0.634` | `0.222` | [PY](solution/DWT/FM17_solution.py) · [RS](solution/DWT/FM17_solution.rs) |
+| DWT | **FM18** | Medium | Inverse 2D Lossless Le Gall 5/3 Integer DWT (1 Level) | `0.0485` | `0.0151` | `3.2×` | `0.611` | `0.217` | [PY](solution/DWT/FM18_solution.py) · [RS](solution/DWT/FM18_solution.rs) |
+| DWT | **XM20** | Medium | Quantized Dead-Zone 1D Le Gall 5/3 DWT and Reconstruction Error (SSE) | `0.0351` | `0.0158` | `2.2×` | `0.437` | `0.212` | [PY](solution/DWT/XM20_solution.py) · [RS](solution/DWT/XM20_solution.rs) |
+| DWT | **FH05** | Hard | Exact Q16 Fixed-Point CDF 9/7 4-Step Lifting (JPEG 2000) | `0.0524` | `0.0155` | `3.4×` | `0.580` | `0.218` | [PY](solution/DWT/FH05_solution.py) · [RS](solution/DWT/FH05_solution.rs) |
+| DWT | **FH10** | Hard | Arbitrary-Size (R x C) Multi-Level 2D Le Gall 5/3 DWT | `0.0474` | `0.0162` | `2.9×` | `0.609` | `0.218` | [PY](solution/DWT/FH10_solution.py) · [RS](solution/DWT/FH10_solution.rs) |
+| DWT | **FH12** | Hard | Inverse Arbitrary-Size (R x C) Multi-Level 2D Le Gall 5/3 DWT | `0.0538` | `0.0136` | `3.9×` | `0.659` | `0.194` | [PY](solution/DWT/FH12_solution.py) · [RS](solution/DWT/FH12_solution.rs) |
+| DWT | **FH16** | Hard | Optimal Bit Allocation for DWT Subbands (Rate-Distortion DP) | `0.1227` | `0.0168` | `7.3×` | `0.783` | `0.219` | [PY](solution/DWT/FH16_solution.py) · [RS](solution/DWT/FH16_solution.rs) |
+| DWT | **FH20** | Hard | 2D Haar Quadtree Wavelet Packet Best-Basis DP | `0.0409` | `0.0170` | `2.4×` | `0.571` | `0.221` | [PY](solution/DWT/FH20_solution.py) · [RS](solution/DWT/FH20_solution.rs) |
+| DWT | **XH20** | Hard | 100% Lossless Q16 Fixed-Point CDF 9/7 Lifting (Forward and Inverse) | `0.0322` | `0.0071` | `4.6×` | `0.444` | `0.105` | [PY](solution/DWT/XH20_solution.py) · [RS](solution/DWT/XH20_solution.rs) |
+| Dictionary | **E16** | Easy | First Step of Byte Pair Encoding (BPE) | `0.0551` | `0.0154` | `3.6×` | `0.637` | `0.205` | [PY](solution/Dictionary/E16_solution.py) · [RS](solution/Dictionary/E16_solution.rs) |
+| Dictionary | **XE14** | Easy | Greedy Longest-Match Dictionary Tokenization | `0.0379` | `0.0153` | `2.5×` | `0.548` | `0.208` | [PY](solution/Dictionary/XE14_solution.py) · [RS](solution/Dictionary/XE14_solution.rs) |
+| Dictionary | **M06** | Medium | LZW Dictionary Compression | `0.0432` | `0.0158` | `2.7×` | `0.608` | `0.222` | [PY](solution/Dictionary/M06_solution.py) · [RS](solution/Dictionary/M06_solution.rs) |
+| Dictionary | **M07** | Medium | LZW Decoding with the KwKwK Edge Case | `0.0441` | `0.0125` | `3.5×` | `0.578` | `0.187` | [PY](solution/Dictionary/M07_solution.py) · [RS](solution/Dictionary/M07_solution.rs) |
+| Dictionary | **M10** | Medium | LZ78 Dictionary Compression | `0.0548` | `0.0161` | `3.4×` | `0.601` | `0.232` | [PY](solution/Dictionary/M10_solution.py) · [RS](solution/Dictionary/M10_solution.rs) |
+| Dictionary | **XM12** | Medium | LZ78 Decoding to Original Text | `0.0425` | `0.0139` | `3.1×` | `0.559` | `0.203` | [PY](solution/Dictionary/XM12_solution.py) · [RS](solution/Dictionary/XM12_solution.rs) |
+| Dictionary | **V11** | Hard | Multi-Round Byte Pair Encoding (BPE) in O((N+K) log N) | `0.1326` | `0.0289` | `4.6×` | `0.886` | `0.268` | [PY](solution/Dictionary/V11_solution.py) · [RS](solution/Dictionary/V11_solution.rs) |
+| Dictionary | **V17** | Hard | Random Access in a Grammar-Compressed String (SLP) | `0.2759` | `0.0270` | `10.2×` | `1.332` | `0.264` | [PY](solution/Dictionary/V17_solution.py) · [RS](solution/Dictionary/V17_solution.rs) |
+| Dictionary | **XH11** | Hard | Re-Pair Grammar Compression (Recursive Pairing) | `0.0454` | `0.0168` | `2.7×` | `0.538` | `0.240` | [PY](solution/Dictionary/XH11_solution.py) · [RS](solution/Dictionary/XH11_solution.rs) |
+| Entropy | **E19** | Easy | Compression Ratio and Savings | `0.0764` | `0.0192` | `4.0×` | `0.654` | `0.218` | [PY](solution/Entropy/E19_solution.py) · [RS](solution/Entropy/E19_solution.rs) |
+| Entropy | **XE08** | Easy | Exact Integer Information Cost (Ceiling Bit Length) | `0.0406` | `0.0157` | `2.6×` | `0.569` | `0.215` | [PY](solution/Entropy/XE08_solution.py) · [RS](solution/Entropy/XE08_solution.rs) |
+| Entropy | **M18** | Medium | Shannon Entropy and Theoretical Lower Bound | `0.0415` | `0.0168` | `2.5×` | `0.564` | `0.224` | [PY](solution/Entropy/M18_solution.py) · [RS](solution/Entropy/M18_solution.rs) |
+| Entropy | **XM06** | Medium | Conditional Order-1 Markov Entropy (Millibits) | `0.0412` | `0.0152` | `2.7×` | `0.607` | `0.205` | [PY](solution/Entropy/XM06_solution.py) · [RS](solution/Entropy/XM06_solution.rs) |
+| Entropy | **XM07** | Medium | Kullback-Leibler Divergence (Codebook Penalty in Millibits) | `0.0347` | `0.0145` | `2.4×` | `0.538` | `0.204` | [PY](solution/Entropy/XM07_solution.py) · [RS](solution/Entropy/XM07_solution.rs) |
+| Entropy | **V16** | Hard | PPM-C Order-K Context Model with Exclusion | `0.0448` | `0.0166` | `2.7×` | `0.621` | `0.223` | [PY](solution/Entropy/V16_solution.py) · [RS](solution/Entropy/V16_solution.rs) |
+| Entropy | **XH07** | Hard | Context Tree Weighting (CTW) Exact Code Length | `0.0266` | `0.0199` | `1.3×` | `0.405` | `0.276` | [PY](solution/Entropy/XH07_solution.py) · [RS](solution/Entropy/XH07_solution.rs) |
+| FFT | **FE02** | Easy | Bit-Reversal Permutation for Radix-2 FFT | `0.0463` | `0.0159` | `2.9×` | `0.576` | `0.209` | [PY](solution/FFT/FE02_solution.py) · [RS](solution/FFT/FE02_solution.rs) |
+| FFT | **FE06** | Easy | Minimal Power-of-Two Zero-Padding for Linear Convolution | `0.0433` | `0.0171` | `2.5×` | `0.583` | `0.224` | [PY](solution/FFT/FE06_solution.py) · [RS](solution/FFT/FE06_solution.rs) |
+| FFT | **FE09** | Easy | Direct Linear FIR Convolution | `0.0391` | `0.0159` | `2.5×` | `0.570` | `0.223` | [PY](solution/FFT/FE09_solution.py) · [RS](solution/FFT/FE09_solution.rs) |
+| FFT | **FE10** | Easy | Radix-2 FFT Butterfly Stage Scheduler | `0.0428` | `0.0148` | `2.9×` | `0.567` | `0.201` | [PY](solution/FFT/FE10_solution.py) · [RS](solution/FFT/FE10_solution.rs) |
+| FFT | **FE16** | Easy | Circular Time Shift and Autocorrelation | `0.0469` | `0.0151` | `3.1×` | `0.619` | `0.210` | [PY](solution/FFT/FE16_solution.py) · [RS](solution/FFT/FE16_solution.rs) |
+| FFT | **XE18** | Easy | Pointwise Complex Spectrum Multiplication (Integer) | `0.0388` | `0.0159` | `2.4×` | `0.575` | `0.219` | [PY](solution/FFT/XE18_solution.py) · [RS](solution/FFT/XE18_solution.rs) |
+| FFT | **FM01** | Medium | Fast Polynomial Multiplication via FFT/NTT | `0.0923` | `0.0211` | `4.4×` | `0.704` | `0.232` | [PY](solution/FFT/FM01_solution.py) · [RS](solution/FFT/FM01_solution.rs) |
+| FFT | **FM02** | Medium | Number Theoretic Transform (NTT & INTT) Modulo 998244353 | `0.1222` | `0.0175` | `7.0×` | `0.755` | `0.228` | [PY](solution/FFT/FM02_solution.py) · [RS](solution/FFT/FM02_solution.rs) |
+| FFT | **FM06** | Medium | Fast Circular Cross-Correlation (Time Delay via FFT) | `0.0972` | `0.0148` | `6.6×` | `0.690` | `0.212` | [PY](solution/FFT/FM06_solution.py) · [RS](solution/FFT/FM06_solution.rs) |
+| FFT | **FM08** | Medium | Fast Walsh-Hadamard Transform (FWHT) for XOR Convolution | `0.1461` | `0.0164` | `8.9×` | `0.910` | `0.210` | [PY](solution/FFT/FM08_solution.py) · [RS](solution/FFT/FM08_solution.rs) |
+| FFT | **FM14** | Medium | Wildcard (?) String Matching via FFT/NTT | `0.0442` | `0.0153` | `2.9×` | `0.610` | `0.207` | [PY](solution/FFT/FM14_solution.py) · [RS](solution/FFT/FM14_solution.rs) |
+| FFT | **XM18** | Medium | Circular Convolution Modulo 998244353 via NTT | `0.1673` | `0.0200` | `8.4×` | `0.661` | `0.230` | [PY](solution/FFT/XM18_solution.py) · [RS](solution/FFT/XM18_solution.rs) |
+| FFT | **FH04** | Hard | Polynomial Inverse Modulo x^N via Newton-Raphson + NTT | `0.1726` | `0.0195` | `8.8×` | `0.983` | `0.229` | [PY](solution/FFT/FH04_solution.py) · [RS](solution/FFT/FH04_solution.rs) |
+| FFT | **FH09** | Hard | Circular DNA Alignment (Maximum Matches via 4 FFTs/NTTs) | `0.1240` | `0.0208` | `6.0×` | `0.958` | `0.232` | [PY](solution/FFT/FH09_solution.py) · [RS](solution/FFT/FH09_solution.rs) |
+| FFT | **FH14** | Hard | Subset Convolution via Ranked Zeta/Möbius Transform | `0.1997` | `0.0323` | `6.2×` | `2.704` | `0.227` | [PY](solution/FFT/FH14_solution.py) · [RS](solution/FFT/FH14_solution.rs) |
+| FFT | **FH17** | Hard | Big Integer Multiplication (Up to 40,000 Digits) via FFT/NTT | `0.0540` | `0.0196` | `2.7×` | `0.714` | `0.245` | [PY](solution/FFT/FH17_solution.py) · [RS](solution/FFT/FH17_solution.rs) |
+| FFT | **FH19** | Hard | Online Convolution via CDQ Divide-and-Conquer + NTT | `0.2017` | `0.0175` | `11.5×` | `1.125` | `0.226` | [PY](solution/FFT/FH19_solution.py) · [RS](solution/FFT/FH19_solution.rs) |
+| FFT | **XH18** | Hard | Polynomial Division and Remainder Modulo 998244353 via NTT | `0.1467` | `0.0107` | `13.6×` | `0.752` | `0.116` | [PY](solution/FFT/XH18_solution.py) · [RS](solution/FFT/XH18_solution.rs) |
+| Fourier | **FE01** | Easy | DC Component, Total Energy, and Parseval AC Energy | `0.0432` | `0.0149` | `2.9×` | `0.619` | `0.213` | [PY](solution/Fourier/FE01_solution.py) · [RS](solution/Fourier/FE01_solution.rs) |
+| Fourier | **FE05** | Easy | Nyquist Frequency and Exact Folding (Aliasing) | `0.0446` | `0.0165` | `2.7×` | `0.593` | `0.220` | [PY](solution/Fourier/FE05_solution.py) · [RS](solution/Fourier/FE05_solution.rs) |
+| Fourier | **FE11** | Easy | Hermitian Symmetry for Real DFT Spectra | `0.0367` | `0.0152` | `2.4×` | `0.555` | `0.213` | [PY](solution/Fourier/FE11_solution.py) · [RS](solution/Fourier/FE11_solution.rs) |
+| Fourier | **FE14** | Easy | Dominant Frequency Bin via DFT | `0.0450` | `0.0147` | `3.1×` | `0.608` | `0.216` | [PY](solution/Fourier/FE14_solution.py) · [RS](solution/Fourier/FE14_solution.rs) |
+| Fourier | **FE18** | Easy | Goertzel Detector for a Single Frequency | `0.0366` | `0.0155` | `2.4×` | `0.545` | `0.213` | [PY](solution/Fourier/FE18_solution.py) · [RS](solution/Fourier/FE18_solution.rs) |
+| Fourier | **XE17** | Easy | Exact Spectral Centroid (Reduced Fraction) | `0.0408` | `0.0149` | `2.7×` | `0.571` | `0.205` | [PY](solution/Fourier/XE17_solution.py) · [RS](solution/Fourier/XE17_solution.rs) |
+| Fourier | **FM03** | Medium | Hann Window and Peak-to-Sidelobe Ratio (PSLR) | `0.0483` | `0.0160` | `3.0×` | `0.618` | `0.211` | [PY](solution/Fourier/FM03_solution.py) · [RS](solution/Fourier/FM03_solution.rs) |
+| Fourier | **FM09** | Medium | Short-Time Fourier Transform (STFT) Spectrogram Tracking | `0.0515` | `0.0163` | `3.2×` | `0.631` | `0.221` | [PY](solution/Fourier/FM09_solution.py) · [RS](solution/Fourier/FM09_solution.rs) |
+| Fourier | **FM12** | Medium | Ideal FFT Bandpass Filter on an Integer Signal | `0.0520` | `0.0156` | `3.3×` | `0.691` | `0.217` | [PY](solution/Fourier/FM12_solution.py) · [RS](solution/Fourier/FM12_solution.rs) |
+| Fourier | **FM16** | Medium | Fundamental Period (Pitch) via FFT Autocorrelation | `0.0917` | `0.0159` | `5.8×` | `0.669` | `0.221` | [PY](solution/Fourier/FM16_solution.py) · [RS](solution/Fourier/FM16_solution.rs) |
+| Fourier | **FM20** | Medium | Orthonormal 1D DCT-II — Top-K Frequency Indices | `0.0490` | `0.0169` | `2.9×` | `0.652` | `0.223` | [PY](solution/Fourier/FM20_solution.py) · [RS](solution/Fourier/FM20_solution.rs) |
+| Fourier | **XM17** | Medium | Orthonormal 1D DST-II — Top-K Frequency Indices | `0.0304` | `0.0154` | `2.0×` | `0.438` | `0.206` | [PY](solution/Fourier/XM17_solution.py) · [RS](solution/Fourier/XM17_solution.rs) |
+| Fourier | **FH01** | Hard | Bluestein's Arbitrary-Length FFT (Chirp Z-Transform) | `0.1310` | `0.0186` | `7.0×` | `0.776` | `0.232` | [PY](solution/Fourier/FH01_solution.py) · [RS](solution/Fourier/FH01_solution.rs) |
+| Fourier | **FH02** | Hard | 2D FFT Circular Image Shift (Image Registration) | `0.0666` | `0.0166` | `4.0×` | `0.644` | `0.217` | [PY](solution/Fourier/FH02_solution.py) · [RS](solution/Fourier/FH02_solution.rs) |
+| Fourier | **FH07** | Hard | Exact Spectral Circular Deconvolution via FFT | `0.0480` | `0.0159` | `3.0×` | `0.608` | `0.212` | [PY](solution/Fourier/FH07_solution.py) · [RS](solution/Fourier/FH07_solution.rs) |
+| Fourier | **FH11** | Hard | Blockwise 8 x 8 2D DCT-II and Zigzag AC Energy | `0.0462` | `0.0152` | `3.0×` | `0.606` | `0.214` | [PY](solution/Fourier/FH11_solution.py) · [RS](solution/Fourier/FH11_solution.rs) |
+| Fourier | **FH15** | Hard | Echo Detection via Real Power Cepstrum | `0.0456` | `0.0152` | `3.0×` | `0.634` | `0.216` | [PY](solution/Fourier/FH15_solution.py) · [RS](solution/Fourier/FH15_solution.rs) |
+| Fourier | **XH17** | Hard | Sub-Sample Circular Time Delay via Fourier Phase (0.01 Precision) | `0.0346` | `0.0073` | `4.8×` | `0.459` | `0.106` | [PY](solution/Fourier/XH17_solution.py) · [RS](solution/Fourier/XH17_solution.rs) |
+| Huffman | **XE09** | Easy | Encoding and Bit Counting with a Given Prefix Codebook | `0.0432` | `0.0154` | `2.8×` | `0.619` | `0.220` | [PY](solution/Huffman/XE09_solution.py) · [RS](solution/Huffman/XE09_solution.rs) |
+| Huffman | **XE10** | Easy | Prefix-Free Validator for Binary Codebooks | `0.0421` | `0.0181` | `2.3×` | `0.562` | `0.220` | [PY](solution/Huffman/XE10_solution.py) · [RS](solution/Huffman/XE10_solution.rs) |
+| Huffman | **M01** | Medium | Optimal Huffman Total Bit Length | `0.0976` | `0.0188` | `5.2×` | `0.758` | `0.225` | [PY](solution/Huffman/M01_solution.py) · [RS](solution/Huffman/M01_solution.rs) |
+| Huffman | **M02** | Medium | Canonical Huffman Codes (RFC 1951) | `0.0441` | `0.0173` | `2.5×` | `0.578` | `0.221` | [PY](solution/Huffman/M02_solution.py) · [RS](solution/Huffman/M02_solution.rs) |
+| Huffman | **M03** | Medium | Prefix Code Decoding with a Binary Trie | `0.0441` | `0.0161` | `2.7×` | `0.601` | `0.214` | [PY](solution/Huffman/M03_solution.py) · [RS](solution/Huffman/M03_solution.rs) |
+| Huffman | **M17** | Medium | Kraft's Inequality and Exact Validation | `0.0441` | `0.0155` | `2.8×` | `0.582` | `0.194` | [PY](solution/Huffman/M17_solution.py) · [RS](solution/Huffman/M17_solution.rs) |
+| Huffman | **XM08** | Medium | RFC 1951 Canonical Huffman Decoder from Code Length Table | `0.0547` | `0.0151` | `3.6×` | `0.601` | `0.212` | [PY](solution/Huffman/XM08_solution.py) · [RS](solution/Huffman/XM08_solution.rs) |
+| Huffman | **V02** | Hard | Length-Limited Huffman Coding (Package-Merge) | `0.0417` | `0.0142` | `2.9×` | `0.573` | `0.200` | [PY](solution/Huffman/V02_solution.py) · [RS](solution/Huffman/V02_solution.rs) |
+| Huffman | **V19** | Hard | Optimal Alphabetic Prefix Code (Knuth DP) | `0.0465` | `0.0153` | `3.0×` | `0.614` | `0.217` | [PY](solution/Huffman/V19_solution.py) · [RS](solution/Huffman/V19_solution.rs) |
+| Huffman | **XH08** | Hard | Dynamic Adaptive Huffman Coding (FGK Algorithm) | `0.0272` | `0.0225` | `1.2×` | `0.410` | `0.286` | [PY](solution/Huffman/XH08_solution.py) · [RS](solution/Huffman/XH08_solution.rs) |
+| Image | **E15** | Easy | Bitplane Slicing of a Grayscale Image | `0.0517` | `0.0162` | `3.2×` | `0.617` | `0.214` | [PY](solution/Image/E15_solution.py) · [RS](solution/Image/E15_solution.rs) |
+| Image | **E20** | Easy | Zig-Zag Scan of an Image Block (JPEG Zig-Zag) | `0.0461` | `0.0189` | `2.4×` | `0.648` | `0.228` | [PY](solution/Image/E20_solution.py) · [RS](solution/Image/E20_solution.rs) |
+| Image | **XE07** | Easy | Binary Fax Scanline Coding (CCITT RLE Warm-up) | `0.0398` | `0.0148` | `2.7×` | `0.562` | `0.205` | [PY](solution/Image/XE07_solution.py) · [RS](solution/Image/XE07_solution.rs) |
+| Image | **M13** | Medium | PNG Paeth Predictor and Filter Cost | `0.0501` | `0.0180` | `2.8×` | `0.600` | `0.236` | [PY](solution/Image/M13_solution.py) · [RS](solution/Image/M13_solution.rs) |
+| Image | **M14** | Medium | JPEG-LS MED Predictor (Edge Detection) | `0.0494` | `0.0157` | `3.1×` | `0.594` | `0.209` | [PY](solution/Image/M14_solution.py) · [RS](solution/Image/M14_solution.rs) |
+| Image | **M19** | Medium | Quadtree Compression of a Binary Image | `0.0432` | `0.0163` | `2.6×` | `0.566` | `0.224` | [PY](solution/Image/M19_solution.py) · [RS](solution/Image/M19_solution.rs) |
+| Image | **XM04** | Medium | Lossless Color Transform (JPEG 2000 RCT) | `0.0428` | `0.0158` | `2.7×` | `0.570` | `0.216` | [PY](solution/Image/XM04_solution.py) · [RS](solution/Image/XM04_solution.rs) |
+| Image | **V14** | Hard | Rate-Distortion Optimal Quadtree (AV1/HEVC) | `0.0409` | `0.0171` | `2.4×` | `0.583` | `0.202` | [PY](solution/Image/V14_solution.py) · [RS](solution/Image/V14_solution.rs) |
+| Image | **V20** | Hard | Optimal Row-Wise PNG Filter Selection (DP) | `0.0700` | `0.0161` | `4.4×` | `0.639` | `0.214` | [PY](solution/Image/V20_solution.py) · [RS](solution/Image/V20_solution.rs) |
+| Image | **XH04** | Hard | Optimal 2D Rectangle Partitioning (BSP-Tree DP) | `0.0439` | `0.0226` | `1.9×` | `0.451` | `0.274` | [PY](solution/Image/XH04_solution.py) · [RS](solution/Image/XH04_solution.rs) |
+| LZ | **XE11** | Easy | Longest Earlier Match in an LZ Sliding Window | `0.0395` | `0.0150` | `2.6×` | `0.561` | `0.214` | [PY](solution/LZ/XE11_solution.py) · [RS](solution/LZ/XE11_solution.rs) |
+| LZ | **XE12** | Easy | LZSS Flag-Bit Packing (8 Tokens per Control Byte) | `0.0369` | `0.0167` | `2.2×` | `0.558` | `0.226` | [PY](solution/LZ/XE12_solution.py) · [RS](solution/LZ/XE12_solution.rs) |
+| LZ | **M08** | Medium | LZ77 Sliding Window Compression | `0.0424` | `0.0168` | `2.5×` | `0.592` | `0.212` | [PY](solution/LZ/M08_solution.py) · [RS](solution/LZ/M08_solution.rs) |
+| LZ | **M09** | Medium | LZ77 Decoding with Overlapping Copies | `0.0432` | `0.0151` | `2.9×` | `0.577` | `0.218` | [PY](solution/LZ/M09_solution.py) · [RS](solution/LZ/M09_solution.rs) |
+| LZ | **XM09** | Medium | LZ4 Block Decoder (Token + Overlapping Copies) | `0.0440` | `0.0157` | `2.8×` | `0.557` | `0.213` | [PY](solution/LZ/XM09_solution.py) · [RS](solution/LZ/XM09_solution.rs) |
+| LZ | **V18** | Hard | Random Access in an LZ77-Compressed Stream | `0.3033` | `0.0459` | `6.6×` | `1.316` | `0.288` | [PY](solution/LZ/V18_solution.py) · [RS](solution/LZ/V18_solution.rs) |
+| LZ | **XH09** | Hard | Longest Previous Factor (LPF) and Greedy LZ77 in O(N log N) | `0.0606` | `0.0313` | `1.9×` | `0.519` | `0.311` | [PY](solution/LZ/XH09_solution.py) · [RS](solution/LZ/XH09_solution.rs) |
+| Optimal Parsing | **XE13** | Easy | Optimal Mode Switching Between Fixed-Width and Unary Coding | `0.0435` | `0.0156` | `2.8×` | `0.567` | `0.216` | [PY](solution/Optimal_Parsing/XE13_solution.py) · [RS](solution/Optimal_Parsing/XE13_solution.rs) |
+| Optimal Parsing | **XM10** | Medium | Optimal Frame-of-Reference (FOR) Block Bitpacking (DP) | `0.0630` | `0.0164` | `3.9×` | `0.686` | `0.217` | [PY](solution/Optimal_Parsing/XM10_solution.py) · [RS](solution/Optimal_Parsing/XM10_solution.rs) |
+| Optimal Parsing | **XM11** | Medium | Minimum RLE Length with at Most K Edits (DP) | `0.0631` | `0.0150` | `4.2×` | `0.582` | `0.207` | [PY](solution/Optimal_Parsing/XM11_solution.py) · [RS](solution/Optimal_Parsing/XM11_solution.rs) |
+| Optimal Parsing | **V01** | Hard | Optimal LZ77 Parsing with Dynamic Programming | `0.0417` | `0.0173` | `2.4×` | `0.571` | `0.232` | [PY](solution/Optimal_Parsing/V01_solution.py) · [RS](solution/Optimal_Parsing/V01_solution.rs) |
+| Optimal Parsing | **V10** | Hard | Optimal RLE Compression with K Deletions | `0.0518` | `0.0158` | `3.3×` | `0.633` | `0.222` | [PY](solution/Optimal_Parsing/V10_solution.py) · [RS](solution/Optimal_Parsing/V10_solution.rs) |
+| Optimal Parsing | **V12** | Hard | Optimal Block Splitting for Huffman + Header | `0.0571` | `0.0162` | `3.5×` | `0.653` | `0.222` | [PY](solution/Optimal_Parsing/V12_solution.py) · [RS](solution/Optimal_Parsing/V12_solution.rs) |
+| Optimal Parsing | **V13** | Hard | Optimal Golomb-Rice Block Partitioning (FLAC) | `0.1542` | `0.0182` | `8.5×` | `0.934` | `0.232` | [PY](solution/Optimal_Parsing/V13_solution.py) · [RS](solution/Optimal_Parsing/V13_solution.rs) |
+| Optimal Parsing | **V15** | Hard | Optimal LZSS Bit Cost and Token Minimization | `0.0485` | `0.0146` | `3.3×` | `0.631` | `0.211` | [PY](solution/Optimal_Parsing/V15_solution.py) · [RS](solution/Optimal_Parsing/V15_solution.rs) |
+| Optimal Parsing | **XH10** | Hard | Optimal Piecewise Linear Compression with Error Bound (PLA / Swing Filter) | `0.0570` | `0.0160` | `3.6×` | `0.462` | `0.220` | [PY](solution/Optimal_Parsing/XH10_solution.py) · [RS](solution/Optimal_Parsing/XH10_solution.rs) |
+| Prediction | **E03** | Easy | Delta Encoding of a Temperature Stream | `0.0687` | `0.0209` | `3.3×` | `0.689` | `0.229` | [PY](solution/Prediction/E03_solution.py) · [RS](solution/Prediction/E03_solution.rs) |
+| Prediction | **E04** | Easy | Reconstructing from Delta Codes | `0.0724` | `0.0183` | `4.0×` | `0.678` | `0.224` | [PY](solution/Prediction/E04_solution.py) · [RS](solution/Prediction/E04_solution.rs) |
+| Prediction | **E18** | Easy | Sequential XOR Compression (Gorilla) | `0.0713` | `0.0184` | `3.9×` | `0.676` | `0.227` | [PY](solution/Prediction/E18_solution.py) · [RS](solution/Prediction/E18_solution.rs) |
+| Prediction | **XM13** | Medium | FLAC Fixed Integer Predictors (Orders 0–4) | `0.0460` | `0.0142` | `3.2×` | `0.592` | `0.204` | [PY](solution/Prediction/XM13_solution.py) · [RS](solution/Prediction/XM13_solution.rs) |
+| Prediction | **XM14** | Medium | Yule-Walker AR(2) Integer-Quantized Predictor (Q10) | `0.0524` | `0.0141` | `3.7×` | `0.646` | `0.200` | [PY](solution/Prediction/XM14_solution.py) · [RS](solution/Prediction/XM14_solution.rs) |
+| Prediction | **XH12** | Hard | Adaptive Order-P LPC via Levinson-Durbin (Q10 & Prediction Gain) | `0.0276` | `0.0158` | `1.7×` | `0.416` | `0.217` | [PY](solution/Prediction/XH12_solution.py) · [RS](solution/Prediction/XH12_solution.rs) |
+| Prediction | **XH13** | Hard | CALIC GAP (Gradient-Adjusted Predictor) for 2D Images | `0.0339` | `0.0142` | `2.4×` | `0.427` | `0.144` | [PY](solution/Prediction/XH13_solution.py) · [RS](solution/Prediction/XH13_solution.rs) |
+| RLE | **E01** | Easy | RLE Compression of Space Probe Data | `0.0655` | `0.0165` | `4.0×` | `0.613` | `0.219` | [PY](solution/RLE/E01_solution.py) · [RS](solution/RLE/E01_solution.rs) |
+| RLE | **E02** | Easy | Decoding RLE Telemetry | `0.0575` | `0.0179` | `3.2×` | `0.601` | `0.219` | [PY](solution/RLE/E02_solution.py) · [RS](solution/RLE/E02_solution.rs) |
+| RLE | **E17** | Easy | Zero-Run Compression | `0.0495` | `0.0169` | `2.9×` | `0.612` | `0.226` | [PY](solution/RLE/E17_solution.py) · [RS](solution/RLE/E17_solution.rs) |
+| RLE | **M16** | Medium | Hamming Distance Directly on RLE Strings | `0.0652` | `0.0153` | `4.3×` | `0.638` | `0.191` | [PY](solution/RLE/M16_solution.py) · [RS](solution/RLE/M16_solution.rs) |
+| RLE | **M20** | Medium | PackBits Byte Compression (TIFF) | `0.0425` | `0.0158` | `2.7×` | `0.575` | `0.211` | [PY](solution/RLE/M20_solution.py) · [RS](solution/RLE/M20_solution.rs) |
+| RLE | **XM15** | Medium | PackBits Decoding (TIFF / MacPaint) | `0.0500` | `0.0147` | `3.4×` | `0.514` | `0.217` | [PY](solution/RLE/XM15_solution.py) · [RS](solution/RLE/XM15_solution.rs) |
+| RLE | **XH14** | Hard | Exact Pattern Matching Directly on RLE Strings (Without Decompression) | `0.0334` | `0.0079` | `4.2×` | `0.450` | `0.106` | [PY](solution/RLE/XH14_solution.py) · [RS](solution/RLE/XH14_solution.rs) |
+| RLE | **XH15** | Hard | Longest Common Subsequence (LCS) Directly on RLE Strings | `0.0282` | `0.0073` | `3.9×` | `0.418` | `0.103` | [PY](solution/RLE/XH15_solution.py) · [RS](solution/RLE/XH15_solution.rs) |
+| Transform | **E12** | Easy | Move-To-Front (MTF) Transform | `0.0580` | `0.0171` | `3.4×` | `0.640` | `0.221` | [PY](solution/Transform/E12_solution.py) · [RS](solution/Transform/E12_solution.rs) |
+| Transform | **E13** | Easy | Inverse Move-To-Front (MTF) | `0.0525` | `0.0179` | `2.9×` | `0.615` | `0.219` | [PY](solution/Transform/E13_solution.py) · [RS](solution/Transform/E13_solution.rs) |
+| Transform | **XE15** | Easy | Reflected Binary Gray Code (Encoding and Decoding) | `0.0404` | `0.0161` | `2.5×` | `0.557` | `0.224` | [PY](solution/Transform/XE15_solution.py) · [RS](solution/Transform/XE15_solution.rs) |
+| Transform | **XE16** | Easy | Byte-Shuffle Filter (Blosc / HDF5 Transposition) | `0.0429` | `0.0154` | `2.8×` | `0.564` | `0.213` | [PY](solution/Transform/XE16_solution.py) · [RS](solution/Transform/XE16_solution.rs) |
+| Transform | **XM16** | Medium | Bzip2 Bijective Zero-Run Coding (RUNA / RUNB) | `0.0274` | `0.0217` | `1.3×` | `0.406` | `0.234` | [PY](solution/Transform/XM16_solution.py) · [RS](solution/Transform/XM16_solution.rs) |
+| Transform | **V07** | Hard | Fenwick-Accelerated Move-To-Front for Large Alphabets | `0.3075` | `0.0207` | `14.9×` | `1.592` | `0.242` | [PY](solution/Transform/V07_solution.py) · [RS](solution/Transform/V07_solution.rs) |
+| Transform | **XH16** | Hard | Sequency-Ordered (Paley-Gray) Walsh-Hadamard Transform | `0.0381` | `0.0068` | `5.6×` | `0.462` | `0.103` | [PY](solution/Transform/XH16_solution.py) · [RS](solution/Transform/XH16_solution.rs) |
+| Wavelet | **FE03** | Easy | 1-Level Lossless Integer Haar S-Transform | `0.0571` | `0.0146` | `3.9×` | `0.631` | `0.207` | [PY](solution/Wavelet/FE03_solution.py) · [RS](solution/Wavelet/FE03_solution.rs) |
+| Wavelet | **FE07** | Easy | Multi-Level Integer Haar S-Transform | `0.0544` | `0.0168` | `3.2×` | `0.583` | `0.223` | [PY](solution/Wavelet/FE07_solution.py) · [RS](solution/Wavelet/FE07_solution.rs) |
+| Wavelet | **FE13** | Easy | 1-Level Lossless Le Gall 5/3 Integer Lifting | `0.0435` | `0.0168` | `2.6×` | `0.579` | `0.211` | [PY](solution/Wavelet/FE13_solution.py) · [RS](solution/Wavelet/FE13_solution.rs) |
+| Wavelet | **FE15** | Easy | 1-Level 2D Integer Haar S-Transform | `0.0453` | `0.0170` | `2.7×` | `0.619` | `0.219` | [PY](solution/Wavelet/FE15_solution.py) · [RS](solution/Wavelet/FE15_solution.rs) |
+| Wavelet | **FE19** | Easy | Edge and Step Detector with Haar Details | `0.0380` | `0.0168` | `2.3×` | `0.561` | `0.214` | [PY](solution/Wavelet/FE19_solution.py) · [RS](solution/Wavelet/FE19_solution.rs) |
+| Wavelet | **XE19** | Easy | Wavelet Detail Sparsity Across Multiple Thresholds | `0.0534` | `0.0201` | `2.7×` | `0.608` | `0.232` | [PY](solution/Wavelet/XE19_solution.py) · [RS](solution/Wavelet/XE19_solution.rs) |
+| Wavelet | **FM07** | Medium | Multi-Level Orthogonal Daubechies-4 (db2) Periodic DWT | `0.0472` | `0.0170` | `2.8×` | `0.618` | `0.212` | [PY](solution/Wavelet/FM07_solution.py) · [RS](solution/Wavelet/FM07_solution.rs) |
+| Wavelet | **FM10** | Medium | Multi-Level Mallat 2D Integer Haar DWT | `0.0534` | `0.0161` | `3.3×` | `0.636` | `0.216` | [PY](solution/Wavelet/FM10_solution.py) · [RS](solution/Wavelet/FM10_solution.rs) |
+| Wavelet | **FM11** | Medium | Inverse Multi-Level Mallat 2D Integer Haar DWT | `0.0559` | `0.0164` | `3.4×` | `0.615` | `0.209` | [PY](solution/Wavelet/FM11_solution.py) · [RS](solution/Wavelet/FM11_solution.rs) |
+| Wavelet | **FM15** | Medium | Top-K Haar Coefficients and Exact Squared Reconstruction Error | `0.0529` | `0.0152` | `3.5×` | `0.637` | `0.218` | [PY](solution/Wavelet/FM15_solution.py) · [RS](solution/Wavelet/FM15_solution.rs) |
+| Wavelet | **FM19** | Medium | Multi-Scale Energy Concentration in DWT | `0.0422` | `0.0155` | `2.7×` | `0.575` | `0.209` | [PY](solution/Wavelet/FM19_solution.py) · [RS](solution/Wavelet/FM19_solution.rs) |
+| Wavelet | **M15** | Medium | 1D Integer Haar Wavelet Lifting | `0.0593` | `0.0153` | `3.9×` | `0.617` | `0.191` | [PY](solution/Wavelet/M15_solution.py) · [RS](solution/Wavelet/M15_solution.rs) |
+| Wavelet | **XM19** | Medium | Multi-Level Orthogonal Coiflet-1 (coif1) Periodic DWT | `0.0272` | `0.0144` | `1.9×` | `0.399` | `0.209` | [PY](solution/Wavelet/XM19_solution.py) · [RS](solution/Wavelet/XM19_solution.rs) |
+| Wavelet | **FH03** | Hard | 1D Haar Wavelet Packet Best-Basis (Coifman-Wickerhauser DP) | `0.0441` | `0.0157` | `2.8×` | `0.592` | `0.215` | [PY](solution/Wavelet/FH03_solution.py) · [RS](solution/Wavelet/FH03_solution.rs) |
+| Wavelet | **FH06** | Hard | 2D Separable Orthogonal Daubechies-4 (db2) Periodic DWT | `0.0414` | `0.0170` | `2.4×` | `0.574` | `0.221` | [PY](solution/Wavelet/FH06_solution.py) · [RS](solution/Wavelet/FH06_solution.rs) |
+| Wavelet | **FH08** | Hard | 2D Haar Bitplane Coding Under a Bit Budget (SPIHT/EZW Simulation) | `0.0488` | `0.0149` | `3.3×` | `0.618` | `0.212` | [PY](solution/Wavelet/FH08_solution.py) · [RS](solution/Wavelet/FH08_solution.rs) |
+| Wavelet | **FH13** | Hard | Continuous Morlet Wavelet Scalogram (CWT via FFT) | `0.0813` | `0.0129` | `6.3×` | `0.718` | `0.188` | [PY](solution/Wavelet/FH13_solution.py) · [RS](solution/Wavelet/FH13_solution.rs) |
+| Wavelet | **FH18** | Hard | Multi-Level Periodic Daubechies-6 (db3) DWT | `0.0414` | `0.0162` | `2.6×` | `0.582` | `0.224` | [PY](solution/Wavelet/FH18_solution.py) · [RS](solution/Wavelet/FH18_solution.rs) |
+| Wavelet | **XH19** | Hard | 2D Separable Orthogonal Daubechies-6 (db3) Periodic DWT | `0.0325` | `0.0097` | `3.3×` | `0.426` | `0.122` | [PY](solution/Wavelet/XH19_solution.py) · [RS](solution/Wavelet/XH19_solution.rs) |
+
+---
+
+# Previous Benchmark Notes & Screenshots
+
 ## M17
 Benchmark: 0.07 sec (python3), 0.017 sec (rust)
 
