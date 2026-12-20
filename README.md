@@ -6,7 +6,7 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 - **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 180 problems (**540 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
 - **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
 - **Uncontended final 10× benchmark:** All **360 winning solutions** (180 Python 3 + 180 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
-- **IEEE Technical Papers (FFT, Fourier & Wavelet Series — 55 Papers):** All problems in [`solution/FFT/`](solution/FFT) (18), [`solution/Fourier/`](solution/Fourier) (18), and [`solution/Wavelet/`](solution/Wavelet) (19) include a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and engineering/scientific applications.
+- **IEEE Technical Papers (FFT, Fourier, Wavelet & Image Series — 65 Papers):** All problems in [`solution/FFT/`](solution/FFT) (18), [`solution/Fourier/`](solution/Fourier) (18), [`solution/Wavelet/`](solution/Wavelet) (19), and [`solution/Image/`](solution/Image) (10) include a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and engineering/scientific applications.
 
 ### Overall Summary
 
@@ -40,7 +40,7 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | [`solution/Transform/`](solution/Transform) | 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
 | [`solution/Wavelet/`](solution/Wavelet) | 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
 
-### IEEE Technical Papers (55 Papers, 2 Pages Each)
+### IEEE Technical Papers (65 Papers, 2 Pages Each)
 
 *Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications.*
 
@@ -113,6 +113,21 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | **FH13** | Hard | Continuous Morlet Wavelet Scalogram (CWT via FFT) | [FH13_IEEE.pdf](solution/Wavelet/FH13_IEEE.pdf) |
 | **FH18** | Hard | Multi-Level Periodic Daubechies-6 (db3) DWT | [FH18_IEEE.pdf](solution/Wavelet/FH18_IEEE.pdf) |
 | **XH19** | Hard | 2D Separable Orthogonal Daubechies-6 (db3) Periodic DWT | [XH19_IEEE.pdf](solution/Wavelet/XH19_IEEE.pdf) |
+
+#### Image Series (10 Papers — [`solution/Image/`](solution/Image))
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **E15** | Easy | Bitplane Slicing of a Grayscale Image | [E15_IEEE.pdf](solution/Image/E15_IEEE.pdf) |
+| **E20** | Easy | Zig-Zag Scan of an Image Block (JPEG Zig-Zag) | [E20_IEEE.pdf](solution/Image/E20_IEEE.pdf) |
+| **XE07** | Easy | Binary Fax Scanline Coding (CCITT RLE Warm-up) | [XE07_IEEE.pdf](solution/Image/XE07_IEEE.pdf) |
+| **M13** | Medium | PNG Paeth Predictor and Filter Cost | [M13_IEEE.pdf](solution/Image/M13_IEEE.pdf) |
+| **M14** | Medium | JPEG-LS MED Predictor (Edge Detection) | [M14_IEEE.pdf](solution/Image/M14_IEEE.pdf) |
+| **M19** | Medium | Quadtree Compression of a Binary Image | [M19_IEEE.pdf](solution/Image/M19_IEEE.pdf) |
+| **XM04** | Medium | Lossless Color Transform (JPEG 2000 RCT) | [XM04_IEEE.pdf](solution/Image/XM04_IEEE.pdf) |
+| **V14** | Hard | Rate-Distortion Optimal Quadtree (AV1/HEVC) | [V14_IEEE.pdf](solution/Image/V14_IEEE.pdf) |
+| **V20** | Hard | Optimal Row-Wise PNG Filter Selection (DP) | [V20_IEEE.pdf](solution/Image/V20_IEEE.pdf) |
+| **XH04** | Hard | Optimal 2D Rectangle Partitioning (BSP-Tree DP) | [XH04_IEEE.pdf](solution/Image/XH04_IEEE.pdf) |
 
 ### Complete Runtime Table — All 180 Problems (10× Benchmark, in seconds)
 
@@ -231,16 +246,16 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | Huffman | **V02** | Hard | Length-Limited Huffman Coding (Package-Merge) | `0.0417` | `0.0142` | `2.9×` | `0.573` | `0.200` | [PY](solution/Huffman/V02_solution.py) · [RS](solution/Huffman/V02_solution.rs) |
 | Huffman | **V19** | Hard | Optimal Alphabetic Prefix Code (Knuth DP) | `0.0465` | `0.0153` | `3.0×` | `0.614` | `0.217` | [PY](solution/Huffman/V19_solution.py) · [RS](solution/Huffman/V19_solution.rs) |
 | Huffman | **XH08** | Hard | Dynamic Adaptive Huffman Coding (FGK Algorithm) | `0.0272` | `0.0225` | `1.2×` | `0.410` | `0.286` | [PY](solution/Huffman/XH08_solution.py) · [RS](solution/Huffman/XH08_solution.rs) |
-| Image | **E15** | Easy | Bitplane Slicing of a Grayscale Image | `0.0517` | `0.0162` | `3.2×` | `0.617` | `0.214` | [PY](solution/Image/E15_solution.py) · [RS](solution/Image/E15_solution.rs) |
-| Image | **E20** | Easy | Zig-Zag Scan of an Image Block (JPEG Zig-Zag) | `0.0461` | `0.0189` | `2.4×` | `0.648` | `0.228` | [PY](solution/Image/E20_solution.py) · [RS](solution/Image/E20_solution.rs) |
-| Image | **XE07** | Easy | Binary Fax Scanline Coding (CCITT RLE Warm-up) | `0.0398` | `0.0148` | `2.7×` | `0.562` | `0.205` | [PY](solution/Image/XE07_solution.py) · [RS](solution/Image/XE07_solution.rs) |
-| Image | **M13** | Medium | PNG Paeth Predictor and Filter Cost | `0.0501` | `0.0180` | `2.8×` | `0.600` | `0.236` | [PY](solution/Image/M13_solution.py) · [RS](solution/Image/M13_solution.rs) |
-| Image | **M14** | Medium | JPEG-LS MED Predictor (Edge Detection) | `0.0494` | `0.0157` | `3.1×` | `0.594` | `0.209` | [PY](solution/Image/M14_solution.py) · [RS](solution/Image/M14_solution.rs) |
-| Image | **M19** | Medium | Quadtree Compression of a Binary Image | `0.0432` | `0.0163` | `2.6×` | `0.566` | `0.224` | [PY](solution/Image/M19_solution.py) · [RS](solution/Image/M19_solution.rs) |
-| Image | **XM04** | Medium | Lossless Color Transform (JPEG 2000 RCT) | `0.0428` | `0.0158` | `2.7×` | `0.570` | `0.216` | [PY](solution/Image/XM04_solution.py) · [RS](solution/Image/XM04_solution.rs) |
-| Image | **V14** | Hard | Rate-Distortion Optimal Quadtree (AV1/HEVC) | `0.0409` | `0.0171` | `2.4×` | `0.583` | `0.202` | [PY](solution/Image/V14_solution.py) · [RS](solution/Image/V14_solution.rs) |
-| Image | **V20** | Hard | Optimal Row-Wise PNG Filter Selection (DP) | `0.0700` | `0.0161` | `4.4×` | `0.639` | `0.214` | [PY](solution/Image/V20_solution.py) · [RS](solution/Image/V20_solution.rs) |
-| Image | **XH04** | Hard | Optimal 2D Rectangle Partitioning (BSP-Tree DP) | `0.0439` | `0.0226` | `1.9×` | `0.451` | `0.274` | [PY](solution/Image/XH04_solution.py) · [RS](solution/Image/XH04_solution.rs) |
+| Image | **E15** | Easy | Bitplane Slicing of a Grayscale Image | `0.0517` | `0.0162` | `3.2×` | `0.617` | `0.214` | [PY](solution/Image/E15_solution.py) · [RS](solution/Image/E15_solution.rs) · [IEEE](solution/Image/E15_IEEE.pdf) |
+| Image | **E20** | Easy | Zig-Zag Scan of an Image Block (JPEG Zig-Zag) | `0.0461` | `0.0189` | `2.4×` | `0.648` | `0.228` | [PY](solution/Image/E20_solution.py) · [RS](solution/Image/E20_solution.rs) · [IEEE](solution/Image/E20_IEEE.pdf) |
+| Image | **XE07** | Easy | Binary Fax Scanline Coding (CCITT RLE Warm-up) | `0.0398` | `0.0148` | `2.7×` | `0.562` | `0.205` | [PY](solution/Image/XE07_solution.py) · [RS](solution/Image/XE07_solution.rs) · [IEEE](solution/Image/XE07_IEEE.pdf) |
+| Image | **M13** | Medium | PNG Paeth Predictor and Filter Cost | `0.0501` | `0.0180` | `2.8×` | `0.600` | `0.236` | [PY](solution/Image/M13_solution.py) · [RS](solution/Image/M13_solution.rs) · [IEEE](solution/Image/M13_IEEE.pdf) |
+| Image | **M14** | Medium | JPEG-LS MED Predictor (Edge Detection) | `0.0494` | `0.0157` | `3.1×` | `0.594` | `0.209` | [PY](solution/Image/M14_solution.py) · [RS](solution/Image/M14_solution.rs) · [IEEE](solution/Image/M14_IEEE.pdf) |
+| Image | **M19** | Medium | Quadtree Compression of a Binary Image | `0.0432` | `0.0163` | `2.6×` | `0.566` | `0.224` | [PY](solution/Image/M19_solution.py) · [RS](solution/Image/M19_solution.rs) · [IEEE](solution/Image/M19_IEEE.pdf) |
+| Image | **XM04** | Medium | Lossless Color Transform (JPEG 2000 RCT) | `0.0428` | `0.0158` | `2.7×` | `0.570` | `0.216` | [PY](solution/Image/XM04_solution.py) · [RS](solution/Image/XM04_solution.rs) · [IEEE](solution/Image/XM04_IEEE.pdf) |
+| Image | **V14** | Hard | Rate-Distortion Optimal Quadtree (AV1/HEVC) | `0.0409` | `0.0171` | `2.4×` | `0.583` | `0.202` | [PY](solution/Image/V14_solution.py) · [RS](solution/Image/V14_solution.rs) · [IEEE](solution/Image/V14_IEEE.pdf) |
+| Image | **V20** | Hard | Optimal Row-Wise PNG Filter Selection (DP) | `0.0700` | `0.0161` | `4.4×` | `0.639` | `0.214` | [PY](solution/Image/V20_solution.py) · [RS](solution/Image/V20_solution.rs) · [IEEE](solution/Image/V20_IEEE.pdf) |
+| Image | **XH04** | Hard | Optimal 2D Rectangle Partitioning (BSP-Tree DP) | `0.0439` | `0.0226` | `1.9×` | `0.451` | `0.274` | [PY](solution/Image/XH04_solution.py) · [RS](solution/Image/XH04_solution.rs) · [IEEE](solution/Image/XH04_IEEE.pdf) |
 | LZ | **XE11** | Easy | Longest Earlier Match in an LZ Sliding Window | `0.0395` | `0.0150` | `2.6×` | `0.561` | `0.214` | [PY](solution/LZ/XE11_solution.py) · [RS](solution/LZ/XE11_solution.rs) |
 | LZ | **XE12** | Easy | LZSS Flag-Bit Packing (8 Tokens per Control Byte) | `0.0369` | `0.0167` | `2.2×` | `0.558` | `0.226` | [PY](solution/LZ/XE12_solution.py) · [RS](solution/LZ/XE12_solution.rs) |
 | LZ | **M08** | Medium | LZ77 Sliding Window Compression | `0.0424` | `0.0168` | `2.5×` | `0.592` | `0.212` | [PY](solution/LZ/M08_solution.py) · [RS](solution/LZ/M08_solution.rs) |
