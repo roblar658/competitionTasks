@@ -6,6 +6,7 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 - **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 180 problems (**540 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
 - **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
 - **Uncontended final 10× benchmark:** All **360 winning solutions** (180 Python 3 + 180 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
+- **IEEE Technical Papers (FFT Series):** All 18 problems in [`solution/FFT/`](solution/FFT) include a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and engineering/scientific applications.
 
 ### Overall Summary
 
@@ -38,6 +39,31 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | [`solution/RLE/`](solution/RLE) | 8 | `0.0490 s` | `0.0140 s` | `3.49×` |
 | [`solution/Transform/`](solution/Transform) | 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
 | [`solution/Wavelet/`](solution/Wavelet) | 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
+
+### IEEE Technical Papers — FFT Series (18 Papers, 2 Pages Each)
+
+*Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications for every problem in [`solution/FFT/`](solution/FFT).*
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **FE02** | Easy | Bit-Reversal Permutation for Radix-2 FFT | [FE02_IEEE.pdf](solution/FFT/FE02_IEEE.pdf) |
+| **FE06** | Easy | Minimal Power-of-Two Zero-Padding for Linear Convolution | [FE06_IEEE.pdf](solution/FFT/FE06_IEEE.pdf) |
+| **FE09** | Easy | Direct Linear FIR Convolution | [FE09_IEEE.pdf](solution/FFT/FE09_IEEE.pdf) |
+| **FE10** | Easy | Radix-2 FFT Butterfly Stage Scheduler | [FE10_IEEE.pdf](solution/FFT/FE10_IEEE.pdf) |
+| **FE16** | Easy | Circular Time Shift and Autocorrelation | [FE16_IEEE.pdf](solution/FFT/FE16_IEEE.pdf) |
+| **XE18** | Easy | Pointwise Complex Spectrum Multiplication (Integer) | [XE18_IEEE.pdf](solution/FFT/XE18_IEEE.pdf) |
+| **FM01** | Medium | Fast Polynomial Multiplication via FFT/NTT | [FM01_IEEE.pdf](solution/FFT/FM01_IEEE.pdf) |
+| **FM02** | Medium | Number Theoretic Transform (NTT & INTT) Modulo 998244353 | [FM02_IEEE.pdf](solution/FFT/FM02_IEEE.pdf) |
+| **FM06** | Medium | Fast Circular Cross-Correlation (Time Delay via FFT) | [FM06_IEEE.pdf](solution/FFT/FM06_IEEE.pdf) |
+| **FM08** | Medium | Fast Walsh-Hadamard Transform (FWHT) for XOR Convolution | [FM08_IEEE.pdf](solution/FFT/FM08_IEEE.pdf) |
+| **FM14** | Medium | Wildcard (`?`) String Matching via FFT/NTT | [FM14_IEEE.pdf](solution/FFT/FM14_IEEE.pdf) |
+| **XM18** | Medium | Circular Convolution Modulo 998244353 via NTT | [XM18_IEEE.pdf](solution/FFT/XM18_IEEE.pdf) |
+| **FH04** | Hard | Polynomial Inverse Modulo $x^N$ via Newton-Raphson + NTT | [FH04_IEEE.pdf](solution/FFT/FH04_IEEE.pdf) |
+| **FH09** | Hard | Circular DNA Alignment (Maximum Matches via 4 FFTs/NTTs) | [FH09_IEEE.pdf](solution/FFT/FH09_IEEE.pdf) |
+| **FH14** | Hard | Subset Convolution via Ranked Zeta/Möbius Transform | [FH14_IEEE.pdf](solution/FFT/FH14_IEEE.pdf) |
+| **FH17** | Hard | Big Integer Multiplication (Up to 40,000 Digits) via FFT/NTT | [FH17_IEEE.pdf](solution/FFT/FH17_IEEE.pdf) |
+| **FH19** | Hard | Online Convolution via CDQ Divide-and-Conquer + NTT | [FH19_IEEE.pdf](solution/FFT/FH19_IEEE.pdf) |
+| **XH18** | Hard | Polynomial Division and Remainder Modulo 998244353 via NTT | [XH18_IEEE.pdf](solution/FFT/XH18_IEEE.pdf) |
 
 ### Complete Runtime Table — All 180 Problems (10× Benchmark, in seconds)
 
@@ -110,24 +136,24 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | Entropy | **XM07** | Medium | Kullback-Leibler Divergence (Codebook Penalty in Millibits) | `0.0347` | `0.0145` | `2.4×` | `0.538` | `0.204` | [PY](solution/Entropy/XM07_solution.py) · [RS](solution/Entropy/XM07_solution.rs) |
 | Entropy | **V16** | Hard | PPM-C Order-K Context Model with Exclusion | `0.0448` | `0.0166` | `2.7×` | `0.621` | `0.223` | [PY](solution/Entropy/V16_solution.py) · [RS](solution/Entropy/V16_solution.rs) |
 | Entropy | **XH07** | Hard | Context Tree Weighting (CTW) Exact Code Length | `0.0266` | `0.0199` | `1.3×` | `0.405` | `0.276` | [PY](solution/Entropy/XH07_solution.py) · [RS](solution/Entropy/XH07_solution.rs) |
-| FFT | **FE02** | Easy | Bit-Reversal Permutation for Radix-2 FFT | `0.0463` | `0.0159` | `2.9×` | `0.576` | `0.209` | [PY](solution/FFT/FE02_solution.py) · [RS](solution/FFT/FE02_solution.rs) |
-| FFT | **FE06** | Easy | Minimal Power-of-Two Zero-Padding for Linear Convolution | `0.0433` | `0.0171` | `2.5×` | `0.583` | `0.224` | [PY](solution/FFT/FE06_solution.py) · [RS](solution/FFT/FE06_solution.rs) |
-| FFT | **FE09** | Easy | Direct Linear FIR Convolution | `0.0391` | `0.0159` | `2.5×` | `0.570` | `0.223` | [PY](solution/FFT/FE09_solution.py) · [RS](solution/FFT/FE09_solution.rs) |
-| FFT | **FE10** | Easy | Radix-2 FFT Butterfly Stage Scheduler | `0.0428` | `0.0148` | `2.9×` | `0.567` | `0.201` | [PY](solution/FFT/FE10_solution.py) · [RS](solution/FFT/FE10_solution.rs) |
-| FFT | **FE16** | Easy | Circular Time Shift and Autocorrelation | `0.0469` | `0.0151` | `3.1×` | `0.619` | `0.210` | [PY](solution/FFT/FE16_solution.py) · [RS](solution/FFT/FE16_solution.rs) |
-| FFT | **XE18** | Easy | Pointwise Complex Spectrum Multiplication (Integer) | `0.0388` | `0.0159` | `2.4×` | `0.575` | `0.219` | [PY](solution/FFT/XE18_solution.py) · [RS](solution/FFT/XE18_solution.rs) |
-| FFT | **FM01** | Medium | Fast Polynomial Multiplication via FFT/NTT | `0.0923` | `0.0211` | `4.4×` | `0.704` | `0.232` | [PY](solution/FFT/FM01_solution.py) · [RS](solution/FFT/FM01_solution.rs) |
-| FFT | **FM02** | Medium | Number Theoretic Transform (NTT & INTT) Modulo 998244353 | `0.1222` | `0.0175` | `7.0×` | `0.755` | `0.228` | [PY](solution/FFT/FM02_solution.py) · [RS](solution/FFT/FM02_solution.rs) |
-| FFT | **FM06** | Medium | Fast Circular Cross-Correlation (Time Delay via FFT) | `0.0972` | `0.0148` | `6.6×` | `0.690` | `0.212` | [PY](solution/FFT/FM06_solution.py) · [RS](solution/FFT/FM06_solution.rs) |
-| FFT | **FM08** | Medium | Fast Walsh-Hadamard Transform (FWHT) for XOR Convolution | `0.1461` | `0.0164` | `8.9×` | `0.910` | `0.210` | [PY](solution/FFT/FM08_solution.py) · [RS](solution/FFT/FM08_solution.rs) |
-| FFT | **FM14** | Medium | Wildcard (?) String Matching via FFT/NTT | `0.0442` | `0.0153` | `2.9×` | `0.610` | `0.207` | [PY](solution/FFT/FM14_solution.py) · [RS](solution/FFT/FM14_solution.rs) |
-| FFT | **XM18** | Medium | Circular Convolution Modulo 998244353 via NTT | `0.1673` | `0.0200` | `8.4×` | `0.661` | `0.230` | [PY](solution/FFT/XM18_solution.py) · [RS](solution/FFT/XM18_solution.rs) |
-| FFT | **FH04** | Hard | Polynomial Inverse Modulo x^N via Newton-Raphson + NTT | `0.1726` | `0.0195` | `8.8×` | `0.983` | `0.229` | [PY](solution/FFT/FH04_solution.py) · [RS](solution/FFT/FH04_solution.rs) |
-| FFT | **FH09** | Hard | Circular DNA Alignment (Maximum Matches via 4 FFTs/NTTs) | `0.1240` | `0.0208` | `6.0×` | `0.958` | `0.232` | [PY](solution/FFT/FH09_solution.py) · [RS](solution/FFT/FH09_solution.rs) |
-| FFT | **FH14** | Hard | Subset Convolution via Ranked Zeta/Möbius Transform | `0.1997` | `0.0323` | `6.2×` | `2.704` | `0.227` | [PY](solution/FFT/FH14_solution.py) · [RS](solution/FFT/FH14_solution.rs) |
-| FFT | **FH17** | Hard | Big Integer Multiplication (Up to 40,000 Digits) via FFT/NTT | `0.0540` | `0.0196` | `2.7×` | `0.714` | `0.245` | [PY](solution/FFT/FH17_solution.py) · [RS](solution/FFT/FH17_solution.rs) |
-| FFT | **FH19** | Hard | Online Convolution via CDQ Divide-and-Conquer + NTT | `0.2017` | `0.0175` | `11.5×` | `1.125` | `0.226` | [PY](solution/FFT/FH19_solution.py) · [RS](solution/FFT/FH19_solution.rs) |
-| FFT | **XH18** | Hard | Polynomial Division and Remainder Modulo 998244353 via NTT | `0.1467` | `0.0107` | `13.6×` | `0.752` | `0.116` | [PY](solution/FFT/XH18_solution.py) · [RS](solution/FFT/XH18_solution.rs) |
+| FFT | **FE02** | Easy | Bit-Reversal Permutation for Radix-2 FFT | `0.0463` | `0.0159` | `2.9×` | `0.576` | `0.209` | [PY](solution/FFT/FE02_solution.py) · [RS](solution/FFT/FE02_solution.rs) · [IEEE](solution/FFT/FE02_IEEE.pdf) |
+| FFT | **FE06** | Easy | Minimal Power-of-Two Zero-Padding for Linear Convolution | `0.0433` | `0.0171` | `2.5×` | `0.583` | `0.224` | [PY](solution/FFT/FE06_solution.py) · [RS](solution/FFT/FE06_solution.rs) · [IEEE](solution/FFT/FE06_IEEE.pdf) |
+| FFT | **FE09** | Easy | Direct Linear FIR Convolution | `0.0391` | `0.0159` | `2.5×` | `0.570` | `0.223` | [PY](solution/FFT/FE09_solution.py) · [RS](solution/FFT/FE09_solution.rs) · [IEEE](solution/FFT/FE09_IEEE.pdf) |
+| FFT | **FE10** | Easy | Radix-2 FFT Butterfly Stage Scheduler | `0.0428` | `0.0148` | `2.9×` | `0.567` | `0.201` | [PY](solution/FFT/FE10_solution.py) · [RS](solution/FFT/FE10_solution.rs) · [IEEE](solution/FFT/FE10_IEEE.pdf) |
+| FFT | **FE16** | Easy | Circular Time Shift and Autocorrelation | `0.0469` | `0.0151` | `3.1×` | `0.619` | `0.210` | [PY](solution/FFT/FE16_solution.py) · [RS](solution/FFT/FE16_solution.rs) · [IEEE](solution/FFT/FE16_IEEE.pdf) |
+| FFT | **XE18** | Easy | Pointwise Complex Spectrum Multiplication (Integer) | `0.0388` | `0.0159` | `2.4×` | `0.575` | `0.219` | [PY](solution/FFT/XE18_solution.py) · [RS](solution/FFT/XE18_solution.rs) · [IEEE](solution/FFT/XE18_IEEE.pdf) |
+| FFT | **FM01** | Medium | Fast Polynomial Multiplication via FFT/NTT | `0.0923` | `0.0211` | `4.4×` | `0.704` | `0.232` | [PY](solution/FFT/FM01_solution.py) · [RS](solution/FFT/FM01_solution.rs) · [IEEE](solution/FFT/FM01_IEEE.pdf) |
+| FFT | **FM02** | Medium | Number Theoretic Transform (NTT & INTT) Modulo 998244353 | `0.1222` | `0.0175` | `7.0×` | `0.755` | `0.228` | [PY](solution/FFT/FM02_solution.py) · [RS](solution/FFT/FM02_solution.rs) · [IEEE](solution/FFT/FM02_IEEE.pdf) |
+| FFT | **FM06** | Medium | Fast Circular Cross-Correlation (Time Delay via FFT) | `0.0972` | `0.0148` | `6.6×` | `0.690` | `0.212` | [PY](solution/FFT/FM06_solution.py) · [RS](solution/FFT/FM06_solution.rs) · [IEEE](solution/FFT/FM06_IEEE.pdf) |
+| FFT | **FM08** | Medium | Fast Walsh-Hadamard Transform (FWHT) for XOR Convolution | `0.1461` | `0.0164` | `8.9×` | `0.910` | `0.210` | [PY](solution/FFT/FM08_solution.py) · [RS](solution/FFT/FM08_solution.rs) · [IEEE](solution/FFT/FM08_IEEE.pdf) |
+| FFT | **FM14** | Medium | Wildcard (?) String Matching via FFT/NTT | `0.0442` | `0.0153` | `2.9×` | `0.610` | `0.207` | [PY](solution/FFT/FM14_solution.py) · [RS](solution/FFT/FM14_solution.rs) · [IEEE](solution/FFT/FM14_IEEE.pdf) |
+| FFT | **XM18** | Medium | Circular Convolution Modulo 998244353 via NTT | `0.1673` | `0.0200` | `8.4×` | `0.661` | `0.230` | [PY](solution/FFT/XM18_solution.py) · [RS](solution/FFT/XM18_solution.rs) · [IEEE](solution/FFT/XM18_IEEE.pdf) |
+| FFT | **FH04** | Hard | Polynomial Inverse Modulo x^N via Newton-Raphson + NTT | `0.1726` | `0.0195` | `8.8×` | `0.983` | `0.229` | [PY](solution/FFT/FH04_solution.py) · [RS](solution/FFT/FH04_solution.rs) · [IEEE](solution/FFT/FH04_IEEE.pdf) |
+| FFT | **FH09** | Hard | Circular DNA Alignment (Maximum Matches via 4 FFTs/NTTs) | `0.1240` | `0.0208` | `6.0×` | `0.958` | `0.232` | [PY](solution/FFT/FH09_solution.py) · [RS](solution/FFT/FH09_solution.rs) · [IEEE](solution/FFT/FH09_IEEE.pdf) |
+| FFT | **FH14** | Hard | Subset Convolution via Ranked Zeta/Möbius Transform | `0.1997` | `0.0323` | `6.2×` | `2.704` | `0.227` | [PY](solution/FFT/FH14_solution.py) · [RS](solution/FFT/FH14_solution.rs) · [IEEE](solution/FFT/FH14_IEEE.pdf) |
+| FFT | **FH17** | Hard | Big Integer Multiplication (Up to 40,000 Digits) via FFT/NTT | `0.0540` | `0.0196` | `2.7×` | `0.714` | `0.245` | [PY](solution/FFT/FH17_solution.py) · [RS](solution/FFT/FH17_solution.rs) · [IEEE](solution/FFT/FH17_IEEE.pdf) |
+| FFT | **FH19** | Hard | Online Convolution via CDQ Divide-and-Conquer + NTT | `0.2017` | `0.0175` | `11.5×` | `1.125` | `0.226` | [PY](solution/FFT/FH19_solution.py) · [RS](solution/FFT/FH19_solution.rs) · [IEEE](solution/FFT/FH19_IEEE.pdf) |
+| FFT | **XH18** | Hard | Polynomial Division and Remainder Modulo 998244353 via NTT | `0.1467` | `0.0107` | `13.6×` | `0.752` | `0.116` | [PY](solution/FFT/XH18_solution.py) · [RS](solution/FFT/XH18_solution.rs) · [IEEE](solution/FFT/XH18_IEEE.pdf) |
 | Fourier | **FE01** | Easy | DC Component, Total Energy, and Parseval AC Energy | `0.0432` | `0.0149` | `2.9×` | `0.619` | `0.213` | [PY](solution/Fourier/FE01_solution.py) · [RS](solution/Fourier/FE01_solution.rs) |
 | Fourier | **FE05** | Easy | Nyquist Frequency and Exact Folding (Aliasing) | `0.0446` | `0.0165` | `2.7×` | `0.593` | `0.220` | [PY](solution/Fourier/FE05_solution.py) · [RS](solution/Fourier/FE05_solution.rs) |
 | Fourier | **FE11** | Easy | Hermitian Symmetry for Real DFT Spectra | `0.0367` | `0.0152` | `2.4×` | `0.555` | `0.213` | [PY](solution/Fourier/FE11_solution.py) · [RS](solution/Fourier/FE11_solution.rs) |
