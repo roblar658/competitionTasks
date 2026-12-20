@@ -6,7 +6,7 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 - **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 180 problems (**540 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
 - **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
 - **Uncontended final 10× benchmark:** All **360 winning solutions** (180 Python 3 + 180 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
-- **IEEE Technical Papers (FFT, Fourier, Wavelet & Image Series — 65 Papers):** All problems in [`solution/FFT/`](solution/FFT) (18), [`solution/Fourier/`](solution/Fourier) (18), [`solution/Wavelet/`](solution/Wavelet) (19), and [`solution/Image/`](solution/Image) (10) include a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and engineering/scientific applications.
+- **IEEE Technical Papers (FFT, Fourier, Wavelet, Image & Huffman Series — 75 Papers):** All problems in [`solution/FFT/`](solution/FFT) (18), [`solution/Fourier/`](solution/Fourier) (18), [`solution/Wavelet/`](solution/Wavelet) (19), [`solution/Image/`](solution/Image) (10), and [`solution/Huffman/`](solution/Huffman) (10) include a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and engineering/scientific applications.
 
 ### Overall Summary
 
@@ -40,7 +40,7 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | [`solution/Transform/`](solution/Transform) | 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
 | [`solution/Wavelet/`](solution/Wavelet) | 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
 
-### IEEE Technical Papers (65 Papers, 2 Pages Each)
+### IEEE Technical Papers (75 Papers, 2 Pages Each)
 
 *Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications.*
 
@@ -128,6 +128,21 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | **V14** | Hard | Rate-Distortion Optimal Quadtree (AV1/HEVC) | [V14_IEEE.pdf](solution/Image/V14_IEEE.pdf) |
 | **V20** | Hard | Optimal Row-Wise PNG Filter Selection (DP) | [V20_IEEE.pdf](solution/Image/V20_IEEE.pdf) |
 | **XH04** | Hard | Optimal 2D Rectangle Partitioning (BSP-Tree DP) | [XH04_IEEE.pdf](solution/Image/XH04_IEEE.pdf) |
+
+#### Huffman Series (10 Papers — [`solution/Huffman/`](solution/Huffman))
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **XE09** | Easy | Encoding and Bit Counting with a Given Prefix Codebook | [XE09_IEEE.pdf](solution/Huffman/XE09_IEEE.pdf) |
+| **XE10** | Easy | Prefix-Free Validator for Binary Codebooks | [XE10_IEEE.pdf](solution/Huffman/XE10_IEEE.pdf) |
+| **M01** | Medium | Optimal Huffman Total Bit Length | [M01_IEEE.pdf](solution/Huffman/M01_IEEE.pdf) |
+| **M02** | Medium | Canonical Huffman Codes (RFC 1951) | [M02_IEEE.pdf](solution/Huffman/M02_IEEE.pdf) |
+| **M03** | Medium | Prefix Code Decoding with a Binary Trie | [M03_IEEE.pdf](solution/Huffman/M03_IEEE.pdf) |
+| **M17** | Medium | Kraft's Inequality and Exact Validation | [M17_IEEE.pdf](solution/Huffman/M17_IEEE.pdf) |
+| **XM08** | Medium | RFC 1951 Canonical Huffman Decoder from Code Length Table | [XM08_IEEE.pdf](solution/Huffman/XM08_IEEE.pdf) |
+| **V02** | Hard | Length-Limited Huffman Coding (Package-Merge) | [V02_IEEE.pdf](solution/Huffman/V02_IEEE.pdf) |
+| **V19** | Hard | Optimal Alphabetic Prefix Code (Knuth DP) | [V19_IEEE.pdf](solution/Huffman/V19_IEEE.pdf) |
+| **XH08** | Hard | Dynamic Adaptive Huffman Coding (FGK Algorithm) | [XH08_IEEE.pdf](solution/Huffman/XH08_IEEE.pdf) |
 
 ### Complete Runtime Table — All 180 Problems (10× Benchmark, in seconds)
 
@@ -236,16 +251,16 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | Fourier | **FH11** | Hard | Blockwise 8 x 8 2D DCT-II and Zigzag AC Energy | `0.0462` | `0.0152` | `3.0×` | `0.606` | `0.214` | [PY](solution/Fourier/FH11_solution.py) · [RS](solution/Fourier/FH11_solution.rs) · [IEEE](solution/Fourier/FH11_IEEE.pdf) |
 | Fourier | **FH15** | Hard | Echo Detection via Real Power Cepstrum | `0.0456` | `0.0152` | `3.0×` | `0.634` | `0.216` | [PY](solution/Fourier/FH15_solution.py) · [RS](solution/Fourier/FH15_solution.rs) · [IEEE](solution/Fourier/FH15_IEEE.pdf) |
 | Fourier | **XH17** | Hard | Sub-Sample Circular Time Delay via Fourier Phase (0.01 Precision) | `0.0346` | `0.0073` | `4.8×` | `0.459` | `0.106` | [PY](solution/Fourier/XH17_solution.py) · [RS](solution/Fourier/XH17_solution.rs) · [IEEE](solution/Fourier/XH17_IEEE.pdf) |
-| Huffman | **XE09** | Easy | Encoding and Bit Counting with a Given Prefix Codebook | `0.0432` | `0.0154` | `2.8×` | `0.619` | `0.220` | [PY](solution/Huffman/XE09_solution.py) · [RS](solution/Huffman/XE09_solution.rs) |
-| Huffman | **XE10** | Easy | Prefix-Free Validator for Binary Codebooks | `0.0421` | `0.0181` | `2.3×` | `0.562` | `0.220` | [PY](solution/Huffman/XE10_solution.py) · [RS](solution/Huffman/XE10_solution.rs) |
-| Huffman | **M01** | Medium | Optimal Huffman Total Bit Length | `0.0976` | `0.0188` | `5.2×` | `0.758` | `0.225` | [PY](solution/Huffman/M01_solution.py) · [RS](solution/Huffman/M01_solution.rs) |
-| Huffman | **M02** | Medium | Canonical Huffman Codes (RFC 1951) | `0.0441` | `0.0173` | `2.5×` | `0.578` | `0.221` | [PY](solution/Huffman/M02_solution.py) · [RS](solution/Huffman/M02_solution.rs) |
-| Huffman | **M03** | Medium | Prefix Code Decoding with a Binary Trie | `0.0441` | `0.0161` | `2.7×` | `0.601` | `0.214` | [PY](solution/Huffman/M03_solution.py) · [RS](solution/Huffman/M03_solution.rs) |
-| Huffman | **M17** | Medium | Kraft's Inequality and Exact Validation | `0.0441` | `0.0155` | `2.8×` | `0.582` | `0.194` | [PY](solution/Huffman/M17_solution.py) · [RS](solution/Huffman/M17_solution.rs) |
-| Huffman | **XM08** | Medium | RFC 1951 Canonical Huffman Decoder from Code Length Table | `0.0547` | `0.0151` | `3.6×` | `0.601` | `0.212` | [PY](solution/Huffman/XM08_solution.py) · [RS](solution/Huffman/XM08_solution.rs) |
-| Huffman | **V02** | Hard | Length-Limited Huffman Coding (Package-Merge) | `0.0417` | `0.0142` | `2.9×` | `0.573` | `0.200` | [PY](solution/Huffman/V02_solution.py) · [RS](solution/Huffman/V02_solution.rs) |
-| Huffman | **V19** | Hard | Optimal Alphabetic Prefix Code (Knuth DP) | `0.0465` | `0.0153` | `3.0×` | `0.614` | `0.217` | [PY](solution/Huffman/V19_solution.py) · [RS](solution/Huffman/V19_solution.rs) |
-| Huffman | **XH08** | Hard | Dynamic Adaptive Huffman Coding (FGK Algorithm) | `0.0272` | `0.0225` | `1.2×` | `0.410` | `0.286` | [PY](solution/Huffman/XH08_solution.py) · [RS](solution/Huffman/XH08_solution.rs) |
+| Huffman | **XE09** | Easy | Encoding and Bit Counting with a Given Prefix Codebook | `0.0432` | `0.0154` | `2.8×` | `0.619` | `0.220` | [PY](solution/Huffman/XE09_solution.py) · [RS](solution/Huffman/XE09_solution.rs) · [IEEE](solution/Huffman/XE09_IEEE.pdf) |
+| Huffman | **XE10** | Easy | Prefix-Free Validator for Binary Codebooks | `0.0421` | `0.0181` | `2.3×` | `0.562` | `0.220` | [PY](solution/Huffman/XE10_solution.py) · [RS](solution/Huffman/XE10_solution.rs) · [IEEE](solution/Huffman/XE10_IEEE.pdf) |
+| Huffman | **M01** | Medium | Optimal Huffman Total Bit Length | `0.0976` | `0.0188` | `5.2×` | `0.758` | `0.225` | [PY](solution/Huffman/M01_solution.py) · [RS](solution/Huffman/M01_solution.rs) · [IEEE](solution/Huffman/M01_IEEE.pdf) |
+| Huffman | **M02** | Medium | Canonical Huffman Codes (RFC 1951) | `0.0441` | `0.0173` | `2.5×` | `0.578` | `0.221` | [PY](solution/Huffman/M02_solution.py) · [RS](solution/Huffman/M02_solution.rs) · [IEEE](solution/Huffman/M02_IEEE.pdf) |
+| Huffman | **M03** | Medium | Prefix Code Decoding with a Binary Trie | `0.0441` | `0.0161` | `2.7×` | `0.601` | `0.214` | [PY](solution/Huffman/M03_solution.py) · [RS](solution/Huffman/M03_solution.rs) · [IEEE](solution/Huffman/M03_IEEE.pdf) |
+| Huffman | **M17** | Medium | Kraft's Inequality and Exact Validation | `0.0441` | `0.0155` | `2.8×` | `0.582` | `0.194` | [PY](solution/Huffman/M17_solution.py) · [RS](solution/Huffman/M17_solution.rs) · [IEEE](solution/Huffman/M17_IEEE.pdf) |
+| Huffman | **XM08** | Medium | RFC 1951 Canonical Huffman Decoder from Code Length Table | `0.0547` | `0.0151` | `3.6×` | `0.601` | `0.212` | [PY](solution/Huffman/XM08_solution.py) · [RS](solution/Huffman/XM08_solution.rs) · [IEEE](solution/Huffman/XM08_IEEE.pdf) |
+| Huffman | **V02** | Hard | Length-Limited Huffman Coding (Package-Merge) | `0.0417` | `0.0142` | `2.9×` | `0.573` | `0.200` | [PY](solution/Huffman/V02_solution.py) · [RS](solution/Huffman/V02_solution.rs) · [IEEE](solution/Huffman/V02_IEEE.pdf) |
+| Huffman | **V19** | Hard | Optimal Alphabetic Prefix Code (Knuth DP) | `0.0465` | `0.0153` | `3.0×` | `0.614` | `0.217` | [PY](solution/Huffman/V19_solution.py) · [RS](solution/Huffman/V19_solution.rs) · [IEEE](solution/Huffman/V19_IEEE.pdf) |
+| Huffman | **XH08** | Hard | Dynamic Adaptive Huffman Coding (FGK Algorithm) | `0.0272` | `0.0225` | `1.2×` | `0.410` | `0.286` | [PY](solution/Huffman/XH08_solution.py) · [RS](solution/Huffman/XH08_solution.rs) · [IEEE](solution/Huffman/XH08_IEEE.pdf) |
 | Image | **E15** | Easy | Bitplane Slicing of a Grayscale Image | `0.0517` | `0.0162` | `3.2×` | `0.617` | `0.214` | [PY](solution/Image/E15_solution.py) · [RS](solution/Image/E15_solution.rs) · [IEEE](solution/Image/E15_IEEE.pdf) |
 | Image | **E20** | Easy | Zig-Zag Scan of an Image Block (JPEG Zig-Zag) | `0.0461` | `0.0189` | `2.4×` | `0.648` | `0.228` | [PY](solution/Image/E20_solution.py) · [RS](solution/Image/E20_solution.rs) · [IEEE](solution/Image/E20_IEEE.pdf) |
 | Image | **XE07** | Easy | Binary Fax Scanline Coding (CCITT RLE Warm-up) | `0.0398` | `0.0148` | `2.7×` | `0.562` | `0.205` | [PY](solution/Image/XE07_solution.py) · [RS](solution/Image/XE07_solution.rs) · [IEEE](solution/Image/XE07_IEEE.pdf) |
