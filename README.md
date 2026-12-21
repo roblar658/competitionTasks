@@ -6,7 +6,7 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 - **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 180 problems (**540 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
 - **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
 - **Uncontended final 10× benchmark:** All **360 winning solutions** (180 Python 3 + 180 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
-- **IEEE Technical Papers (FFT, Fourier, Wavelet, Image & Huffman Series — 75 Papers):** All problems in [`solution/FFT/`](solution/FFT) (18), [`solution/Fourier/`](solution/Fourier) (18), [`solution/Wavelet/`](solution/Wavelet) (19), [`solution/Image/`](solution/Image) (10), and [`solution/Huffman/`](solution/Huffman) (10) include a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and engineering/scientific applications.
+- **IEEE Technical Papers (FFT, Fourier, Wavelet, Image, Huffman & Arithmetic Series — 81 Papers):** All problems in [`solution/FFT/`](solution/FFT) (18), [`solution/Fourier/`](solution/Fourier) (18), [`solution/Wavelet/`](solution/Wavelet) (19), [`solution/Image/`](solution/Image) (10), [`solution/Huffman/`](solution/Huffman) (10), and [`solution/Arithmetic/`](solution/Arithmetic) (6) include a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and engineering/scientific applications.
 
 ### Overall Summary
 
@@ -40,7 +40,7 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | [`solution/Transform/`](solution/Transform) | 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
 | [`solution/Wavelet/`](solution/Wavelet) | 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
 
-### IEEE Technical Papers (75 Papers, 2 Pages Each)
+### IEEE Technical Papers (81 Papers, 2 Pages Each)
 
 *Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications.*
 
@@ -144,6 +144,17 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | **V19** | Hard | Optimal Alphabetic Prefix Code (Knuth DP) | [V19_IEEE.pdf](solution/Huffman/V19_IEEE.pdf) |
 | **XH08** | Hard | Dynamic Adaptive Huffman Coding (FGK Algorithm) | [XH08_IEEE.pdf](solution/Huffman/XH08_IEEE.pdf) |
 
+#### Arithmetic Series (6 Papers — [`solution/Arithmetic/`](solution/Arithmetic))
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **XE03** | Easy | Exact Rational Interval in Arithmetic Coding | [XE03_IEEE.pdf](solution/Arithmetic/XE03_IEEE.pdf) |
+| **XE04** | Easy | Frequency Table Normalization for Arithmetic Coding | [XE04_IEEE.pdf](solution/Arithmetic/XE04_IEEE.pdf) |
+| **XM02** | Medium | Adaptive Order-0 32-Bit Arithmetic Coding | [XM02_IEEE.pdf](solution/Arithmetic/XM02_IEEE.pdf) |
+| **V05** | Hard | 32-Bit Integer Arithmetic Coding (E1/E2/E3) | [V05_IEEE.pdf](solution/Arithmetic/V05_IEEE.pdf) |
+| **V06** | Hard | Decoding 32-Bit Arithmetic Coding | [V06_IEEE.pdf](solution/Arithmetic/V06_IEEE.pdf) |
+| **XH02** | Hard | Context-Adaptive Binary Arithmetic Coding (Order-K CABAC Core) | [XH02_IEEE.pdf](solution/Arithmetic/XH02_IEEE.pdf) |
+
 ### Complete Runtime Table — All 180 Problems (10× Benchmark, in seconds)
 
 | Category | Code | Difficulty | Problem | Python 3 Peak (s) | Rust Peak (s) | Speedup | Python 3 Total 16t (s) | Rust Total 16t (s) | Solutions |
@@ -154,12 +165,12 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | ANS | **V08** | Hard | Streaming rANS Encoding (Asymmetric Numeral Systems) | `0.0579` | `0.0158` | `3.7×` | `0.645` | `0.206` | [PY](solution/ANS/V08_solution.py) · [RS](solution/ANS/V08_solution.rs) |
 | ANS | **V09** | Hard | Streaming rANS Decoding in O(N) | `0.0496` | `0.0138` | `3.6×` | `0.633` | `0.191` | [PY](solution/ANS/V09_solution.py) · [RS](solution/ANS/V09_solution.rs) |
 | ANS | **XH01** | Hard | 4-Way Parallel (SIMD-Interleaved) Streaming rANS Coding | `0.0279` | `0.0174` | `1.6×` | `0.402` | `0.230` | [PY](solution/ANS/XH01_solution.py) · [RS](solution/ANS/XH01_solution.rs) |
-| Arithmetic | **XE03** | Easy | Exact Rational Interval in Arithmetic Coding | `0.0390` | `0.0154` | `2.5×` | `0.556` | `0.216` | [PY](solution/Arithmetic/XE03_solution.py) · [RS](solution/Arithmetic/XE03_solution.rs) |
-| Arithmetic | **XE04** | Easy | Frequency Table Normalization for Arithmetic Coding | `0.0369` | `0.0166` | `2.2×` | `0.551` | `0.223` | [PY](solution/Arithmetic/XE04_solution.py) · [RS](solution/Arithmetic/XE04_solution.rs) |
-| Arithmetic | **XM02** | Medium | Adaptive Order-0 32-Bit Arithmetic Coding | `0.0631` | `0.0148` | `4.3×` | `0.635` | `0.218` | [PY](solution/Arithmetic/XM02_solution.py) · [RS](solution/Arithmetic/XM02_solution.rs) |
-| Arithmetic | **V05** | Hard | 32-Bit Integer Arithmetic Coding (E1/E2/E3) | `0.0971` | `0.0179` | `5.4×` | `0.817` | `0.221` | [PY](solution/Arithmetic/V05_solution.py) · [RS](solution/Arithmetic/V05_solution.rs) |
-| Arithmetic | **V06** | Hard | Decoding 32-Bit Arithmetic Coding | `0.1700` | `0.0166` | `10.2×` | `0.817` | `0.221` | [PY](solution/Arithmetic/V06_solution.py) · [RS](solution/Arithmetic/V06_solution.rs) |
-| Arithmetic | **XH02** | Hard | Context-Adaptive Binary Arithmetic Coding (Order-K CABAC Core) | `0.0275` | `0.0196` | `1.4×` | `0.408` | `0.258` | [PY](solution/Arithmetic/XH02_solution.py) · [RS](solution/Arithmetic/XH02_solution.rs) |
+| Arithmetic | **XE03** | Easy | Exact Rational Interval in Arithmetic Coding | `0.0390` | `0.0154` | `2.5×` | `0.556` | `0.216` | [PY](solution/Arithmetic/XE03_solution.py) · [RS](solution/Arithmetic/XE03_solution.rs) · [IEEE](solution/Arithmetic/XE03_IEEE.pdf) |
+| Arithmetic | **XE04** | Easy | Frequency Table Normalization for Arithmetic Coding | `0.0369` | `0.0166` | `2.2×` | `0.551` | `0.223` | [PY](solution/Arithmetic/XE04_solution.py) · [RS](solution/Arithmetic/XE04_solution.rs) · [IEEE](solution/Arithmetic/XE04_IEEE.pdf) |
+| Arithmetic | **XM02** | Medium | Adaptive Order-0 32-Bit Arithmetic Coding | `0.0631` | `0.0148` | `4.3×` | `0.635` | `0.218` | [PY](solution/Arithmetic/XM02_solution.py) · [RS](solution/Arithmetic/XM02_solution.rs) · [IEEE](solution/Arithmetic/XM02_IEEE.pdf) |
+| Arithmetic | **V05** | Hard | 32-Bit Integer Arithmetic Coding (E1/E2/E3) | `0.0971` | `0.0179` | `5.4×` | `0.817` | `0.221` | [PY](solution/Arithmetic/V05_solution.py) · [RS](solution/Arithmetic/V05_solution.rs) · [IEEE](solution/Arithmetic/V05_IEEE.pdf) |
+| Arithmetic | **V06** | Hard | Decoding 32-Bit Arithmetic Coding | `0.1700` | `0.0166` | `10.2×` | `0.817` | `0.221` | [PY](solution/Arithmetic/V06_solution.py) · [RS](solution/Arithmetic/V06_solution.rs) · [IEEE](solution/Arithmetic/V06_IEEE.pdf) |
+| Arithmetic | **XH02** | Hard | Context-Adaptive Binary Arithmetic Coding (Order-K CABAC Core) | `0.0275` | `0.0196` | `1.4×` | `0.408` | `0.258` | [PY](solution/Arithmetic/XH02_solution.py) · [RS](solution/Arithmetic/XH02_solution.rs) · [IEEE](solution/Arithmetic/XH02_IEEE.pdf) |
 | BWT | **XE05** | Easy | Cyclic BWT Matrix for Short Strings | `0.0426` | `0.0168` | `2.5×` | `0.566` | `0.214` | [PY](solution/BWT/XE05_solution.py) · [RS](solution/BWT/XE05_solution.rs) |
 | BWT | **XE06** | Easy | First Column (F) and LF Pointer Table | `0.0390` | `0.0149` | `2.6×` | `0.570` | `0.208` | [PY](solution/BWT/XE06_solution.py) · [RS](solution/BWT/XE06_solution.rs) |
 | BWT | **M11** | Medium | Burrows-Wheeler Transform (BWT) | `0.0437` | `0.0187` | `2.3×` | `0.578` | `0.213` | [PY](solution/BWT/M11_solution.py) · [RS](solution/BWT/M11_solution.rs) |
