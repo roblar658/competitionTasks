@@ -6,14 +6,14 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 - **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 180 problems (**540 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
 - **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
 - **Uncontended final 10× benchmark:** All **360 winning solutions** (180 Python 3 + 180 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
-- **IEEE Technical Papers (149 Papers):** Standalone **2-page IEEE two-column technical papers** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and real-world applications across [`ANS`](solution/ANS) (6), [`Arithmetic`](solution/Arithmetic) (6), [`BWT`](solution/BWT) (8), [`Dictionary`](solution/Dictionary) (9), [`Entropy`](solution/Entropy) (7), [`FFT`](solution/FFT) (18), [`Fourier`](solution/Fourier) (18), [`Huffman`](solution/Huffman) (10), [`Image`](solution/Image) (10), [`LZ`](solution/LZ) (7), [`Optimal_Parsing`](solution/Optimal_Parsing) (9), [`Prediction`](solution/Prediction) (7), [`RLE`](solution/RLE) (8), [`Transform`](solution/Transform) (7), [`Wavelet`](solution/Wavelet) (19).
+- **IEEE Technical Papers (Complete 180-Paper Collection):** Every one of the **180 problems across all 17 categories** includes a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, verified complexity & 16-test (`10×`) benchmarks, and engineering/scientific applications.
 
 ### Overall Summary
 
 | Metric | Python 3 | Rust (`rustc -O`) | Rust Speedup |
 | :--- | ---: | ---: | ---: |
 | **Problems solved (16/16 AC)** | 180 / 180 | 180 / 180 | — |
-| **IEEE 2-page technical papers** | 149 / 180 | *(Gemini, AI made by Google)* | — |
+| **IEEE 2-page technical papers** | 180 / 180 | *(Gemini, AI made by Google)* | — |
 | **Median peak test time** | `0.0462 s` | `0.0161 s` | `2.93×` |
 | **Mean peak test time** | `0.0610 s` | `0.0168 s` | `3.57×` |
 | **Sum of peak test times (180 problems)** | `10.974 s` | `3.030 s` | `3.62×` |
@@ -26,8 +26,8 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | [`solution/ANS/`](solution/ANS) | 6 | 6 / 6 | `0.0438 s` | `0.0160 s` | `2.73×` |
 | [`solution/Arithmetic/`](solution/Arithmetic) | 6 | 6 / 6 | `0.0723 s` | `0.0168 s` | `4.30×` |
 | [`solution/BWT/`](solution/BWT) | 8 | 8 / 8 | `0.0637 s` | `0.0191 s` | `3.34×` |
-| [`solution/Bit_Coding/`](solution/Bit_Coding) | 13 | 0 / 13 | `0.0546 s` | `0.0189 s` | `2.88×` |
-| [`solution/DWT/`](solution/DWT) | 18 | 0 / 18 | `0.0495 s` | `0.0152 s` | `3.25×` |
+| [`solution/Bit_Coding/`](solution/Bit_Coding) | 13 | 13 / 13 | `0.0546 s` | `0.0189 s` | `2.88×` |
+| [`solution/DWT/`](solution/DWT) | 18 | 18 / 18 | `0.0495 s` | `0.0152 s` | `3.25×` |
 | [`solution/Dictionary/`](solution/Dictionary) | 9 | 9 / 9 | `0.0813 s` | `0.0180 s` | `4.52×` |
 | [`solution/Entropy/`](solution/Entropy) | 7 | 7 / 7 | `0.0437 s` | `0.0168 s` | `2.60×` |
 | [`solution/FFT/`](solution/FFT) | 18 | 18 / 18 | `0.1014 s` | `0.0178 s` | `5.70×` |
@@ -41,7 +41,7 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | [`solution/Transform/`](solution/Transform) | 7 | 7 / 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
 | [`solution/Wavelet/`](solution/Wavelet) | 19 | 19 / 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
 
-### IEEE Technical Papers (149 Papers, 2 Pages Each)
+### IEEE Technical Papers (180 Papers, 2 Pages Each)
 
 *Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications.*
 
@@ -86,6 +86,53 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | **V03** | Hard | Fast BWT with Suffix Array — O(N log N) | [V03_IEEE.pdf](solution/BWT/V03_IEEE.pdf) |
 | **V04** | Hard | FM-Index: Searching Directly in BWT-Compressed Text | [V04_IEEE.pdf](solution/BWT/V04_IEEE.pdf) |
 | **XH03** | Hard | Pattern Matching Directly on RLE-Compressed BWT (RLBWT / FM-Index) | [XH03_IEEE.pdf](solution/BWT/XH03_IEEE.pdf) |
+
+</details>
+
+<details>
+<summary><strong>Bit Coding Series (13 Papers — <code>solution/Bit_Coding/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **E05** | Easy | ZigZag Encoding to Unsigned Integers | [E05_IEEE.pdf](solution/Bit_Coding/E05_IEEE.pdf) |
+| **E06** | Easy | ZigZag Decoding Back to Signed Integers | [E06_IEEE.pdf](solution/Bit_Coding/E06_IEEE.pdf) |
+| **E07** | Easy | Unary Coding of Small Values | [E07_IEEE.pdf](solution/Bit_Coding/E07_IEEE.pdf) |
+| **E08** | Easy | Elias Gamma Encoding | [E08_IEEE.pdf](solution/Bit_Coding/E08_IEEE.pdf) |
+| **E09** | Easy | Elias Gamma Decoding | [E09_IEEE.pdf](solution/Bit_Coding/E09_IEEE.pdf) |
+| **E10** | Easy | Variable-Length Byte Encoding (LEB128) | [E10_IEEE.pdf](solution/Bit_Coding/E10_IEEE.pdf) |
+| **E11** | Easy | Decoding an LEB128 Stream | [E11_IEEE.pdf](solution/Bit_Coding/E11_IEEE.pdf) |
+| **E14** | Easy | Fixed-Width Bit Packing | [E14_IEEE.pdf](solution/Bit_Coding/E14_IEEE.pdf) |
+| **M04** | Medium | Elias Delta Coding for Large Integers | [M04_IEEE.pdf](solution/Bit_Coding/M04_IEEE.pdf) |
+| **M05** | Medium | Optimal Golomb-Rice Parameter | [M05_IEEE.pdf](solution/Bit_Coding/M05_IEEE.pdf) |
+| **XM05** | Medium | Fibonacci Coding and Decoding (Zeckendorf) | [XM05_IEEE.pdf](solution/Bit_Coding/XM05_IEEE.pdf) |
+| **XH05** | Hard | Elias-Fano Compressed Monotone Integer Sequence (Access & NextGEQ) | [XH05_IEEE.pdf](solution/Bit_Coding/XH05_IEEE.pdf) |
+| **XH06** | Hard | Optimal Prefix Code with Unequal Bit Costs (Golin-Rote DP) | [XH06_IEEE.pdf](solution/Bit_Coding/XH06_IEEE.pdf) |
+
+</details>
+
+<details>
+<summary><strong>DWT Series (18 Papers — <code>solution/DWT/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **FE04** | Easy | Inverse 1-Level Integer Haar DWT | [FE04_IEEE.pdf](solution/DWT/FE04_IEEE.pdf) |
+| **FE08** | Easy | Hard and Soft Wavelet Thresholding (Denoising) | [FE08_IEEE.pdf](solution/DWT/FE08_IEEE.pdf) |
+| **FE12** | Easy | Dyadic Subband Energy in a DWT Tree | [FE12_IEEE.pdf](solution/DWT/FE12_IEEE.pdf) |
+| **FE17** | Easy | Zero-Tree Detector in 1D DWT | [FE17_IEEE.pdf](solution/DWT/FE17_IEEE.pdf) |
+| **FE20** | Easy | Inverse 1-Level Le Gall 5/3 Integer Lifting | [FE20_IEEE.pdf](solution/DWT/FE20_IEEE.pdf) |
+| **XE20** | Easy | DWT Pyramid Dimensions for Arbitrary 2D Images | [XE20_IEEE.pdf](solution/DWT/XE20_IEEE.pdf) |
+| **FM04** | Medium | Multi-Level Lossless Le Gall 5/3 Integer DWT (Including Odd Lengths) | [FM04_IEEE.pdf](solution/DWT/FM04_IEEE.pdf) |
+| **FM05** | Medium | Inverse Multi-Level Lossless Le Gall 5/3 Integer DWT | [FM05_IEEE.pdf](solution/DWT/FM05_IEEE.pdf) |
+| **FM13** | Medium | Stationary Wavelet Transform (SWT / À Trous Shift-Invariant Haar) | [FM13_IEEE.pdf](solution/DWT/FM13_IEEE.pdf) |
+| **FM17** | Medium | 2D Lossless Le Gall 5/3 Integer DWT (1 Level) | [FM17_IEEE.pdf](solution/DWT/FM17_IEEE.pdf) |
+| **FM18** | Medium | Inverse 2D Lossless Le Gall 5/3 Integer DWT (1 Level) | [FM18_IEEE.pdf](solution/DWT/FM18_IEEE.pdf) |
+| **XM20** | Medium | Quantized Dead-Zone 1D Le Gall 5/3 DWT and Reconstruction Error (SSE) | [XM20_IEEE.pdf](solution/DWT/XM20_IEEE.pdf) |
+| **FH05** | Hard | Exact Q16 Fixed-Point CDF 9/7 4-Step Lifting (JPEG 2000) | [FH05_IEEE.pdf](solution/DWT/FH05_IEEE.pdf) |
+| **FH10** | Hard | Arbitrary-Size (R x C) Multi-Level 2D Le Gall 5/3 DWT | [FH10_IEEE.pdf](solution/DWT/FH10_IEEE.pdf) |
+| **FH12** | Hard | Inverse Arbitrary-Size (R x C) Multi-Level 2D Le Gall 5/3 DWT | [FH12_IEEE.pdf](solution/DWT/FH12_IEEE.pdf) |
+| **FH16** | Hard | Optimal Bit Allocation for DWT Subbands (Rate-Distortion DP) | [FH16_IEEE.pdf](solution/DWT/FH16_IEEE.pdf) |
+| **FH20** | Hard | 2D Haar Quadtree Wavelet Packet Best-Basis DP | [FH20_IEEE.pdf](solution/DWT/FH20_IEEE.pdf) |
+| **XH20** | Hard | 100% Lossless Q16 Fixed-Point CDF 9/7 Lifting (Forward and Inverse) | [XH20_IEEE.pdf](solution/DWT/XH20_IEEE.pdf) |
 
 </details>
 
@@ -338,37 +385,37 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | BWT | **V03** | Hard | Fast BWT with Suffix Array — O(N log N) | `0.1610` | `0.0223` | `7.2×` | `1.134` | `0.244` | [PY](solution/BWT/V03_solution.py) · [RS](solution/BWT/V03_solution.rs) · [IEEE](solution/BWT/V03_IEEE.pdf) |
 | BWT | **V04** | Hard | FM-Index: Searching Directly in BWT-Compressed Text | `0.0722` | `0.0164` | `4.4×` | `0.734` | `0.219` | [PY](solution/BWT/V04_solution.py) · [RS](solution/BWT/V04_solution.rs) · [IEEE](solution/BWT/V04_IEEE.pdf) |
 | BWT | **XH03** | Hard | Pattern Matching Directly on RLE-Compressed BWT (RLBWT / FM-Index) | `0.0356` | `0.0278` | `1.3×` | `0.449` | `0.285` | [PY](solution/BWT/XH03_solution.py) · [RS](solution/BWT/XH03_solution.rs) · [IEEE](solution/BWT/XH03_IEEE.pdf) |
-| Bit Coding | **E05** | Easy | ZigZag Encoding to Unsigned Integers | `0.0815` | `0.0262` | `3.1×` | `0.659` | `0.238` | [PY](solution/Bit_Coding/E05_solution.py) · [RS](solution/Bit_Coding/E05_solution.rs) |
-| Bit Coding | **E06** | Easy | ZigZag Decoding Back to Signed Integers | `0.0949` | `0.0268` | `3.5×` | `0.766` | `0.252` | [PY](solution/Bit_Coding/E06_solution.py) · [RS](solution/Bit_Coding/E06_solution.rs) |
-| Bit Coding | **E07** | Easy | Unary Coding of Small Values | `0.0480` | `0.0155` | `3.1×` | `0.639` | `0.215` | [PY](solution/Bit_Coding/E07_solution.py) · [RS](solution/Bit_Coding/E07_solution.rs) |
-| Bit Coding | **E08** | Easy | Elias Gamma Encoding | `0.0446` | `0.0167` | `2.7×` | `0.598` | `0.217` | [PY](solution/Bit_Coding/E08_solution.py) · [RS](solution/Bit_Coding/E08_solution.rs) |
-| Bit Coding | **E09** | Easy | Elias Gamma Decoding | `0.0425` | `0.0158` | `2.7×` | `0.585` | `0.221` | [PY](solution/Bit_Coding/E09_solution.py) · [RS](solution/Bit_Coding/E09_solution.rs) |
-| Bit Coding | **E10** | Easy | Variable-Length Byte Encoding (LEB128) | `0.0683` | `0.0163` | `4.2×` | `0.627` | `0.213` | [PY](solution/Bit_Coding/E10_solution.py) · [RS](solution/Bit_Coding/E10_solution.rs) |
-| Bit Coding | **E11** | Easy | Decoding an LEB128 Stream | `0.0728` | `0.0250` | `2.9×` | `0.717` | `0.223` | [PY](solution/Bit_Coding/E11_solution.py) · [RS](solution/Bit_Coding/E11_solution.rs) |
-| Bit Coding | **E14** | Easy | Fixed-Width Bit Packing | `0.0541` | `0.0177` | `3.1×` | `0.631` | `0.230` | [PY](solution/Bit_Coding/E14_solution.py) · [RS](solution/Bit_Coding/E14_solution.rs) |
-| Bit Coding | **M04** | Medium | Elias Delta Coding for Large Integers | `0.0434` | `0.0154` | `2.8×` | `0.594` | `0.220` | [PY](solution/Bit_Coding/M04_solution.py) · [RS](solution/Bit_Coding/M04_solution.rs) |
-| Bit Coding | **M05** | Medium | Optimal Golomb-Rice Parameter | `0.0504` | `0.0163` | `3.1×` | `0.648` | `0.219` | [PY](solution/Bit_Coding/M05_solution.py) · [RS](solution/Bit_Coding/M05_solution.rs) |
-| Bit Coding | **XM05** | Medium | Fibonacci Coding and Decoding (Zeckendorf) | `0.0420` | `0.0153` | `2.7×` | `0.580` | `0.208` | [PY](solution/Bit_Coding/XM05_solution.py) · [RS](solution/Bit_Coding/XM05_solution.rs) |
-| Bit Coding | **XH05** | Hard | Elias-Fano Compressed Monotone Integer Sequence (Access & NextGEQ) | `0.0373` | `0.0206` | `1.8×` | `0.429` | `0.269` | [PY](solution/Bit_Coding/XH05_solution.py) · [RS](solution/Bit_Coding/XH05_solution.rs) |
-| Bit Coding | **XH06** | Hard | Optimal Prefix Code with Unequal Bit Costs (Golin-Rote DP) | `0.0296` | `0.0184` | `1.6×` | `0.444` | `0.253` | [PY](solution/Bit_Coding/XH06_solution.py) · [RS](solution/Bit_Coding/XH06_solution.rs) |
-| DWT | **FE04** | Easy | Inverse 1-Level Integer Haar DWT | `0.0450` | `0.0158` | `2.9×` | `0.609` | `0.208` | [PY](solution/DWT/FE04_solution.py) · [RS](solution/DWT/FE04_solution.rs) |
-| DWT | **FE08** | Easy | Hard and Soft Wavelet Thresholding (Denoising) | `0.0454` | `0.0149` | `3.0×` | `0.576` | `0.214` | [PY](solution/DWT/FE08_solution.py) · [RS](solution/DWT/FE08_solution.rs) |
-| DWT | **FE12** | Easy | Dyadic Subband Energy in a DWT Tree | `0.0487` | `0.0140` | `3.5×` | `0.623` | `0.210` | [PY](solution/DWT/FE12_solution.py) · [RS](solution/DWT/FE12_solution.rs) |
-| DWT | **FE17** | Easy | Zero-Tree Detector in 1D DWT | `0.0376` | `0.0144` | `2.6×` | `0.555` | `0.206` | [PY](solution/DWT/FE17_solution.py) · [RS](solution/DWT/FE17_solution.rs) |
-| DWT | **FE20** | Easy | Inverse 1-Level Le Gall 5/3 Integer Lifting | `0.0468` | `0.0160` | `2.9×` | `0.582` | `0.214` | [PY](solution/DWT/FE20_solution.py) · [RS](solution/DWT/FE20_solution.rs) |
-| DWT | **XE20** | Easy | DWT Pyramid Dimensions for Arbitrary 2D Images | `0.0481` | `0.0180` | `2.7×` | `0.575` | `0.239` | [PY](solution/DWT/XE20_solution.py) · [RS](solution/DWT/XE20_solution.rs) |
-| DWT | **FM04** | Medium | Multi-Level Lossless Le Gall 5/3 Integer DWT (Including Odd Lengths) | `0.0459` | `0.0162` | `2.8×` | `0.622` | `0.223` | [PY](solution/DWT/FM04_solution.py) · [RS](solution/DWT/FM04_solution.rs) |
-| DWT | **FM05** | Medium | Inverse Multi-Level Lossless Le Gall 5/3 Integer DWT | `0.0497` | `0.0149` | `3.3×` | `0.652` | `0.200` | [PY](solution/DWT/FM05_solution.py) · [RS](solution/DWT/FM05_solution.rs) |
-| DWT | **FM13** | Medium | Stationary Wavelet Transform (SWT / À Trous Shift-Invariant Haar) | `0.0447` | `0.0174` | `2.6×` | `0.599` | `0.216` | [PY](solution/DWT/FM13_solution.py) · [RS](solution/DWT/FM13_solution.rs) |
-| DWT | **FM17** | Medium | 2D Lossless Le Gall 5/3 Integer DWT (1 Level) | `0.0462` | `0.0158` | `2.9×` | `0.634` | `0.222` | [PY](solution/DWT/FM17_solution.py) · [RS](solution/DWT/FM17_solution.rs) |
-| DWT | **FM18** | Medium | Inverse 2D Lossless Le Gall 5/3 Integer DWT (1 Level) | `0.0485` | `0.0151` | `3.2×` | `0.611` | `0.217` | [PY](solution/DWT/FM18_solution.py) · [RS](solution/DWT/FM18_solution.rs) |
-| DWT | **XM20** | Medium | Quantized Dead-Zone 1D Le Gall 5/3 DWT and Reconstruction Error (SSE) | `0.0351` | `0.0158` | `2.2×` | `0.437` | `0.212` | [PY](solution/DWT/XM20_solution.py) · [RS](solution/DWT/XM20_solution.rs) |
-| DWT | **FH05** | Hard | Exact Q16 Fixed-Point CDF 9/7 4-Step Lifting (JPEG 2000) | `0.0524` | `0.0155` | `3.4×` | `0.580` | `0.218` | [PY](solution/DWT/FH05_solution.py) · [RS](solution/DWT/FH05_solution.rs) |
-| DWT | **FH10** | Hard | Arbitrary-Size (R x C) Multi-Level 2D Le Gall 5/3 DWT | `0.0474` | `0.0162` | `2.9×` | `0.609` | `0.218` | [PY](solution/DWT/FH10_solution.py) · [RS](solution/DWT/FH10_solution.rs) |
-| DWT | **FH12** | Hard | Inverse Arbitrary-Size (R x C) Multi-Level 2D Le Gall 5/3 DWT | `0.0538` | `0.0136` | `3.9×` | `0.659` | `0.194` | [PY](solution/DWT/FH12_solution.py) · [RS](solution/DWT/FH12_solution.rs) |
-| DWT | **FH16** | Hard | Optimal Bit Allocation for DWT Subbands (Rate-Distortion DP) | `0.1227` | `0.0168` | `7.3×` | `0.783` | `0.219` | [PY](solution/DWT/FH16_solution.py) · [RS](solution/DWT/FH16_solution.rs) |
-| DWT | **FH20** | Hard | 2D Haar Quadtree Wavelet Packet Best-Basis DP | `0.0409` | `0.0170` | `2.4×` | `0.571` | `0.221` | [PY](solution/DWT/FH20_solution.py) · [RS](solution/DWT/FH20_solution.rs) |
-| DWT | **XH20** | Hard | 100% Lossless Q16 Fixed-Point CDF 9/7 Lifting (Forward and Inverse) | `0.0322` | `0.0071` | `4.6×` | `0.444` | `0.105` | [PY](solution/DWT/XH20_solution.py) · [RS](solution/DWT/XH20_solution.rs) |
+| Bit Coding | **E05** | Easy | ZigZag Encoding to Unsigned Integers | `0.0815` | `0.0262` | `3.1×` | `0.659` | `0.238` | [PY](solution/Bit_Coding/E05_solution.py) · [RS](solution/Bit_Coding/E05_solution.rs) · [IEEE](solution/Bit_Coding/E05_IEEE.pdf) |
+| Bit Coding | **E06** | Easy | ZigZag Decoding Back to Signed Integers | `0.0949` | `0.0268` | `3.5×` | `0.766` | `0.252` | [PY](solution/Bit_Coding/E06_solution.py) · [RS](solution/Bit_Coding/E06_solution.rs) · [IEEE](solution/Bit_Coding/E06_IEEE.pdf) |
+| Bit Coding | **E07** | Easy | Unary Coding of Small Values | `0.0480` | `0.0155` | `3.1×` | `0.639` | `0.215` | [PY](solution/Bit_Coding/E07_solution.py) · [RS](solution/Bit_Coding/E07_solution.rs) · [IEEE](solution/Bit_Coding/E07_IEEE.pdf) |
+| Bit Coding | **E08** | Easy | Elias Gamma Encoding | `0.0446` | `0.0167` | `2.7×` | `0.598` | `0.217` | [PY](solution/Bit_Coding/E08_solution.py) · [RS](solution/Bit_Coding/E08_solution.rs) · [IEEE](solution/Bit_Coding/E08_IEEE.pdf) |
+| Bit Coding | **E09** | Easy | Elias Gamma Decoding | `0.0425` | `0.0158` | `2.7×` | `0.585` | `0.221` | [PY](solution/Bit_Coding/E09_solution.py) · [RS](solution/Bit_Coding/E09_solution.rs) · [IEEE](solution/Bit_Coding/E09_IEEE.pdf) |
+| Bit Coding | **E10** | Easy | Variable-Length Byte Encoding (LEB128) | `0.0683` | `0.0163` | `4.2×` | `0.627` | `0.213` | [PY](solution/Bit_Coding/E10_solution.py) · [RS](solution/Bit_Coding/E10_solution.rs) · [IEEE](solution/Bit_Coding/E10_IEEE.pdf) |
+| Bit Coding | **E11** | Easy | Decoding an LEB128 Stream | `0.0728` | `0.0250` | `2.9×` | `0.717` | `0.223` | [PY](solution/Bit_Coding/E11_solution.py) · [RS](solution/Bit_Coding/E11_solution.rs) · [IEEE](solution/Bit_Coding/E11_IEEE.pdf) |
+| Bit Coding | **E14** | Easy | Fixed-Width Bit Packing | `0.0541` | `0.0177` | `3.1×` | `0.631` | `0.230` | [PY](solution/Bit_Coding/E14_solution.py) · [RS](solution/Bit_Coding/E14_solution.rs) · [IEEE](solution/Bit_Coding/E14_IEEE.pdf) |
+| Bit Coding | **M04** | Medium | Elias Delta Coding for Large Integers | `0.0434` | `0.0154` | `2.8×` | `0.594` | `0.220` | [PY](solution/Bit_Coding/M04_solution.py) · [RS](solution/Bit_Coding/M04_solution.rs) · [IEEE](solution/Bit_Coding/M04_IEEE.pdf) |
+| Bit Coding | **M05** | Medium | Optimal Golomb-Rice Parameter | `0.0504` | `0.0163` | `3.1×` | `0.648` | `0.219` | [PY](solution/Bit_Coding/M05_solution.py) · [RS](solution/Bit_Coding/M05_solution.rs) · [IEEE](solution/Bit_Coding/M05_IEEE.pdf) |
+| Bit Coding | **XM05** | Medium | Fibonacci Coding and Decoding (Zeckendorf) | `0.0420` | `0.0153` | `2.7×` | `0.580` | `0.208` | [PY](solution/Bit_Coding/XM05_solution.py) · [RS](solution/Bit_Coding/XM05_solution.rs) · [IEEE](solution/Bit_Coding/XM05_IEEE.pdf) |
+| Bit Coding | **XH05** | Hard | Elias-Fano Compressed Monotone Integer Sequence (Access & NextGEQ) | `0.0373` | `0.0206` | `1.8×` | `0.429` | `0.269` | [PY](solution/Bit_Coding/XH05_solution.py) · [RS](solution/Bit_Coding/XH05_solution.rs) · [IEEE](solution/Bit_Coding/XH05_IEEE.pdf) |
+| Bit Coding | **XH06** | Hard | Optimal Prefix Code with Unequal Bit Costs (Golin-Rote DP) | `0.0296` | `0.0184` | `1.6×` | `0.444` | `0.253` | [PY](solution/Bit_Coding/XH06_solution.py) · [RS](solution/Bit_Coding/XH06_solution.rs) · [IEEE](solution/Bit_Coding/XH06_IEEE.pdf) |
+| DWT | **FE04** | Easy | Inverse 1-Level Integer Haar DWT | `0.0450` | `0.0158` | `2.9×` | `0.609` | `0.208` | [PY](solution/DWT/FE04_solution.py) · [RS](solution/DWT/FE04_solution.rs) · [IEEE](solution/DWT/FE04_IEEE.pdf) |
+| DWT | **FE08** | Easy | Hard and Soft Wavelet Thresholding (Denoising) | `0.0454` | `0.0149` | `3.0×` | `0.576` | `0.214` | [PY](solution/DWT/FE08_solution.py) · [RS](solution/DWT/FE08_solution.rs) · [IEEE](solution/DWT/FE08_IEEE.pdf) |
+| DWT | **FE12** | Easy | Dyadic Subband Energy in a DWT Tree | `0.0487` | `0.0140` | `3.5×` | `0.623` | `0.210` | [PY](solution/DWT/FE12_solution.py) · [RS](solution/DWT/FE12_solution.rs) · [IEEE](solution/DWT/FE12_IEEE.pdf) |
+| DWT | **FE17** | Easy | Zero-Tree Detector in 1D DWT | `0.0376` | `0.0144` | `2.6×` | `0.555` | `0.206` | [PY](solution/DWT/FE17_solution.py) · [RS](solution/DWT/FE17_solution.rs) · [IEEE](solution/DWT/FE17_IEEE.pdf) |
+| DWT | **FE20** | Easy | Inverse 1-Level Le Gall 5/3 Integer Lifting | `0.0468` | `0.0160` | `2.9×` | `0.582` | `0.214` | [PY](solution/DWT/FE20_solution.py) · [RS](solution/DWT/FE20_solution.rs) · [IEEE](solution/DWT/FE20_IEEE.pdf) |
+| DWT | **XE20** | Easy | DWT Pyramid Dimensions for Arbitrary 2D Images | `0.0481` | `0.0180` | `2.7×` | `0.575` | `0.239` | [PY](solution/DWT/XE20_solution.py) · [RS](solution/DWT/XE20_solution.rs) · [IEEE](solution/DWT/XE20_IEEE.pdf) |
+| DWT | **FM04** | Medium | Multi-Level Lossless Le Gall 5/3 Integer DWT (Including Odd Lengths) | `0.0459` | `0.0162` | `2.8×` | `0.622` | `0.223` | [PY](solution/DWT/FM04_solution.py) · [RS](solution/DWT/FM04_solution.rs) · [IEEE](solution/DWT/FM04_IEEE.pdf) |
+| DWT | **FM05** | Medium | Inverse Multi-Level Lossless Le Gall 5/3 Integer DWT | `0.0497` | `0.0149` | `3.3×` | `0.652` | `0.200` | [PY](solution/DWT/FM05_solution.py) · [RS](solution/DWT/FM05_solution.rs) · [IEEE](solution/DWT/FM05_IEEE.pdf) |
+| DWT | **FM13** | Medium | Stationary Wavelet Transform (SWT / À Trous Shift-Invariant Haar) | `0.0447` | `0.0174` | `2.6×` | `0.599` | `0.216` | [PY](solution/DWT/FM13_solution.py) · [RS](solution/DWT/FM13_solution.rs) · [IEEE](solution/DWT/FM13_IEEE.pdf) |
+| DWT | **FM17** | Medium | 2D Lossless Le Gall 5/3 Integer DWT (1 Level) | `0.0462` | `0.0158` | `2.9×` | `0.634` | `0.222` | [PY](solution/DWT/FM17_solution.py) · [RS](solution/DWT/FM17_solution.rs) · [IEEE](solution/DWT/FM17_IEEE.pdf) |
+| DWT | **FM18** | Medium | Inverse 2D Lossless Le Gall 5/3 Integer DWT (1 Level) | `0.0485` | `0.0151` | `3.2×` | `0.611` | `0.217` | [PY](solution/DWT/FM18_solution.py) · [RS](solution/DWT/FM18_solution.rs) · [IEEE](solution/DWT/FM18_IEEE.pdf) |
+| DWT | **XM20** | Medium | Quantized Dead-Zone 1D Le Gall 5/3 DWT and Reconstruction Error (SSE) | `0.0351` | `0.0158` | `2.2×` | `0.437` | `0.212` | [PY](solution/DWT/XM20_solution.py) · [RS](solution/DWT/XM20_solution.rs) · [IEEE](solution/DWT/XM20_IEEE.pdf) |
+| DWT | **FH05** | Hard | Exact Q16 Fixed-Point CDF 9/7 4-Step Lifting (JPEG 2000) | `0.0524` | `0.0155` | `3.4×` | `0.580` | `0.218` | [PY](solution/DWT/FH05_solution.py) · [RS](solution/DWT/FH05_solution.rs) · [IEEE](solution/DWT/FH05_IEEE.pdf) |
+| DWT | **FH10** | Hard | Arbitrary-Size (R x C) Multi-Level 2D Le Gall 5/3 DWT | `0.0474` | `0.0162` | `2.9×` | `0.609` | `0.218` | [PY](solution/DWT/FH10_solution.py) · [RS](solution/DWT/FH10_solution.rs) · [IEEE](solution/DWT/FH10_IEEE.pdf) |
+| DWT | **FH12** | Hard | Inverse Arbitrary-Size (R x C) Multi-Level 2D Le Gall 5/3 DWT | `0.0538` | `0.0136` | `3.9×` | `0.659` | `0.194` | [PY](solution/DWT/FH12_solution.py) · [RS](solution/DWT/FH12_solution.rs) · [IEEE](solution/DWT/FH12_IEEE.pdf) |
+| DWT | **FH16** | Hard | Optimal Bit Allocation for DWT Subbands (Rate-Distortion DP) | `0.1227` | `0.0168` | `7.3×` | `0.783` | `0.219` | [PY](solution/DWT/FH16_solution.py) · [RS](solution/DWT/FH16_solution.rs) · [IEEE](solution/DWT/FH16_IEEE.pdf) |
+| DWT | **FH20** | Hard | 2D Haar Quadtree Wavelet Packet Best-Basis DP | `0.0409` | `0.0170` | `2.4×` | `0.571` | `0.221` | [PY](solution/DWT/FH20_solution.py) · [RS](solution/DWT/FH20_solution.rs) · [IEEE](solution/DWT/FH20_IEEE.pdf) |
+| DWT | **XH20** | Hard | 100% Lossless Q16 Fixed-Point CDF 9/7 Lifting (Forward and Inverse) | `0.0322` | `0.0071` | `4.6×` | `0.444` | `0.105` | [PY](solution/DWT/XH20_solution.py) · [RS](solution/DWT/XH20_solution.rs) · [IEEE](solution/DWT/XH20_IEEE.pdf) |
 | Dictionary | **E16** | Easy | First Step of Byte Pair Encoding (BPE) | `0.0551` | `0.0154` | `3.6×` | `0.637` | `0.205` | [PY](solution/Dictionary/E16_solution.py) · [RS](solution/Dictionary/E16_solution.rs) · [IEEE](solution/Dictionary/E16_IEEE.pdf) |
 | Dictionary | **XE14** | Easy | Greedy Longest-Match Dictionary Tokenization | `0.0379` | `0.0153` | `2.5×` | `0.548` | `0.208` | [PY](solution/Dictionary/XE14_solution.py) · [RS](solution/Dictionary/XE14_solution.rs) · [IEEE](solution/Dictionary/XE14_IEEE.pdf) |
 | Dictionary | **M06** | Medium | LZW Dictionary Compression | `0.0432` | `0.0158` | `2.7×` | `0.608` | `0.222` | [PY](solution/Dictionary/M06_solution.py) · [RS](solution/Dictionary/M06_solution.rs) · [IEEE](solution/Dictionary/M06_IEEE.pdf) |
