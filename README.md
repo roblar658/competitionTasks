@@ -6,13 +6,14 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 - **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 180 problems (**540 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
 - **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
 - **Uncontended final 10× benchmark:** All **360 winning solutions** (180 Python 3 + 180 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
-- **IEEE Technical Papers (FFT, Fourier, Wavelet, Image, Huffman & Arithmetic Series — 81 Papers):** All problems in [`solution/FFT/`](solution/FFT) (18), [`solution/Fourier/`](solution/Fourier) (18), [`solution/Wavelet/`](solution/Wavelet) (19), [`solution/Image/`](solution/Image) (10), [`solution/Huffman/`](solution/Huffman) (10), and [`solution/Arithmetic/`](solution/Arithmetic) (6) include a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and engineering/scientific applications.
+- **IEEE Technical Papers (102 Papers):** Standalone **2-page IEEE two-column technical papers** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and real-world applications across [`ANS`](solution/ANS) (6), [`Arithmetic`](solution/Arithmetic) (6), [`BWT`](solution/BWT) (8), [`Entropy`](solution/Entropy) (7), [`FFT`](solution/FFT) (18), [`Fourier`](solution/Fourier) (18), [`Huffman`](solution/Huffman) (10), [`Image`](solution/Image) (10), [`Wavelet`](solution/Wavelet) (19).
 
 ### Overall Summary
 
 | Metric | Python 3 | Rust (`rustc -O`) | Rust Speedup |
 | :--- | ---: | ---: | ---: |
 | **Problems solved (16/16 AC)** | 180 / 180 | 180 / 180 | — |
+| **IEEE 2-page technical papers** | 102 / 180 | *(Gemini, AI made by Google)* | — |
 | **Median peak test time** | `0.0462 s` | `0.0161 s` | `2.93×` |
 | **Mean peak test time** | `0.0610 s` | `0.0168 s` | `3.57×` |
 | **Sum of peak test times (180 problems)** | `10.974 s` | `3.030 s` | `3.62×` |
@@ -20,31 +21,91 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 
 ### Summary by Category (`solution/<Category>/`)
 
-| Category Folder | Problems | Avg Python 3 Peak (s) | Avg Rust Peak (s) | Avg Speedup |
-| :--- | :---: | ---: | ---: | ---: |
-| [`solution/ANS/`](solution/ANS) | 6 | `0.0438 s` | `0.0160 s` | `2.73×` |
-| [`solution/Arithmetic/`](solution/Arithmetic) | 6 | `0.0723 s` | `0.0168 s` | `4.30×` |
-| [`solution/BWT/`](solution/BWT) | 8 | `0.0637 s` | `0.0191 s` | `3.34×` |
-| [`solution/Bit_Coding/`](solution/Bit_Coding) | 13 | `0.0546 s` | `0.0189 s` | `2.88×` |
-| [`solution/DWT/`](solution/DWT) | 18 | `0.0495 s` | `0.0152 s` | `3.25×` |
-| [`solution/Dictionary/`](solution/Dictionary) | 9 | `0.0813 s` | `0.0180 s` | `4.52×` |
-| [`solution/Entropy/`](solution/Entropy) | 7 | `0.0437 s` | `0.0168 s` | `2.60×` |
-| [`solution/FFT/`](solution/FFT) | 18 | `0.1014 s` | `0.0178 s` | `5.70×` |
-| [`solution/Fourier/`](solution/Fourier) | 18 | `0.0523 s` | `0.0154 s` | `3.40×` |
-| [`solution/Huffman/`](solution/Huffman) | 10 | `0.0485 s` | `0.0168 s` | `2.88×` |
-| [`solution/Image/`](solution/Image) | 10 | `0.0478 s` | `0.0172 s` | `2.79×` |
-| [`solution/LZ/`](solution/LZ) | 7 | `0.0814 s` | `0.0223 s` | `3.65×` |
-| [`solution/Optimal_Parsing/`](solution/Optimal_Parsing) | 9 | `0.0644 s` | `0.0161 s` | `4.00×` |
-| [`solution/Prediction/`](solution/Prediction) | 7 | `0.0532 s` | `0.0165 s` | `3.21×` |
-| [`solution/RLE/`](solution/RLE) | 8 | `0.0490 s` | `0.0140 s` | `3.49×` |
-| [`solution/Transform/`](solution/Transform) | 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
-| [`solution/Wavelet/`](solution/Wavelet) | 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
+| Category Folder | Problems | IEEE Papers | Avg Python 3 Peak (s) | Avg Rust Peak (s) | Avg Speedup |
+| :--- | :---: | :---: | ---: | ---: | ---: |
+| [`solution/ANS/`](solution/ANS) | 6 | 6 / 6 | `0.0438 s` | `0.0160 s` | `2.73×` |
+| [`solution/Arithmetic/`](solution/Arithmetic) | 6 | 6 / 6 | `0.0723 s` | `0.0168 s` | `4.30×` |
+| [`solution/BWT/`](solution/BWT) | 8 | 8 / 8 | `0.0637 s` | `0.0191 s` | `3.34×` |
+| [`solution/Bit_Coding/`](solution/Bit_Coding) | 13 | 0 / 13 | `0.0546 s` | `0.0189 s` | `2.88×` |
+| [`solution/DWT/`](solution/DWT) | 18 | 0 / 18 | `0.0495 s` | `0.0152 s` | `3.25×` |
+| [`solution/Dictionary/`](solution/Dictionary) | 9 | 0 / 9 | `0.0813 s` | `0.0180 s` | `4.52×` |
+| [`solution/Entropy/`](solution/Entropy) | 7 | 7 / 7 | `0.0437 s` | `0.0168 s` | `2.60×` |
+| [`solution/FFT/`](solution/FFT) | 18 | 18 / 18 | `0.1014 s` | `0.0178 s` | `5.70×` |
+| [`solution/Fourier/`](solution/Fourier) | 18 | 18 / 18 | `0.0523 s` | `0.0154 s` | `3.40×` |
+| [`solution/Huffman/`](solution/Huffman) | 10 | 10 / 10 | `0.0485 s` | `0.0168 s` | `2.88×` |
+| [`solution/Image/`](solution/Image) | 10 | 10 / 10 | `0.0478 s` | `0.0172 s` | `2.79×` |
+| [`solution/LZ/`](solution/LZ) | 7 | 0 / 7 | `0.0814 s` | `0.0223 s` | `3.65×` |
+| [`solution/Optimal_Parsing/`](solution/Optimal_Parsing) | 9 | 0 / 9 | `0.0644 s` | `0.0161 s` | `4.00×` |
+| [`solution/Prediction/`](solution/Prediction) | 7 | 0 / 7 | `0.0532 s` | `0.0165 s` | `3.21×` |
+| [`solution/RLE/`](solution/RLE) | 8 | 0 / 8 | `0.0490 s` | `0.0140 s` | `3.49×` |
+| [`solution/Transform/`](solution/Transform) | 7 | 0 / 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
+| [`solution/Wavelet/`](solution/Wavelet) | 19 | 19 / 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
 
-### IEEE Technical Papers (81 Papers, 2 Pages Each)
+### IEEE Technical Papers (102 Papers, 2 Pages Each)
 
 *Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications.*
 
-#### FFT Series (18 Papers — [`solution/FFT/`](solution/FFT))
+<details>
+<summary><strong>ANS Series (6 Papers — <code>solution/ANS/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **XE01** | Easy | rANS State Encoding (Without Renormalization) | [XE01_IEEE.pdf](solution/ANS/XE01_IEEE.pdf) |
+| **XE02** | Easy | rANS State Decoding (LIFO Without Renormalization) | [XE02_IEEE.pdf](solution/ANS/XE02_IEEE.pdf) |
+| **XM01** | Medium | tANS (FSE) Table Spread and Bitstream Encoding | [XM01_IEEE.pdf](solution/ANS/XM01_IEEE.pdf) |
+| **V08** | Hard | Streaming rANS Encoding (Asymmetric Numeral Systems) | [V08_IEEE.pdf](solution/ANS/V08_IEEE.pdf) |
+| **V09** | Hard | Streaming rANS Decoding in O(N) | [V09_IEEE.pdf](solution/ANS/V09_IEEE.pdf) |
+| **XH01** | Hard | 4-Way Parallel (SIMD-Interleaved) Streaming rANS Coding | [XH01_IEEE.pdf](solution/ANS/XH01_IEEE.pdf) |
+
+</details>
+
+<details>
+<summary><strong>Arithmetic Series (6 Papers — <code>solution/Arithmetic/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **XE03** | Easy | Exact Rational Interval in Arithmetic Coding | [XE03_IEEE.pdf](solution/Arithmetic/XE03_IEEE.pdf) |
+| **XE04** | Easy | Frequency Table Normalization for Arithmetic Coding | [XE04_IEEE.pdf](solution/Arithmetic/XE04_IEEE.pdf) |
+| **XM02** | Medium | Adaptive Order-0 32-Bit Arithmetic Coding | [XM02_IEEE.pdf](solution/Arithmetic/XM02_IEEE.pdf) |
+| **V05** | Hard | 32-Bit Integer Arithmetic Coding (E1/E2/E3) | [V05_IEEE.pdf](solution/Arithmetic/V05_IEEE.pdf) |
+| **V06** | Hard | Decoding 32-Bit Arithmetic Coding | [V06_IEEE.pdf](solution/Arithmetic/V06_IEEE.pdf) |
+| **XH02** | Hard | Context-Adaptive Binary Arithmetic Coding (Order-K CABAC Core) | [XH02_IEEE.pdf](solution/Arithmetic/XH02_IEEE.pdf) |
+
+</details>
+
+<details>
+<summary><strong>BWT Series (8 Papers — <code>solution/BWT/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **XE05** | Easy | Cyclic BWT Matrix for Short Strings | [XE05_IEEE.pdf](solution/BWT/XE05_IEEE.pdf) |
+| **XE06** | Easy | First Column (F) and LF Pointer Table | [XE06_IEEE.pdf](solution/BWT/XE06_IEEE.pdf) |
+| **M11** | Medium | Burrows-Wheeler Transform (BWT) | [M11_IEEE.pdf](solution/BWT/M11_IEEE.pdf) |
+| **M12** | Medium | Inverse BWT via LF-Mapping | [M12_IEEE.pdf](solution/BWT/M12_IEEE.pdf) |
+| **XM03** | Medium | Bijective BWT (Duval Lyndon Factorization) | [XM03_IEEE.pdf](solution/BWT/XM03_IEEE.pdf) |
+| **V03** | Hard | Fast BWT with Suffix Array — O(N log N) | [V03_IEEE.pdf](solution/BWT/V03_IEEE.pdf) |
+| **V04** | Hard | FM-Index: Searching Directly in BWT-Compressed Text | [V04_IEEE.pdf](solution/BWT/V04_IEEE.pdf) |
+| **XH03** | Hard | Pattern Matching Directly on RLE-Compressed BWT (RLBWT / FM-Index) | [XH03_IEEE.pdf](solution/BWT/XH03_IEEE.pdf) |
+
+</details>
+
+<details>
+<summary><strong>Entropy Series (7 Papers — <code>solution/Entropy/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **E19** | Easy | Compression Ratio and Savings | [E19_IEEE.pdf](solution/Entropy/E19_IEEE.pdf) |
+| **XE08** | Easy | Exact Integer Information Cost (Ceiling Bit Length) | [XE08_IEEE.pdf](solution/Entropy/XE08_IEEE.pdf) |
+| **M18** | Medium | Shannon Entropy and Theoretical Lower Bound | [M18_IEEE.pdf](solution/Entropy/M18_IEEE.pdf) |
+| **XM06** | Medium | Conditional Order-1 Markov Entropy (Millibits) | [XM06_IEEE.pdf](solution/Entropy/XM06_IEEE.pdf) |
+| **XM07** | Medium | Kullback-Leibler Divergence (Codebook Penalty in Millibits) | [XM07_IEEE.pdf](solution/Entropy/XM07_IEEE.pdf) |
+| **V16** | Hard | PPM-C Order-K Context Model with Exclusion | [V16_IEEE.pdf](solution/Entropy/V16_IEEE.pdf) |
+| **XH07** | Hard | Context Tree Weighting (CTW) Exact Code Length | [XH07_IEEE.pdf](solution/Entropy/XH07_IEEE.pdf) |
+
+</details>
+
+<details>
+<summary><strong>FFT Series (18 Papers — <code>solution/FFT/</code>)</strong></summary>
 
 | Code | Difficulty | Topic | IEEE Paper (2 pp.) |
 | :--- | :--- | :--- | :--- |
@@ -58,16 +119,19 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | **FM02** | Medium | Number Theoretic Transform (NTT & INTT) Modulo 998244353 | [FM02_IEEE.pdf](solution/FFT/FM02_IEEE.pdf) |
 | **FM06** | Medium | Fast Circular Cross-Correlation (Time Delay via FFT) | [FM06_IEEE.pdf](solution/FFT/FM06_IEEE.pdf) |
 | **FM08** | Medium | Fast Walsh-Hadamard Transform (FWHT) for XOR Convolution | [FM08_IEEE.pdf](solution/FFT/FM08_IEEE.pdf) |
-| **FM14** | Medium | Wildcard (`?`) String Matching via FFT/NTT | [FM14_IEEE.pdf](solution/FFT/FM14_IEEE.pdf) |
+| **FM14** | Medium | Wildcard (?) String Matching via FFT/NTT | [FM14_IEEE.pdf](solution/FFT/FM14_IEEE.pdf) |
 | **XM18** | Medium | Circular Convolution Modulo 998244353 via NTT | [XM18_IEEE.pdf](solution/FFT/XM18_IEEE.pdf) |
-| **FH04** | Hard | Polynomial Inverse Modulo $x^N$ via Newton-Raphson + NTT | [FH04_IEEE.pdf](solution/FFT/FH04_IEEE.pdf) |
+| **FH04** | Hard | Polynomial Inverse Modulo x^N via Newton-Raphson + NTT | [FH04_IEEE.pdf](solution/FFT/FH04_IEEE.pdf) |
 | **FH09** | Hard | Circular DNA Alignment (Maximum Matches via 4 FFTs/NTTs) | [FH09_IEEE.pdf](solution/FFT/FH09_IEEE.pdf) |
 | **FH14** | Hard | Subset Convolution via Ranked Zeta/Möbius Transform | [FH14_IEEE.pdf](solution/FFT/FH14_IEEE.pdf) |
 | **FH17** | Hard | Big Integer Multiplication (Up to 40,000 Digits) via FFT/NTT | [FH17_IEEE.pdf](solution/FFT/FH17_IEEE.pdf) |
 | **FH19** | Hard | Online Convolution via CDQ Divide-and-Conquer + NTT | [FH19_IEEE.pdf](solution/FFT/FH19_IEEE.pdf) |
 | **XH18** | Hard | Polynomial Division and Remainder Modulo 998244353 via NTT | [XH18_IEEE.pdf](solution/FFT/XH18_IEEE.pdf) |
 
-#### Fourier Series (18 Papers — [`solution/Fourier/`](solution/Fourier))
+</details>
+
+<details>
+<summary><strong>Fourier Series (18 Papers — <code>solution/Fourier/</code>)</strong></summary>
 
 | Code | Difficulty | Topic | IEEE Paper (2 pp.) |
 | :--- | :--- | :--- | :--- |
@@ -86,11 +150,50 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | **FH01** | Hard | Bluestein's Arbitrary-Length FFT (Chirp Z-Transform) | [FH01_IEEE.pdf](solution/Fourier/FH01_IEEE.pdf) |
 | **FH02** | Hard | 2D FFT Circular Image Shift (Image Registration) | [FH02_IEEE.pdf](solution/Fourier/FH02_IEEE.pdf) |
 | **FH07** | Hard | Exact Spectral Circular Deconvolution via FFT | [FH07_IEEE.pdf](solution/Fourier/FH07_IEEE.pdf) |
-| **FH11** | Hard | Blockwise 8 × 8 2D DCT-II and Zigzag AC Energy | [FH11_IEEE.pdf](solution/Fourier/FH11_IEEE.pdf) |
+| **FH11** | Hard | Blockwise 8 x 8 2D DCT-II and Zigzag AC Energy | [FH11_IEEE.pdf](solution/Fourier/FH11_IEEE.pdf) |
 | **FH15** | Hard | Echo Detection via Real Power Cepstrum | [FH15_IEEE.pdf](solution/Fourier/FH15_IEEE.pdf) |
 | **XH17** | Hard | Sub-Sample Circular Time Delay via Fourier Phase (0.01 Precision) | [XH17_IEEE.pdf](solution/Fourier/XH17_IEEE.pdf) |
 
-#### Wavelet Series (19 Papers — [`solution/Wavelet/`](solution/Wavelet))
+</details>
+
+<details>
+<summary><strong>Huffman Series (10 Papers — <code>solution/Huffman/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **XE09** | Easy | Encoding and Bit Counting with a Given Prefix Codebook | [XE09_IEEE.pdf](solution/Huffman/XE09_IEEE.pdf) |
+| **XE10** | Easy | Prefix-Free Validator for Binary Codebooks | [XE10_IEEE.pdf](solution/Huffman/XE10_IEEE.pdf) |
+| **M01** | Medium | Optimal Huffman Total Bit Length | [M01_IEEE.pdf](solution/Huffman/M01_IEEE.pdf) |
+| **M02** | Medium | Canonical Huffman Codes (RFC 1951) | [M02_IEEE.pdf](solution/Huffman/M02_IEEE.pdf) |
+| **M03** | Medium | Prefix Code Decoding with a Binary Trie | [M03_IEEE.pdf](solution/Huffman/M03_IEEE.pdf) |
+| **M17** | Medium | Kraft's Inequality and Exact Validation | [M17_IEEE.pdf](solution/Huffman/M17_IEEE.pdf) |
+| **XM08** | Medium | RFC 1951 Canonical Huffman Decoder from Code Length Table | [XM08_IEEE.pdf](solution/Huffman/XM08_IEEE.pdf) |
+| **V02** | Hard | Length-Limited Huffman Coding (Package-Merge) | [V02_IEEE.pdf](solution/Huffman/V02_IEEE.pdf) |
+| **V19** | Hard | Optimal Alphabetic Prefix Code (Knuth DP) | [V19_IEEE.pdf](solution/Huffman/V19_IEEE.pdf) |
+| **XH08** | Hard | Dynamic Adaptive Huffman Coding (FGK Algorithm) | [XH08_IEEE.pdf](solution/Huffman/XH08_IEEE.pdf) |
+
+</details>
+
+<details>
+<summary><strong>Image Series (10 Papers — <code>solution/Image/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **E15** | Easy | Bitplane Slicing of a Grayscale Image | [E15_IEEE.pdf](solution/Image/E15_IEEE.pdf) |
+| **E20** | Easy | Zig-Zag Scan of an Image Block (JPEG Zig-Zag) | [E20_IEEE.pdf](solution/Image/E20_IEEE.pdf) |
+| **XE07** | Easy | Binary Fax Scanline Coding (CCITT RLE Warm-up) | [XE07_IEEE.pdf](solution/Image/XE07_IEEE.pdf) |
+| **M13** | Medium | PNG Paeth Predictor and Filter Cost | [M13_IEEE.pdf](solution/Image/M13_IEEE.pdf) |
+| **M14** | Medium | JPEG-LS MED Predictor (Edge Detection) | [M14_IEEE.pdf](solution/Image/M14_IEEE.pdf) |
+| **M19** | Medium | Quadtree Compression of a Binary Image | [M19_IEEE.pdf](solution/Image/M19_IEEE.pdf) |
+| **XM04** | Medium | Lossless Color Transform (JPEG 2000 RCT) | [XM04_IEEE.pdf](solution/Image/XM04_IEEE.pdf) |
+| **V14** | Hard | Rate-Distortion Optimal Quadtree (AV1/HEVC) | [V14_IEEE.pdf](solution/Image/V14_IEEE.pdf) |
+| **V20** | Hard | Optimal Row-Wise PNG Filter Selection (DP) | [V20_IEEE.pdf](solution/Image/V20_IEEE.pdf) |
+| **XH04** | Hard | Optimal 2D Rectangle Partitioning (BSP-Tree DP) | [XH04_IEEE.pdf](solution/Image/XH04_IEEE.pdf) |
+
+</details>
+
+<details>
+<summary><strong>Wavelet Series (19 Papers — <code>solution/Wavelet/</code>)</strong></summary>
 
 | Code | Difficulty | Topic | IEEE Paper (2 pp.) |
 | :--- | :--- | :--- | :--- |
@@ -114,71 +217,32 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | **FH18** | Hard | Multi-Level Periodic Daubechies-6 (db3) DWT | [FH18_IEEE.pdf](solution/Wavelet/FH18_IEEE.pdf) |
 | **XH19** | Hard | 2D Separable Orthogonal Daubechies-6 (db3) Periodic DWT | [XH19_IEEE.pdf](solution/Wavelet/XH19_IEEE.pdf) |
 
-#### Image Series (10 Papers — [`solution/Image/`](solution/Image))
-
-| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
-| :--- | :--- | :--- | :--- |
-| **E15** | Easy | Bitplane Slicing of a Grayscale Image | [E15_IEEE.pdf](solution/Image/E15_IEEE.pdf) |
-| **E20** | Easy | Zig-Zag Scan of an Image Block (JPEG Zig-Zag) | [E20_IEEE.pdf](solution/Image/E20_IEEE.pdf) |
-| **XE07** | Easy | Binary Fax Scanline Coding (CCITT RLE Warm-up) | [XE07_IEEE.pdf](solution/Image/XE07_IEEE.pdf) |
-| **M13** | Medium | PNG Paeth Predictor and Filter Cost | [M13_IEEE.pdf](solution/Image/M13_IEEE.pdf) |
-| **M14** | Medium | JPEG-LS MED Predictor (Edge Detection) | [M14_IEEE.pdf](solution/Image/M14_IEEE.pdf) |
-| **M19** | Medium | Quadtree Compression of a Binary Image | [M19_IEEE.pdf](solution/Image/M19_IEEE.pdf) |
-| **XM04** | Medium | Lossless Color Transform (JPEG 2000 RCT) | [XM04_IEEE.pdf](solution/Image/XM04_IEEE.pdf) |
-| **V14** | Hard | Rate-Distortion Optimal Quadtree (AV1/HEVC) | [V14_IEEE.pdf](solution/Image/V14_IEEE.pdf) |
-| **V20** | Hard | Optimal Row-Wise PNG Filter Selection (DP) | [V20_IEEE.pdf](solution/Image/V20_IEEE.pdf) |
-| **XH04** | Hard | Optimal 2D Rectangle Partitioning (BSP-Tree DP) | [XH04_IEEE.pdf](solution/Image/XH04_IEEE.pdf) |
-
-#### Huffman Series (10 Papers — [`solution/Huffman/`](solution/Huffman))
-
-| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
-| :--- | :--- | :--- | :--- |
-| **XE09** | Easy | Encoding and Bit Counting with a Given Prefix Codebook | [XE09_IEEE.pdf](solution/Huffman/XE09_IEEE.pdf) |
-| **XE10** | Easy | Prefix-Free Validator for Binary Codebooks | [XE10_IEEE.pdf](solution/Huffman/XE10_IEEE.pdf) |
-| **M01** | Medium | Optimal Huffman Total Bit Length | [M01_IEEE.pdf](solution/Huffman/M01_IEEE.pdf) |
-| **M02** | Medium | Canonical Huffman Codes (RFC 1951) | [M02_IEEE.pdf](solution/Huffman/M02_IEEE.pdf) |
-| **M03** | Medium | Prefix Code Decoding with a Binary Trie | [M03_IEEE.pdf](solution/Huffman/M03_IEEE.pdf) |
-| **M17** | Medium | Kraft's Inequality and Exact Validation | [M17_IEEE.pdf](solution/Huffman/M17_IEEE.pdf) |
-| **XM08** | Medium | RFC 1951 Canonical Huffman Decoder from Code Length Table | [XM08_IEEE.pdf](solution/Huffman/XM08_IEEE.pdf) |
-| **V02** | Hard | Length-Limited Huffman Coding (Package-Merge) | [V02_IEEE.pdf](solution/Huffman/V02_IEEE.pdf) |
-| **V19** | Hard | Optimal Alphabetic Prefix Code (Knuth DP) | [V19_IEEE.pdf](solution/Huffman/V19_IEEE.pdf) |
-| **XH08** | Hard | Dynamic Adaptive Huffman Coding (FGK Algorithm) | [XH08_IEEE.pdf](solution/Huffman/XH08_IEEE.pdf) |
-
-#### Arithmetic Series (6 Papers — [`solution/Arithmetic/`](solution/Arithmetic))
-
-| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
-| :--- | :--- | :--- | :--- |
-| **XE03** | Easy | Exact Rational Interval in Arithmetic Coding | [XE03_IEEE.pdf](solution/Arithmetic/XE03_IEEE.pdf) |
-| **XE04** | Easy | Frequency Table Normalization for Arithmetic Coding | [XE04_IEEE.pdf](solution/Arithmetic/XE04_IEEE.pdf) |
-| **XM02** | Medium | Adaptive Order-0 32-Bit Arithmetic Coding | [XM02_IEEE.pdf](solution/Arithmetic/XM02_IEEE.pdf) |
-| **V05** | Hard | 32-Bit Integer Arithmetic Coding (E1/E2/E3) | [V05_IEEE.pdf](solution/Arithmetic/V05_IEEE.pdf) |
-| **V06** | Hard | Decoding 32-Bit Arithmetic Coding | [V06_IEEE.pdf](solution/Arithmetic/V06_IEEE.pdf) |
-| **XH02** | Hard | Context-Adaptive Binary Arithmetic Coding (Order-K CABAC Core) | [XH02_IEEE.pdf](solution/Arithmetic/XH02_IEEE.pdf) |
+</details>
 
 ### Complete Runtime Table — All 180 Problems (10× Benchmark, in seconds)
 
 | Category | Code | Difficulty | Problem | Python 3 Peak (s) | Rust Peak (s) | Speedup | Python 3 Total 16t (s) | Rust Total 16t (s) | Solutions |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| ANS | **XE01** | Easy | rANS State Encoding (Without Renormalization) | `0.0510` | `0.0158` | `3.2×` | `0.627` | `0.217` | [PY](solution/ANS/XE01_solution.py) · [RS](solution/ANS/XE01_solution.rs) |
-| ANS | **XE02** | Easy | rANS State Decoding (LIFO Without Renormalization) | `0.0386` | `0.0166` | `2.3×` | `0.559` | `0.212` | [PY](solution/ANS/XE02_solution.py) · [RS](solution/ANS/XE02_solution.rs) |
-| ANS | **XM01** | Medium | tANS (FSE) Table Spread and Bitstream Encoding | `0.0374` | `0.0169` | `2.2×` | `0.555` | `0.228` | [PY](solution/ANS/XM01_solution.py) · [RS](solution/ANS/XM01_solution.rs) |
-| ANS | **V08** | Hard | Streaming rANS Encoding (Asymmetric Numeral Systems) | `0.0579` | `0.0158` | `3.7×` | `0.645` | `0.206` | [PY](solution/ANS/V08_solution.py) · [RS](solution/ANS/V08_solution.rs) |
-| ANS | **V09** | Hard | Streaming rANS Decoding in O(N) | `0.0496` | `0.0138` | `3.6×` | `0.633` | `0.191` | [PY](solution/ANS/V09_solution.py) · [RS](solution/ANS/V09_solution.rs) |
-| ANS | **XH01** | Hard | 4-Way Parallel (SIMD-Interleaved) Streaming rANS Coding | `0.0279` | `0.0174` | `1.6×` | `0.402` | `0.230` | [PY](solution/ANS/XH01_solution.py) · [RS](solution/ANS/XH01_solution.rs) |
+| ANS | **XE01** | Easy | rANS State Encoding (Without Renormalization) | `0.0510` | `0.0158` | `3.2×` | `0.627` | `0.217` | [PY](solution/ANS/XE01_solution.py) · [RS](solution/ANS/XE01_solution.rs) · [IEEE](solution/ANS/XE01_IEEE.pdf) |
+| ANS | **XE02** | Easy | rANS State Decoding (LIFO Without Renormalization) | `0.0386` | `0.0166` | `2.3×` | `0.559` | `0.212` | [PY](solution/ANS/XE02_solution.py) · [RS](solution/ANS/XE02_solution.rs) · [IEEE](solution/ANS/XE02_IEEE.pdf) |
+| ANS | **XM01** | Medium | tANS (FSE) Table Spread and Bitstream Encoding | `0.0374` | `0.0169` | `2.2×` | `0.555` | `0.228` | [PY](solution/ANS/XM01_solution.py) · [RS](solution/ANS/XM01_solution.rs) · [IEEE](solution/ANS/XM01_IEEE.pdf) |
+| ANS | **V08** | Hard | Streaming rANS Encoding (Asymmetric Numeral Systems) | `0.0579` | `0.0158` | `3.7×` | `0.645` | `0.206` | [PY](solution/ANS/V08_solution.py) · [RS](solution/ANS/V08_solution.rs) · [IEEE](solution/ANS/V08_IEEE.pdf) |
+| ANS | **V09** | Hard | Streaming rANS Decoding in O(N) | `0.0496` | `0.0138` | `3.6×` | `0.633` | `0.191` | [PY](solution/ANS/V09_solution.py) · [RS](solution/ANS/V09_solution.rs) · [IEEE](solution/ANS/V09_IEEE.pdf) |
+| ANS | **XH01** | Hard | 4-Way Parallel (SIMD-Interleaved) Streaming rANS Coding | `0.0279` | `0.0174` | `1.6×` | `0.402` | `0.230` | [PY](solution/ANS/XH01_solution.py) · [RS](solution/ANS/XH01_solution.rs) · [IEEE](solution/ANS/XH01_IEEE.pdf) |
 | Arithmetic | **XE03** | Easy | Exact Rational Interval in Arithmetic Coding | `0.0390` | `0.0154` | `2.5×` | `0.556` | `0.216` | [PY](solution/Arithmetic/XE03_solution.py) · [RS](solution/Arithmetic/XE03_solution.rs) · [IEEE](solution/Arithmetic/XE03_IEEE.pdf) |
 | Arithmetic | **XE04** | Easy | Frequency Table Normalization for Arithmetic Coding | `0.0369` | `0.0166` | `2.2×` | `0.551` | `0.223` | [PY](solution/Arithmetic/XE04_solution.py) · [RS](solution/Arithmetic/XE04_solution.rs) · [IEEE](solution/Arithmetic/XE04_IEEE.pdf) |
 | Arithmetic | **XM02** | Medium | Adaptive Order-0 32-Bit Arithmetic Coding | `0.0631` | `0.0148` | `4.3×` | `0.635` | `0.218` | [PY](solution/Arithmetic/XM02_solution.py) · [RS](solution/Arithmetic/XM02_solution.rs) · [IEEE](solution/Arithmetic/XM02_IEEE.pdf) |
 | Arithmetic | **V05** | Hard | 32-Bit Integer Arithmetic Coding (E1/E2/E3) | `0.0971` | `0.0179` | `5.4×` | `0.817` | `0.221` | [PY](solution/Arithmetic/V05_solution.py) · [RS](solution/Arithmetic/V05_solution.rs) · [IEEE](solution/Arithmetic/V05_IEEE.pdf) |
 | Arithmetic | **V06** | Hard | Decoding 32-Bit Arithmetic Coding | `0.1700` | `0.0166` | `10.2×` | `0.817` | `0.221` | [PY](solution/Arithmetic/V06_solution.py) · [RS](solution/Arithmetic/V06_solution.rs) · [IEEE](solution/Arithmetic/V06_IEEE.pdf) |
 | Arithmetic | **XH02** | Hard | Context-Adaptive Binary Arithmetic Coding (Order-K CABAC Core) | `0.0275` | `0.0196` | `1.4×` | `0.408` | `0.258` | [PY](solution/Arithmetic/XH02_solution.py) · [RS](solution/Arithmetic/XH02_solution.rs) · [IEEE](solution/Arithmetic/XH02_IEEE.pdf) |
-| BWT | **XE05** | Easy | Cyclic BWT Matrix for Short Strings | `0.0426` | `0.0168` | `2.5×` | `0.566` | `0.214` | [PY](solution/BWT/XE05_solution.py) · [RS](solution/BWT/XE05_solution.rs) |
-| BWT | **XE06** | Easy | First Column (F) and LF Pointer Table | `0.0390` | `0.0149` | `2.6×` | `0.570` | `0.208` | [PY](solution/BWT/XE06_solution.py) · [RS](solution/BWT/XE06_solution.rs) |
-| BWT | **M11** | Medium | Burrows-Wheeler Transform (BWT) | `0.0437` | `0.0187` | `2.3×` | `0.578` | `0.213` | [PY](solution/BWT/M11_solution.py) · [RS](solution/BWT/M11_solution.rs) |
-| BWT | **M12** | Medium | Inverse BWT via LF-Mapping | `0.0754` | `0.0192` | `3.9×` | `0.643` | `0.234` | [PY](solution/BWT/M12_solution.py) · [RS](solution/BWT/M12_solution.rs) |
-| BWT | **XM03** | Medium | Bijective BWT (Duval Lyndon Factorization) | `0.0404` | `0.0164` | `2.5×` | `0.562` | `0.215` | [PY](solution/BWT/XM03_solution.py) · [RS](solution/BWT/XM03_solution.rs) |
-| BWT | **V03** | Hard | Fast BWT with Suffix Array — O(N log N) | `0.1610` | `0.0223` | `7.2×` | `1.134` | `0.244` | [PY](solution/BWT/V03_solution.py) · [RS](solution/BWT/V03_solution.rs) |
-| BWT | **V04** | Hard | FM-Index: Searching Directly in BWT-Compressed Text | `0.0722` | `0.0164` | `4.4×` | `0.734` | `0.219` | [PY](solution/BWT/V04_solution.py) · [RS](solution/BWT/V04_solution.rs) |
-| BWT | **XH03** | Hard | Pattern Matching Directly on RLE-Compressed BWT (RLBWT / FM-Index) | `0.0356` | `0.0278` | `1.3×` | `0.449` | `0.285` | [PY](solution/BWT/XH03_solution.py) · [RS](solution/BWT/XH03_solution.rs) |
+| BWT | **XE05** | Easy | Cyclic BWT Matrix for Short Strings | `0.0426` | `0.0168` | `2.5×` | `0.566` | `0.214` | [PY](solution/BWT/XE05_solution.py) · [RS](solution/BWT/XE05_solution.rs) · [IEEE](solution/BWT/XE05_IEEE.pdf) |
+| BWT | **XE06** | Easy | First Column (F) and LF Pointer Table | `0.0390` | `0.0149` | `2.6×` | `0.570` | `0.208` | [PY](solution/BWT/XE06_solution.py) · [RS](solution/BWT/XE06_solution.rs) · [IEEE](solution/BWT/XE06_IEEE.pdf) |
+| BWT | **M11** | Medium | Burrows-Wheeler Transform (BWT) | `0.0437` | `0.0187` | `2.3×` | `0.578` | `0.213` | [PY](solution/BWT/M11_solution.py) · [RS](solution/BWT/M11_solution.rs) · [IEEE](solution/BWT/M11_IEEE.pdf) |
+| BWT | **M12** | Medium | Inverse BWT via LF-Mapping | `0.0754` | `0.0192` | `3.9×` | `0.643` | `0.234` | [PY](solution/BWT/M12_solution.py) · [RS](solution/BWT/M12_solution.rs) · [IEEE](solution/BWT/M12_IEEE.pdf) |
+| BWT | **XM03** | Medium | Bijective BWT (Duval Lyndon Factorization) | `0.0404` | `0.0164` | `2.5×` | `0.562` | `0.215` | [PY](solution/BWT/XM03_solution.py) · [RS](solution/BWT/XM03_solution.rs) · [IEEE](solution/BWT/XM03_IEEE.pdf) |
+| BWT | **V03** | Hard | Fast BWT with Suffix Array — O(N log N) | `0.1610` | `0.0223` | `7.2×` | `1.134` | `0.244` | [PY](solution/BWT/V03_solution.py) · [RS](solution/BWT/V03_solution.rs) · [IEEE](solution/BWT/V03_IEEE.pdf) |
+| BWT | **V04** | Hard | FM-Index: Searching Directly in BWT-Compressed Text | `0.0722` | `0.0164` | `4.4×` | `0.734` | `0.219` | [PY](solution/BWT/V04_solution.py) · [RS](solution/BWT/V04_solution.rs) · [IEEE](solution/BWT/V04_IEEE.pdf) |
+| BWT | **XH03** | Hard | Pattern Matching Directly on RLE-Compressed BWT (RLBWT / FM-Index) | `0.0356` | `0.0278` | `1.3×` | `0.449` | `0.285` | [PY](solution/BWT/XH03_solution.py) · [RS](solution/BWT/XH03_solution.rs) · [IEEE](solution/BWT/XH03_IEEE.pdf) |
 | Bit Coding | **E05** | Easy | ZigZag Encoding to Unsigned Integers | `0.0815` | `0.0262` | `3.1×` | `0.659` | `0.238` | [PY](solution/Bit_Coding/E05_solution.py) · [RS](solution/Bit_Coding/E05_solution.rs) |
 | Bit Coding | **E06** | Easy | ZigZag Decoding Back to Signed Integers | `0.0949` | `0.0268` | `3.5×` | `0.766` | `0.252` | [PY](solution/Bit_Coding/E06_solution.py) · [RS](solution/Bit_Coding/E06_solution.rs) |
 | Bit Coding | **E07** | Easy | Unary Coding of Small Values | `0.0480` | `0.0155` | `3.1×` | `0.639` | `0.215` | [PY](solution/Bit_Coding/E07_solution.py) · [RS](solution/Bit_Coding/E07_solution.rs) |
@@ -219,13 +283,13 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | Dictionary | **V11** | Hard | Multi-Round Byte Pair Encoding (BPE) in O((N+K) log N) | `0.1326` | `0.0289` | `4.6×` | `0.886` | `0.268` | [PY](solution/Dictionary/V11_solution.py) · [RS](solution/Dictionary/V11_solution.rs) |
 | Dictionary | **V17** | Hard | Random Access in a Grammar-Compressed String (SLP) | `0.2759` | `0.0270` | `10.2×` | `1.332` | `0.264` | [PY](solution/Dictionary/V17_solution.py) · [RS](solution/Dictionary/V17_solution.rs) |
 | Dictionary | **XH11** | Hard | Re-Pair Grammar Compression (Recursive Pairing) | `0.0454` | `0.0168` | `2.7×` | `0.538` | `0.240` | [PY](solution/Dictionary/XH11_solution.py) · [RS](solution/Dictionary/XH11_solution.rs) |
-| Entropy | **E19** | Easy | Compression Ratio and Savings | `0.0764` | `0.0192` | `4.0×` | `0.654` | `0.218` | [PY](solution/Entropy/E19_solution.py) · [RS](solution/Entropy/E19_solution.rs) |
-| Entropy | **XE08** | Easy | Exact Integer Information Cost (Ceiling Bit Length) | `0.0406` | `0.0157` | `2.6×` | `0.569` | `0.215` | [PY](solution/Entropy/XE08_solution.py) · [RS](solution/Entropy/XE08_solution.rs) |
-| Entropy | **M18** | Medium | Shannon Entropy and Theoretical Lower Bound | `0.0415` | `0.0168` | `2.5×` | `0.564` | `0.224` | [PY](solution/Entropy/M18_solution.py) · [RS](solution/Entropy/M18_solution.rs) |
-| Entropy | **XM06** | Medium | Conditional Order-1 Markov Entropy (Millibits) | `0.0412` | `0.0152` | `2.7×` | `0.607` | `0.205` | [PY](solution/Entropy/XM06_solution.py) · [RS](solution/Entropy/XM06_solution.rs) |
-| Entropy | **XM07** | Medium | Kullback-Leibler Divergence (Codebook Penalty in Millibits) | `0.0347` | `0.0145` | `2.4×` | `0.538` | `0.204` | [PY](solution/Entropy/XM07_solution.py) · [RS](solution/Entropy/XM07_solution.rs) |
-| Entropy | **V16** | Hard | PPM-C Order-K Context Model with Exclusion | `0.0448` | `0.0166` | `2.7×` | `0.621` | `0.223` | [PY](solution/Entropy/V16_solution.py) · [RS](solution/Entropy/V16_solution.rs) |
-| Entropy | **XH07** | Hard | Context Tree Weighting (CTW) Exact Code Length | `0.0266` | `0.0199` | `1.3×` | `0.405` | `0.276` | [PY](solution/Entropy/XH07_solution.py) · [RS](solution/Entropy/XH07_solution.rs) |
+| Entropy | **E19** | Easy | Compression Ratio and Savings | `0.0764` | `0.0192` | `4.0×` | `0.654` | `0.218` | [PY](solution/Entropy/E19_solution.py) · [RS](solution/Entropy/E19_solution.rs) · [IEEE](solution/Entropy/E19_IEEE.pdf) |
+| Entropy | **XE08** | Easy | Exact Integer Information Cost (Ceiling Bit Length) | `0.0406` | `0.0157` | `2.6×` | `0.569` | `0.215` | [PY](solution/Entropy/XE08_solution.py) · [RS](solution/Entropy/XE08_solution.rs) · [IEEE](solution/Entropy/XE08_IEEE.pdf) |
+| Entropy | **M18** | Medium | Shannon Entropy and Theoretical Lower Bound | `0.0415` | `0.0168` | `2.5×` | `0.564` | `0.224` | [PY](solution/Entropy/M18_solution.py) · [RS](solution/Entropy/M18_solution.rs) · [IEEE](solution/Entropy/M18_IEEE.pdf) |
+| Entropy | **XM06** | Medium | Conditional Order-1 Markov Entropy (Millibits) | `0.0412` | `0.0152` | `2.7×` | `0.607` | `0.205` | [PY](solution/Entropy/XM06_solution.py) · [RS](solution/Entropy/XM06_solution.rs) · [IEEE](solution/Entropy/XM06_IEEE.pdf) |
+| Entropy | **XM07** | Medium | Kullback-Leibler Divergence (Codebook Penalty in Millibits) | `0.0347` | `0.0145` | `2.4×` | `0.538` | `0.204` | [PY](solution/Entropy/XM07_solution.py) · [RS](solution/Entropy/XM07_solution.rs) · [IEEE](solution/Entropy/XM07_IEEE.pdf) |
+| Entropy | **V16** | Hard | PPM-C Order-K Context Model with Exclusion | `0.0448` | `0.0166` | `2.7×` | `0.621` | `0.223` | [PY](solution/Entropy/V16_solution.py) · [RS](solution/Entropy/V16_solution.rs) · [IEEE](solution/Entropy/V16_IEEE.pdf) |
+| Entropy | **XH07** | Hard | Context Tree Weighting (CTW) Exact Code Length | `0.0266` | `0.0199` | `1.3×` | `0.405` | `0.276` | [PY](solution/Entropy/XH07_solution.py) · [RS](solution/Entropy/XH07_solution.rs) · [IEEE](solution/Entropy/XH07_IEEE.pdf) |
 | FFT | **FE02** | Easy | Bit-Reversal Permutation for Radix-2 FFT | `0.0463` | `0.0159` | `2.9×` | `0.576` | `0.209` | [PY](solution/FFT/FE02_solution.py) · [RS](solution/FFT/FE02_solution.rs) · [IEEE](solution/FFT/FE02_IEEE.pdf) |
 | FFT | **FE06** | Easy | Minimal Power-of-Two Zero-Padding for Linear Convolution | `0.0433` | `0.0171` | `2.5×` | `0.583` | `0.224` | [PY](solution/FFT/FE06_solution.py) · [RS](solution/FFT/FE06_solution.rs) · [IEEE](solution/FFT/FE06_IEEE.pdf) |
 | FFT | **FE09** | Easy | Direct Linear FIR Convolution | `0.0391` | `0.0159` | `2.5×` | `0.570` | `0.223` | [PY](solution/FFT/FE09_solution.py) · [RS](solution/FFT/FE09_solution.rs) · [IEEE](solution/FFT/FE09_IEEE.pdf) |
@@ -339,8 +403,3 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | Wavelet | **FH13** | Hard | Continuous Morlet Wavelet Scalogram (CWT via FFT) | `0.0813` | `0.0129` | `6.3×` | `0.718` | `0.188` | [PY](solution/Wavelet/FH13_solution.py) · [RS](solution/Wavelet/FH13_solution.rs) · [IEEE](solution/Wavelet/FH13_IEEE.pdf) |
 | Wavelet | **FH18** | Hard | Multi-Level Periodic Daubechies-6 (db3) DWT | `0.0414` | `0.0162` | `2.6×` | `0.582` | `0.224` | [PY](solution/Wavelet/FH18_solution.py) · [RS](solution/Wavelet/FH18_solution.rs) · [IEEE](solution/Wavelet/FH18_IEEE.pdf) |
 | Wavelet | **XH19** | Hard | 2D Separable Orthogonal Daubechies-6 (db3) Periodic DWT | `0.0325` | `0.0097` | `3.3×` | `0.426` | `0.122` | [PY](solution/Wavelet/XH19_solution.py) · [RS](solution/Wavelet/XH19_solution.rs) · [IEEE](solution/Wavelet/XH19_IEEE.pdf) |
-
----
-
-
-
