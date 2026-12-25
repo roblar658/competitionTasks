@@ -6,14 +6,14 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 - **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 180 problems (**540 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
 - **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
 - **Uncontended final 10× benchmark:** All **360 winning solutions** (180 Python 3 + 180 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
-- **IEEE Technical Papers (102 Papers):** Standalone **2-page IEEE two-column technical papers** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and real-world applications across [`ANS`](solution/ANS) (6), [`Arithmetic`](solution/Arithmetic) (6), [`BWT`](solution/BWT) (8), [`Entropy`](solution/Entropy) (7), [`FFT`](solution/FFT) (18), [`Fourier`](solution/Fourier) (18), [`Huffman`](solution/Huffman) (10), [`Image`](solution/Image) (10), [`Wavelet`](solution/Wavelet) (19).
+- **IEEE Technical Papers (125 Papers):** Standalone **2-page IEEE two-column technical papers** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, complexity & benchmark verification, and real-world applications across [`ANS`](solution/ANS) (6), [`Arithmetic`](solution/Arithmetic) (6), [`BWT`](solution/BWT) (8), [`Dictionary`](solution/Dictionary) (9), [`Entropy`](solution/Entropy) (7), [`FFT`](solution/FFT) (18), [`Fourier`](solution/Fourier) (18), [`Huffman`](solution/Huffman) (10), [`Image`](solution/Image) (10), [`LZ`](solution/LZ) (7), [`Prediction`](solution/Prediction) (7), [`Wavelet`](solution/Wavelet) (19).
 
 ### Overall Summary
 
 | Metric | Python 3 | Rust (`rustc -O`) | Rust Speedup |
 | :--- | ---: | ---: | ---: |
 | **Problems solved (16/16 AC)** | 180 / 180 | 180 / 180 | — |
-| **IEEE 2-page technical papers** | 102 / 180 | *(Gemini, AI made by Google)* | — |
+| **IEEE 2-page technical papers** | 125 / 180 | *(Gemini, AI made by Google)* | — |
 | **Median peak test time** | `0.0462 s` | `0.0161 s` | `2.93×` |
 | **Mean peak test time** | `0.0610 s` | `0.0168 s` | `3.57×` |
 | **Sum of peak test times (180 problems)** | `10.974 s` | `3.030 s` | `3.62×` |
@@ -28,20 +28,20 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | [`solution/BWT/`](solution/BWT) | 8 | 8 / 8 | `0.0637 s` | `0.0191 s` | `3.34×` |
 | [`solution/Bit_Coding/`](solution/Bit_Coding) | 13 | 0 / 13 | `0.0546 s` | `0.0189 s` | `2.88×` |
 | [`solution/DWT/`](solution/DWT) | 18 | 0 / 18 | `0.0495 s` | `0.0152 s` | `3.25×` |
-| [`solution/Dictionary/`](solution/Dictionary) | 9 | 0 / 9 | `0.0813 s` | `0.0180 s` | `4.52×` |
+| [`solution/Dictionary/`](solution/Dictionary) | 9 | 9 / 9 | `0.0813 s` | `0.0180 s` | `4.52×` |
 | [`solution/Entropy/`](solution/Entropy) | 7 | 7 / 7 | `0.0437 s` | `0.0168 s` | `2.60×` |
 | [`solution/FFT/`](solution/FFT) | 18 | 18 / 18 | `0.1014 s` | `0.0178 s` | `5.70×` |
 | [`solution/Fourier/`](solution/Fourier) | 18 | 18 / 18 | `0.0523 s` | `0.0154 s` | `3.40×` |
 | [`solution/Huffman/`](solution/Huffman) | 10 | 10 / 10 | `0.0485 s` | `0.0168 s` | `2.88×` |
 | [`solution/Image/`](solution/Image) | 10 | 10 / 10 | `0.0478 s` | `0.0172 s` | `2.79×` |
-| [`solution/LZ/`](solution/LZ) | 7 | 0 / 7 | `0.0814 s` | `0.0223 s` | `3.65×` |
+| [`solution/LZ/`](solution/LZ) | 7 | 7 / 7 | `0.0814 s` | `0.0223 s` | `3.65×` |
 | [`solution/Optimal_Parsing/`](solution/Optimal_Parsing) | 9 | 0 / 9 | `0.0644 s` | `0.0161 s` | `4.00×` |
-| [`solution/Prediction/`](solution/Prediction) | 7 | 0 / 7 | `0.0532 s` | `0.0165 s` | `3.21×` |
+| [`solution/Prediction/`](solution/Prediction) | 7 | 7 / 7 | `0.0532 s` | `0.0165 s` | `3.21×` |
 | [`solution/RLE/`](solution/RLE) | 8 | 0 / 8 | `0.0490 s` | `0.0140 s` | `3.49×` |
 | [`solution/Transform/`](solution/Transform) | 7 | 0 / 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
 | [`solution/Wavelet/`](solution/Wavelet) | 19 | 19 / 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
 
-### IEEE Technical Papers (102 Papers, 2 Pages Each)
+### IEEE Technical Papers (125 Papers, 2 Pages Each)
 
 *Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications.*
 
@@ -86,6 +86,23 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | **V03** | Hard | Fast BWT with Suffix Array — O(N log N) | [V03_IEEE.pdf](solution/BWT/V03_IEEE.pdf) |
 | **V04** | Hard | FM-Index: Searching Directly in BWT-Compressed Text | [V04_IEEE.pdf](solution/BWT/V04_IEEE.pdf) |
 | **XH03** | Hard | Pattern Matching Directly on RLE-Compressed BWT (RLBWT / FM-Index) | [XH03_IEEE.pdf](solution/BWT/XH03_IEEE.pdf) |
+
+</details>
+
+<details>
+<summary><strong>Dictionary Series (9 Papers — <code>solution/Dictionary/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **E16** | Easy | First Step of Byte Pair Encoding (BPE) | [E16_IEEE.pdf](solution/Dictionary/E16_IEEE.pdf) |
+| **XE14** | Easy | Greedy Longest-Match Dictionary Tokenization | [XE14_IEEE.pdf](solution/Dictionary/XE14_IEEE.pdf) |
+| **M06** | Medium | LZW Dictionary Compression | [M06_IEEE.pdf](solution/Dictionary/M06_IEEE.pdf) |
+| **M07** | Medium | LZW Decoding with the KwKwK Edge Case | [M07_IEEE.pdf](solution/Dictionary/M07_IEEE.pdf) |
+| **M10** | Medium | LZ78 Dictionary Compression | [M10_IEEE.pdf](solution/Dictionary/M10_IEEE.pdf) |
+| **XM12** | Medium | LZ78 Decoding to Original Text | [XM12_IEEE.pdf](solution/Dictionary/XM12_IEEE.pdf) |
+| **V11** | Hard | Multi-Round Byte Pair Encoding (BPE) in O((N+K) log N) | [V11_IEEE.pdf](solution/Dictionary/V11_IEEE.pdf) |
+| **V17** | Hard | Random Access in a Grammar-Compressed String (SLP) | [V17_IEEE.pdf](solution/Dictionary/V17_IEEE.pdf) |
+| **XH11** | Hard | Re-Pair Grammar Compression (Recursive Pairing) | [XH11_IEEE.pdf](solution/Dictionary/XH11_IEEE.pdf) |
 
 </details>
 
@@ -193,6 +210,36 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 </details>
 
 <details>
+<summary><strong>LZ Series (7 Papers — <code>solution/LZ/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **XE11** | Easy | Longest Earlier Match in an LZ Sliding Window | [XE11_IEEE.pdf](solution/LZ/XE11_IEEE.pdf) |
+| **XE12** | Easy | LZSS Flag-Bit Packing (8 Tokens per Control Byte) | [XE12_IEEE.pdf](solution/LZ/XE12_IEEE.pdf) |
+| **M08** | Medium | LZ77 Sliding Window Compression | [M08_IEEE.pdf](solution/LZ/M08_IEEE.pdf) |
+| **M09** | Medium | LZ77 Decoding with Overlapping Copies | [M09_IEEE.pdf](solution/LZ/M09_IEEE.pdf) |
+| **XM09** | Medium | LZ4 Block Decoder (Token + Overlapping Copies) | [XM09_IEEE.pdf](solution/LZ/XM09_IEEE.pdf) |
+| **V18** | Hard | Random Access in an LZ77-Compressed Stream | [V18_IEEE.pdf](solution/LZ/V18_IEEE.pdf) |
+| **XH09** | Hard | Longest Previous Factor (LPF) and Greedy LZ77 in O(N log N) | [XH09_IEEE.pdf](solution/LZ/XH09_IEEE.pdf) |
+
+</details>
+
+<details>
+<summary><strong>Prediction Series (7 Papers — <code>solution/Prediction/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **E03** | Easy | Delta Encoding of a Temperature Stream | [E03_IEEE.pdf](solution/Prediction/E03_IEEE.pdf) |
+| **E04** | Easy | Reconstructing from Delta Codes | [E04_IEEE.pdf](solution/Prediction/E04_IEEE.pdf) |
+| **E18** | Easy | Sequential XOR Compression (Gorilla) | [E18_IEEE.pdf](solution/Prediction/E18_IEEE.pdf) |
+| **XM13** | Medium | FLAC Fixed Integer Predictors (Orders 0–4) | [XM13_IEEE.pdf](solution/Prediction/XM13_IEEE.pdf) |
+| **XM14** | Medium | Yule-Walker AR(2) Integer-Quantized Predictor (Q10) | [XM14_IEEE.pdf](solution/Prediction/XM14_IEEE.pdf) |
+| **XH12** | Hard | Adaptive Order-P LPC via Levinson-Durbin (Q10 & Prediction Gain) | [XH12_IEEE.pdf](solution/Prediction/XH12_IEEE.pdf) |
+| **XH13** | Hard | CALIC GAP (Gradient-Adjusted Predictor) for 2D Images | [XH13_IEEE.pdf](solution/Prediction/XH13_IEEE.pdf) |
+
+</details>
+
+<details>
 <summary><strong>Wavelet Series (19 Papers — <code>solution/Wavelet/</code>)</strong></summary>
 
 | Code | Difficulty | Topic | IEEE Paper (2 pp.) |
@@ -274,15 +321,15 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | DWT | **FH16** | Hard | Optimal Bit Allocation for DWT Subbands (Rate-Distortion DP) | `0.1227` | `0.0168` | `7.3×` | `0.783` | `0.219` | [PY](solution/DWT/FH16_solution.py) · [RS](solution/DWT/FH16_solution.rs) |
 | DWT | **FH20** | Hard | 2D Haar Quadtree Wavelet Packet Best-Basis DP | `0.0409` | `0.0170` | `2.4×` | `0.571` | `0.221` | [PY](solution/DWT/FH20_solution.py) · [RS](solution/DWT/FH20_solution.rs) |
 | DWT | **XH20** | Hard | 100% Lossless Q16 Fixed-Point CDF 9/7 Lifting (Forward and Inverse) | `0.0322` | `0.0071` | `4.6×` | `0.444` | `0.105` | [PY](solution/DWT/XH20_solution.py) · [RS](solution/DWT/XH20_solution.rs) |
-| Dictionary | **E16** | Easy | First Step of Byte Pair Encoding (BPE) | `0.0551` | `0.0154` | `3.6×` | `0.637` | `0.205` | [PY](solution/Dictionary/E16_solution.py) · [RS](solution/Dictionary/E16_solution.rs) |
-| Dictionary | **XE14** | Easy | Greedy Longest-Match Dictionary Tokenization | `0.0379` | `0.0153` | `2.5×` | `0.548` | `0.208` | [PY](solution/Dictionary/XE14_solution.py) · [RS](solution/Dictionary/XE14_solution.rs) |
-| Dictionary | **M06** | Medium | LZW Dictionary Compression | `0.0432` | `0.0158` | `2.7×` | `0.608` | `0.222` | [PY](solution/Dictionary/M06_solution.py) · [RS](solution/Dictionary/M06_solution.rs) |
-| Dictionary | **M07** | Medium | LZW Decoding with the KwKwK Edge Case | `0.0441` | `0.0125` | `3.5×` | `0.578` | `0.187` | [PY](solution/Dictionary/M07_solution.py) · [RS](solution/Dictionary/M07_solution.rs) |
-| Dictionary | **M10** | Medium | LZ78 Dictionary Compression | `0.0548` | `0.0161` | `3.4×` | `0.601` | `0.232` | [PY](solution/Dictionary/M10_solution.py) · [RS](solution/Dictionary/M10_solution.rs) |
-| Dictionary | **XM12** | Medium | LZ78 Decoding to Original Text | `0.0425` | `0.0139` | `3.1×` | `0.559` | `0.203` | [PY](solution/Dictionary/XM12_solution.py) · [RS](solution/Dictionary/XM12_solution.rs) |
-| Dictionary | **V11** | Hard | Multi-Round Byte Pair Encoding (BPE) in O((N+K) log N) | `0.1326` | `0.0289` | `4.6×` | `0.886` | `0.268` | [PY](solution/Dictionary/V11_solution.py) · [RS](solution/Dictionary/V11_solution.rs) |
-| Dictionary | **V17** | Hard | Random Access in a Grammar-Compressed String (SLP) | `0.2759` | `0.0270` | `10.2×` | `1.332` | `0.264` | [PY](solution/Dictionary/V17_solution.py) · [RS](solution/Dictionary/V17_solution.rs) |
-| Dictionary | **XH11** | Hard | Re-Pair Grammar Compression (Recursive Pairing) | `0.0454` | `0.0168` | `2.7×` | `0.538` | `0.240` | [PY](solution/Dictionary/XH11_solution.py) · [RS](solution/Dictionary/XH11_solution.rs) |
+| Dictionary | **E16** | Easy | First Step of Byte Pair Encoding (BPE) | `0.0551` | `0.0154` | `3.6×` | `0.637` | `0.205` | [PY](solution/Dictionary/E16_solution.py) · [RS](solution/Dictionary/E16_solution.rs) · [IEEE](solution/Dictionary/E16_IEEE.pdf) |
+| Dictionary | **XE14** | Easy | Greedy Longest-Match Dictionary Tokenization | `0.0379` | `0.0153` | `2.5×` | `0.548` | `0.208` | [PY](solution/Dictionary/XE14_solution.py) · [RS](solution/Dictionary/XE14_solution.rs) · [IEEE](solution/Dictionary/XE14_IEEE.pdf) |
+| Dictionary | **M06** | Medium | LZW Dictionary Compression | `0.0432` | `0.0158` | `2.7×` | `0.608` | `0.222` | [PY](solution/Dictionary/M06_solution.py) · [RS](solution/Dictionary/M06_solution.rs) · [IEEE](solution/Dictionary/M06_IEEE.pdf) |
+| Dictionary | **M07** | Medium | LZW Decoding with the KwKwK Edge Case | `0.0441` | `0.0125` | `3.5×` | `0.578` | `0.187` | [PY](solution/Dictionary/M07_solution.py) · [RS](solution/Dictionary/M07_solution.rs) · [IEEE](solution/Dictionary/M07_IEEE.pdf) |
+| Dictionary | **M10** | Medium | LZ78 Dictionary Compression | `0.0548` | `0.0161` | `3.4×` | `0.601` | `0.232` | [PY](solution/Dictionary/M10_solution.py) · [RS](solution/Dictionary/M10_solution.rs) · [IEEE](solution/Dictionary/M10_IEEE.pdf) |
+| Dictionary | **XM12** | Medium | LZ78 Decoding to Original Text | `0.0425` | `0.0139` | `3.1×` | `0.559` | `0.203` | [PY](solution/Dictionary/XM12_solution.py) · [RS](solution/Dictionary/XM12_solution.rs) · [IEEE](solution/Dictionary/XM12_IEEE.pdf) |
+| Dictionary | **V11** | Hard | Multi-Round Byte Pair Encoding (BPE) in O((N+K) log N) | `0.1326` | `0.0289` | `4.6×` | `0.886` | `0.268` | [PY](solution/Dictionary/V11_solution.py) · [RS](solution/Dictionary/V11_solution.rs) · [IEEE](solution/Dictionary/V11_IEEE.pdf) |
+| Dictionary | **V17** | Hard | Random Access in a Grammar-Compressed String (SLP) | `0.2759` | `0.0270` | `10.2×` | `1.332` | `0.264` | [PY](solution/Dictionary/V17_solution.py) · [RS](solution/Dictionary/V17_solution.rs) · [IEEE](solution/Dictionary/V17_IEEE.pdf) |
+| Dictionary | **XH11** | Hard | Re-Pair Grammar Compression (Recursive Pairing) | `0.0454` | `0.0168` | `2.7×` | `0.538` | `0.240` | [PY](solution/Dictionary/XH11_solution.py) · [RS](solution/Dictionary/XH11_solution.rs) · [IEEE](solution/Dictionary/XH11_IEEE.pdf) |
 | Entropy | **E19** | Easy | Compression Ratio and Savings | `0.0764` | `0.0192` | `4.0×` | `0.654` | `0.218` | [PY](solution/Entropy/E19_solution.py) · [RS](solution/Entropy/E19_solution.rs) · [IEEE](solution/Entropy/E19_IEEE.pdf) |
 | Entropy | **XE08** | Easy | Exact Integer Information Cost (Ceiling Bit Length) | `0.0406` | `0.0157` | `2.6×` | `0.569` | `0.215` | [PY](solution/Entropy/XE08_solution.py) · [RS](solution/Entropy/XE08_solution.rs) · [IEEE](solution/Entropy/XE08_IEEE.pdf) |
 | Entropy | **M18** | Medium | Shannon Entropy and Theoretical Lower Bound | `0.0415` | `0.0168` | `2.5×` | `0.564` | `0.224` | [PY](solution/Entropy/M18_solution.py) · [RS](solution/Entropy/M18_solution.rs) · [IEEE](solution/Entropy/M18_IEEE.pdf) |
@@ -346,13 +393,13 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | Image | **V14** | Hard | Rate-Distortion Optimal Quadtree (AV1/HEVC) | `0.0409` | `0.0171` | `2.4×` | `0.583` | `0.202` | [PY](solution/Image/V14_solution.py) · [RS](solution/Image/V14_solution.rs) · [IEEE](solution/Image/V14_IEEE.pdf) |
 | Image | **V20** | Hard | Optimal Row-Wise PNG Filter Selection (DP) | `0.0700` | `0.0161` | `4.4×` | `0.639` | `0.214` | [PY](solution/Image/V20_solution.py) · [RS](solution/Image/V20_solution.rs) · [IEEE](solution/Image/V20_IEEE.pdf) |
 | Image | **XH04** | Hard | Optimal 2D Rectangle Partitioning (BSP-Tree DP) | `0.0439` | `0.0226` | `1.9×` | `0.451` | `0.274` | [PY](solution/Image/XH04_solution.py) · [RS](solution/Image/XH04_solution.rs) · [IEEE](solution/Image/XH04_IEEE.pdf) |
-| LZ | **XE11** | Easy | Longest Earlier Match in an LZ Sliding Window | `0.0395` | `0.0150` | `2.6×` | `0.561` | `0.214` | [PY](solution/LZ/XE11_solution.py) · [RS](solution/LZ/XE11_solution.rs) |
-| LZ | **XE12** | Easy | LZSS Flag-Bit Packing (8 Tokens per Control Byte) | `0.0369` | `0.0167` | `2.2×` | `0.558` | `0.226` | [PY](solution/LZ/XE12_solution.py) · [RS](solution/LZ/XE12_solution.rs) |
-| LZ | **M08** | Medium | LZ77 Sliding Window Compression | `0.0424` | `0.0168` | `2.5×` | `0.592` | `0.212` | [PY](solution/LZ/M08_solution.py) · [RS](solution/LZ/M08_solution.rs) |
-| LZ | **M09** | Medium | LZ77 Decoding with Overlapping Copies | `0.0432` | `0.0151` | `2.9×` | `0.577` | `0.218` | [PY](solution/LZ/M09_solution.py) · [RS](solution/LZ/M09_solution.rs) |
-| LZ | **XM09** | Medium | LZ4 Block Decoder (Token + Overlapping Copies) | `0.0440` | `0.0157` | `2.8×` | `0.557` | `0.213` | [PY](solution/LZ/XM09_solution.py) · [RS](solution/LZ/XM09_solution.rs) |
-| LZ | **V18** | Hard | Random Access in an LZ77-Compressed Stream | `0.3033` | `0.0459` | `6.6×` | `1.316` | `0.288` | [PY](solution/LZ/V18_solution.py) · [RS](solution/LZ/V18_solution.rs) |
-| LZ | **XH09** | Hard | Longest Previous Factor (LPF) and Greedy LZ77 in O(N log N) | `0.0606` | `0.0313` | `1.9×` | `0.519` | `0.311` | [PY](solution/LZ/XH09_solution.py) · [RS](solution/LZ/XH09_solution.rs) |
+| LZ | **XE11** | Easy | Longest Earlier Match in an LZ Sliding Window | `0.0395` | `0.0150` | `2.6×` | `0.561` | `0.214` | [PY](solution/LZ/XE11_solution.py) · [RS](solution/LZ/XE11_solution.rs) · [IEEE](solution/LZ/XE11_IEEE.pdf) |
+| LZ | **XE12** | Easy | LZSS Flag-Bit Packing (8 Tokens per Control Byte) | `0.0369` | `0.0167` | `2.2×` | `0.558` | `0.226` | [PY](solution/LZ/XE12_solution.py) · [RS](solution/LZ/XE12_solution.rs) · [IEEE](solution/LZ/XE12_IEEE.pdf) |
+| LZ | **M08** | Medium | LZ77 Sliding Window Compression | `0.0424` | `0.0168` | `2.5×` | `0.592` | `0.212` | [PY](solution/LZ/M08_solution.py) · [RS](solution/LZ/M08_solution.rs) · [IEEE](solution/LZ/M08_IEEE.pdf) |
+| LZ | **M09** | Medium | LZ77 Decoding with Overlapping Copies | `0.0432` | `0.0151` | `2.9×` | `0.577` | `0.218` | [PY](solution/LZ/M09_solution.py) · [RS](solution/LZ/M09_solution.rs) · [IEEE](solution/LZ/M09_IEEE.pdf) |
+| LZ | **XM09** | Medium | LZ4 Block Decoder (Token + Overlapping Copies) | `0.0440` | `0.0157` | `2.8×` | `0.557` | `0.213` | [PY](solution/LZ/XM09_solution.py) · [RS](solution/LZ/XM09_solution.rs) · [IEEE](solution/LZ/XM09_IEEE.pdf) |
+| LZ | **V18** | Hard | Random Access in an LZ77-Compressed Stream | `0.3033` | `0.0459` | `6.6×` | `1.316` | `0.288` | [PY](solution/LZ/V18_solution.py) · [RS](solution/LZ/V18_solution.rs) · [IEEE](solution/LZ/V18_IEEE.pdf) |
+| LZ | **XH09** | Hard | Longest Previous Factor (LPF) and Greedy LZ77 in O(N log N) | `0.0606` | `0.0313` | `1.9×` | `0.519` | `0.311` | [PY](solution/LZ/XH09_solution.py) · [RS](solution/LZ/XH09_solution.rs) · [IEEE](solution/LZ/XH09_IEEE.pdf) |
 | Optimal Parsing | **XE13** | Easy | Optimal Mode Switching Between Fixed-Width and Unary Coding | `0.0435` | `0.0156` | `2.8×` | `0.567` | `0.216` | [PY](solution/Optimal_Parsing/XE13_solution.py) · [RS](solution/Optimal_Parsing/XE13_solution.rs) |
 | Optimal Parsing | **XM10** | Medium | Optimal Frame-of-Reference (FOR) Block Bitpacking (DP) | `0.0630` | `0.0164` | `3.9×` | `0.686` | `0.217` | [PY](solution/Optimal_Parsing/XM10_solution.py) · [RS](solution/Optimal_Parsing/XM10_solution.rs) |
 | Optimal Parsing | **XM11** | Medium | Minimum RLE Length with at Most K Edits (DP) | `0.0631` | `0.0150` | `4.2×` | `0.582` | `0.207` | [PY](solution/Optimal_Parsing/XM11_solution.py) · [RS](solution/Optimal_Parsing/XM11_solution.rs) |
@@ -362,13 +409,13 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | Optimal Parsing | **V13** | Hard | Optimal Golomb-Rice Block Partitioning (FLAC) | `0.1542` | `0.0182` | `8.5×` | `0.934` | `0.232` | [PY](solution/Optimal_Parsing/V13_solution.py) · [RS](solution/Optimal_Parsing/V13_solution.rs) |
 | Optimal Parsing | **V15** | Hard | Optimal LZSS Bit Cost and Token Minimization | `0.0485` | `0.0146` | `3.3×` | `0.631` | `0.211` | [PY](solution/Optimal_Parsing/V15_solution.py) · [RS](solution/Optimal_Parsing/V15_solution.rs) |
 | Optimal Parsing | **XH10** | Hard | Optimal Piecewise Linear Compression with Error Bound (PLA / Swing Filter) | `0.0570` | `0.0160` | `3.6×` | `0.462` | `0.220` | [PY](solution/Optimal_Parsing/XH10_solution.py) · [RS](solution/Optimal_Parsing/XH10_solution.rs) |
-| Prediction | **E03** | Easy | Delta Encoding of a Temperature Stream | `0.0687` | `0.0209` | `3.3×` | `0.689` | `0.229` | [PY](solution/Prediction/E03_solution.py) · [RS](solution/Prediction/E03_solution.rs) |
-| Prediction | **E04** | Easy | Reconstructing from Delta Codes | `0.0724` | `0.0183` | `4.0×` | `0.678` | `0.224` | [PY](solution/Prediction/E04_solution.py) · [RS](solution/Prediction/E04_solution.rs) |
-| Prediction | **E18** | Easy | Sequential XOR Compression (Gorilla) | `0.0713` | `0.0184` | `3.9×` | `0.676` | `0.227` | [PY](solution/Prediction/E18_solution.py) · [RS](solution/Prediction/E18_solution.rs) |
-| Prediction | **XM13** | Medium | FLAC Fixed Integer Predictors (Orders 0–4) | `0.0460` | `0.0142` | `3.2×` | `0.592` | `0.204` | [PY](solution/Prediction/XM13_solution.py) · [RS](solution/Prediction/XM13_solution.rs) |
-| Prediction | **XM14** | Medium | Yule-Walker AR(2) Integer-Quantized Predictor (Q10) | `0.0524` | `0.0141` | `3.7×` | `0.646` | `0.200` | [PY](solution/Prediction/XM14_solution.py) · [RS](solution/Prediction/XM14_solution.rs) |
-| Prediction | **XH12** | Hard | Adaptive Order-P LPC via Levinson-Durbin (Q10 & Prediction Gain) | `0.0276` | `0.0158` | `1.7×` | `0.416` | `0.217` | [PY](solution/Prediction/XH12_solution.py) · [RS](solution/Prediction/XH12_solution.rs) |
-| Prediction | **XH13** | Hard | CALIC GAP (Gradient-Adjusted Predictor) for 2D Images | `0.0339` | `0.0142` | `2.4×` | `0.427` | `0.144` | [PY](solution/Prediction/XH13_solution.py) · [RS](solution/Prediction/XH13_solution.rs) |
+| Prediction | **E03** | Easy | Delta Encoding of a Temperature Stream | `0.0687` | `0.0209` | `3.3×` | `0.689` | `0.229` | [PY](solution/Prediction/E03_solution.py) · [RS](solution/Prediction/E03_solution.rs) · [IEEE](solution/Prediction/E03_IEEE.pdf) |
+| Prediction | **E04** | Easy | Reconstructing from Delta Codes | `0.0724` | `0.0183` | `4.0×` | `0.678` | `0.224` | [PY](solution/Prediction/E04_solution.py) · [RS](solution/Prediction/E04_solution.rs) · [IEEE](solution/Prediction/E04_IEEE.pdf) |
+| Prediction | **E18** | Easy | Sequential XOR Compression (Gorilla) | `0.0713` | `0.0184` | `3.9×` | `0.676` | `0.227` | [PY](solution/Prediction/E18_solution.py) · [RS](solution/Prediction/E18_solution.rs) · [IEEE](solution/Prediction/E18_IEEE.pdf) |
+| Prediction | **XM13** | Medium | FLAC Fixed Integer Predictors (Orders 0–4) | `0.0460` | `0.0142` | `3.2×` | `0.592` | `0.204` | [PY](solution/Prediction/XM13_solution.py) · [RS](solution/Prediction/XM13_solution.rs) · [IEEE](solution/Prediction/XM13_IEEE.pdf) |
+| Prediction | **XM14** | Medium | Yule-Walker AR(2) Integer-Quantized Predictor (Q10) | `0.0524` | `0.0141` | `3.7×` | `0.646` | `0.200` | [PY](solution/Prediction/XM14_solution.py) · [RS](solution/Prediction/XM14_solution.rs) · [IEEE](solution/Prediction/XM14_IEEE.pdf) |
+| Prediction | **XH12** | Hard | Adaptive Order-P LPC via Levinson-Durbin (Q10 & Prediction Gain) | `0.0276` | `0.0158` | `1.7×` | `0.416` | `0.217` | [PY](solution/Prediction/XH12_solution.py) · [RS](solution/Prediction/XH12_solution.rs) · [IEEE](solution/Prediction/XH12_IEEE.pdf) |
+| Prediction | **XH13** | Hard | CALIC GAP (Gradient-Adjusted Predictor) for 2D Images | `0.0339` | `0.0142` | `2.4×` | `0.427` | `0.144` | [PY](solution/Prediction/XH13_solution.py) · [RS](solution/Prediction/XH13_solution.rs) · [IEEE](solution/Prediction/XH13_IEEE.pdf) |
 | RLE | **E01** | Easy | RLE Compression of Space Probe Data | `0.0655` | `0.0165` | `4.0×` | `0.613` | `0.219` | [PY](solution/RLE/E01_solution.py) · [RS](solution/RLE/E01_solution.rs) |
 | RLE | **E02** | Easy | Decoding RLE Telemetry | `0.0575` | `0.0179` | `3.2×` | `0.601` | `0.219` | [PY](solution/RLE/E02_solution.py) · [RS](solution/RLE/E02_solution.rs) |
 | RLE | **E17** | Easy | Zero-Run Compression | `0.0495` | `0.0169` | `2.9×` | `0.612` | `0.226` | [PY](solution/RLE/E17_solution.py) · [RS](solution/RLE/E17_solution.rs) |
