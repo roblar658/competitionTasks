@@ -1,23 +1,23 @@
-# LocalJudge — All 180 Solutions (Python 3 & Rust)
+# LocalJudge — All 210 Solutions (Python 3 & Rust)
 
-Complete, verified solutions for all **180 competitive programming problems** (2,880 test cases, 16 tests per problem) from [LocalJudge](https://github.com/roblar658/localJudge), organized by category inside [`solution/`](solution/).
+Complete, verified solutions for all **210 competitive programming problems** (3,360 test cases, 16 tests per problem) from [LocalJudge](https://github.com/roblar658/localJudge), organized by category inside [`solution/`](solution/).
 
 ### Methodology
-- **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 180 problems (**540 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
+- **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 210 problems (**630 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
 - **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
-- **Uncontended final 10× benchmark:** All **360 winning solutions** (180 Python 3 + 180 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
-- **IEEE Technical Papers (Complete 180-Paper Collection):** Every one of the **180 problems across all 17 categories** includes a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, verified complexity & 16-test (`10×`) benchmarks, and engineering/scientific applications.
+- **Uncontended final 10× benchmark:** All **420 winning solutions** (210 Python 3 + 210 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
+- **IEEE Technical Papers (Complete 210-Paper Collection):** Every one of the **210 problems across all 19 categories** includes a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, verified complexity & 16-test (`10×`) benchmarks, and engineering/scientific applications.
 
 ### Overall Summary
 
 | Metric | Python 3 | Rust (`rustc -O`) | Rust Speedup |
 | :--- | ---: | ---: | ---: |
-| **Problems solved (16/16 AC)** | 180 / 180 | 180 / 180 | — |
-| **IEEE 2-page technical papers** | 180 / 180 | *(Gemini, AI made by Google)* | — |
-| **Median peak test time** | `0.0462 s` | `0.0161 s` | `2.93×` |
-| **Mean peak test time** | `0.0610 s` | `0.0168 s` | `3.57×` |
-| **Sum of peak test times (180 problems)** | `10.974 s` | `3.030 s` | `3.62×` |
-| **Sum of all 2,880 tests (total time)** | `113.993 s` | `38.884 s` | `2.93×` |
+| **Problems solved (16/16 AC)** | 210 / 210 | 210 / 210 | — |
+| **IEEE 2-page technical papers** | 210 / 210 | *(Gemini, AI made by Google)* | — |
+| **Median peak test time** | `0.0489 s` | `0.0163 s` | `3.08×` |
+| **Mean peak test time** | `0.0737 s` | `0.0196 s` | `3.72×` |
+| **Sum of peak test times (210 problems)** | `15.483 s` | `4.122 s` | `3.76×` |
+| **Sum of all 3,360 tests (total time)** | `157.579 s` | `50.490 s` | `3.12×` |
 
 ### Summary by Category (`solution/<Category>/`)
 
@@ -34,14 +34,16 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | [`solution/Fourier/`](solution/Fourier) | 18 | 18 / 18 | `0.0523 s` | `0.0154 s` | `3.40×` |
 | [`solution/Huffman/`](solution/Huffman) | 10 | 10 / 10 | `0.0485 s` | `0.0168 s` | `2.88×` |
 | [`solution/Image/`](solution/Image) | 10 | 10 / 10 | `0.0478 s` | `0.0172 s` | `2.79×` |
+| [`solution/JPEG/`](solution/JPEG) | 15 | 15 / 15 | `0.1922 s` | `0.0487 s` | `3.95×` |
 | [`solution/LZ/`](solution/LZ) | 7 | 7 / 7 | `0.0814 s` | `0.0223 s` | `3.65×` |
+| [`solution/MP3/`](solution/MP3) | 15 | 15 / 15 | `0.1084 s` | `0.0241 s` | `4.50×` |
 | [`solution/Optimal_Parsing/`](solution/Optimal_Parsing) | 9 | 9 / 9 | `0.0644 s` | `0.0161 s` | `4.00×` |
 | [`solution/Prediction/`](solution/Prediction) | 7 | 7 / 7 | `0.0532 s` | `0.0165 s` | `3.21×` |
 | [`solution/RLE/`](solution/RLE) | 8 | 8 / 8 | `0.0490 s` | `0.0140 s` | `3.49×` |
 | [`solution/Transform/`](solution/Transform) | 7 | 7 / 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
 | [`solution/Wavelet/`](solution/Wavelet) | 19 | 19 / 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
 
-### IEEE Technical Papers (180 Papers, 2 Pages Each)
+### IEEE Technical Papers (210 Papers, 2 Pages Each)
 
 *Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications.*
 
@@ -257,6 +259,29 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 </details>
 
 <details>
+<summary><strong>JPEG Series (15 Papers — <code>solution/JPEG/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **JE01** | Easy | JPEG Entropy Byte-Stuffing & Marker Resynchronization | [JE01_IEEE.pdf](solution/JPEG/JE01_IEEE.pdf) |
+| **JE02** | Easy | JPEG Category & Ones'-Complement Amplitude Coding (SIZE / AMPLITUDE) | [JE02_IEEE.pdf](solution/JPEG/JE02_IEEE.pdf) |
+| **JE03** | Easy | YCbCr 4:2:0 Chroma Subsampling & Exact Integer Upsampling Distortion | [JE03_IEEE.pdf](solution/JPEG/JE03_IEEE.pdf) |
+| **JE04** | Easy | JPEG AC Run-Length Encoding (ZRL 15-Zero Splitting & EOB Pruning) | [JE04_IEEE.pdf](solution/JPEG/JE04_IEEE.pdf) |
+| **JE05** | Easy | IJG Quality-Factor Quantization Scaling & Minimum Quality Search | [JE05_IEEE.pdf](solution/JPEG/JE05_IEEE.pdf) |
+| **JM01** | Medium | Lossless DCT-Domain Dihedral (D4) Rotation & Flip Without IDCT | [JM01_IEEE.pdf](solution/JPEG/JM01_IEEE.pdf) |
+| **JM02** | Medium | Progressive JPEG — Spectral Selection, Bitplane Refinement & EOBn Runs | [JM02_IEEE.pdf](solution/JPEG/JM02_IEEE.pdf) |
+| **JM03** | Medium | Optimal JPEG Restart Interval (DRI) vs. Error Blast Radius | [JM03_IEEE.pdf](solution/JPEG/JM03_IEEE.pdf) |
+| **JM04** | Medium | Forensic Double-JPEG Quantization Ghost Detector (Comb Support Matching) | [JM04_IEEE.pdf](solution/JPEG/JM04_IEEE.pdf) |
+| **JM05** | Medium | Lossless 4:2:0 MCU Crop & Differential DC Chain Re-Encoding | [JM05_IEEE.pdf](solution/JPEG/JM05_IEEE.pdf) |
+| **JH01** | Hard | MozJPEG Trellis-Coded Quantization (Rate-Distortion Viterbi DP) | [JH01_IEEE.pdf](solution/JPEG/JH01_IEEE.pdf) |
+| **JH02** | Hard | Optimal Multi-Segment JPEG Huffman Table Partitioning (DHT vs. Entropy) | [JH02_IEEE.pdf](solution/JPEG/JH02_IEEE.pdf) |
+| **JH03** | Hard | Optimal Custom JPEG Quantization Table Under a Strict Bit Budget | [JH03_IEEE.pdf](solution/JPEG/JH03_IEEE.pdf) |
+| **JH04** | Hard | Direct DCT-Domain 2x2 Block Merging for Thumbnail Downscaling | [JH04_IEEE.pdf](solution/JPEG/JH04_IEEE.pdf) |
+| **JH05** | Hard | Optimal Progressive JPEG AC Scan-Script Partitioning (EOBn Band-Split DP) | [JH05_IEEE.pdf](solution/JPEG/JH05_IEEE.pdf) |
+
+</details>
+
+<details>
 <summary><strong>LZ Series (7 Papers — <code>solution/LZ/</code>)</strong></summary>
 
 | Code | Difficulty | Topic | IEEE Paper (2 pp.) |
@@ -268,6 +293,29 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | **XM09** | Medium | LZ4 Block Decoder (Token + Overlapping Copies) | [XM09_IEEE.pdf](solution/LZ/XM09_IEEE.pdf) |
 | **V18** | Hard | Random Access in an LZ77-Compressed Stream | [V18_IEEE.pdf](solution/LZ/V18_IEEE.pdf) |
 | **XH09** | Hard | Longest Previous Factor (LPF) and Greedy LZ77 in O(N log N) | [XH09_IEEE.pdf](solution/LZ/XH09_IEEE.pdf) |
+
+</details>
+
+<details>
+<summary><strong>MP3 Series (15 Papers — <code>solution/MP3/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **AE01** | Easy | MP3 Frame Header Bit-Field Parser, Sync-Chain Validator & CBR/VBR Inspector | [AE01_IEEE.pdf](solution/MP3/AE01_IEEE.pdf) |
+| **AE02** | Easy | Zwicker 24-Band Bark Critical-Band Energy & Tonal Concentration | [AE02_IEEE.pdf](solution/MP3/AE02_IEEE.pdf) |
+| **AE03** | Easy | Mid-Side (M/S) vs. Left-Right (L/R) Joint Stereo Mode Selector | [AE03_IEEE.pdf](solution/MP3/AE03_IEEE.pdf) |
+| **AE04** | Easy | MP3 Non-Uniform Power-Law Quantizer (\|x\|^{3/4}) & Exact Thresholding | [AE04_IEEE.pdf](solution/MP3/AE04_IEEE.pdf) |
+| **AE05** | Easy | MP3 3-Region MDCT Partitioning (big_values, count1 Quadruples, rzero) | [AE05_IEEE.pdf](solution/MP3/AE05_IEEE.pdf) |
+| **AM01** | Medium | MDCT & Time-Domain Aliasing Cancellation (TDAC) Verification | [AM01_IEEE.pdf](solution/MP3/AM01_IEEE.pdf) |
+| **AM02** | Medium | MP3 Hybrid Filterbank Alias-Reduction Givens Butterflies & Energy Conservation | [AM02_IEEE.pdf](solution/MP3/AM02_IEEE.pdf) |
+| **AM03** | Medium | Psychoacoustic Simultaneous Masking & Schroeder Bark Spreading Threshold | [AM03_IEEE.pdf](solution/MP3/AM03_IEEE.pdf) |
+| **AM04** | Medium | Causal MP3 Bit Reservoir Scheduling (main_data_begin Back-Pointers) | [AM04_IEEE.pdf](solution/MP3/AM04_IEEE.pdf) |
+| **AM05** | Medium | MP3 4-State TDAC Window-Switching Automaton (Viterbi DP) | [AM05_IEEE.pdf](solution/MP3/AM05_IEEE.pdf) |
+| **AH01** | Hard | Optimal MP3 big_values 3-Region Split and 32-Table Huffman Assignment | [AH01_IEEE.pdf](solution/MP3/AH01_IEEE.pdf) |
+| **AH02** | Hard | MP3 Nested Dual-Loop Quantizer (Rate Control + Psychoacoustic Noise Shaping) | [AH02_IEEE.pdf](solution/MP3/AH02_IEEE.pdf) |
+| **AH03** | Hard | Fast 32-Band MP3 PQMF Polyphase Analysis Filterbank via DCT-III | [AH03_IEEE.pdf](solution/MP3/AH03_IEEE.pdf) |
+| **AH04** | Hard | Non-Causal Lookahead Optimal MP3 Bit-Reservoir Allocation (DP) | [AH04_IEEE.pdf](solution/MP3/AH04_IEEE.pdf) |
+| **AH05** | Hard | Fast Power-of-Two MDCT via Length-N/4 Complex FFT (Duhamel–Mahieux–Petit) | [AH05_IEEE.pdf](solution/MP3/AH05_IEEE.pdf) |
 
 </details>
 
@@ -361,7 +409,7 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 
 </details>
 
-### Complete Runtime Table — All 180 Problems (10× Benchmark, in seconds)
+### Complete Runtime Table — All 210 Problems (10× Benchmark, in seconds)
 
 | Category | Code | Difficulty | Problem | Python 3 Peak (s) | Rust Peak (s) | Speedup | Python 3 Total 16t (s) | Rust Total 16t (s) | Solutions |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
@@ -488,6 +536,21 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | Image | **V14** | Hard | Rate-Distortion Optimal Quadtree (AV1/HEVC) | `0.0409` | `0.0171` | `2.4×` | `0.583` | `0.202` | [PY](solution/Image/V14_solution.py) · [RS](solution/Image/V14_solution.rs) · [IEEE](solution/Image/V14_IEEE.pdf) |
 | Image | **V20** | Hard | Optimal Row-Wise PNG Filter Selection (DP) | `0.0700` | `0.0161` | `4.4×` | `0.639` | `0.214` | [PY](solution/Image/V20_solution.py) · [RS](solution/Image/V20_solution.rs) · [IEEE](solution/Image/V20_IEEE.pdf) |
 | Image | **XH04** | Hard | Optimal 2D Rectangle Partitioning (BSP-Tree DP) | `0.0439` | `0.0226` | `1.9×` | `0.451` | `0.274` | [PY](solution/Image/XH04_solution.py) · [RS](solution/Image/XH04_solution.rs) · [IEEE](solution/Image/XH04_IEEE.pdf) |
+| JPEG | **JE01** | Easy | JPEG Entropy Byte-Stuffing & Marker Resynchronization | `0.0540` | `0.0152` | `3.6×` | `0.748` | `0.177` | [PY](solution/JPEG/JE01_solution.py) · [RS](solution/JPEG/JE01_solution.rs) · [IEEE](solution/JPEG/JE01_IEEE.pdf) |
+| JPEG | **JE02** | Easy | JPEG Category & Ones'-Complement Amplitude Coding (SIZE / AMPLITUDE) | `0.0660` | `0.0145` | `4.5×` | `0.746` | `0.157` | [PY](solution/JPEG/JE02_solution.py) · [RS](solution/JPEG/JE02_solution.rs) · [IEEE](solution/JPEG/JE02_IEEE.pdf) |
+| JPEG | **JE03** | Easy | YCbCr 4:2:0 Chroma Subsampling & Exact Integer Upsampling Distortion | `0.0669` | `0.0216` | `3.1×` | `0.712` | `0.256` | [PY](solution/JPEG/JE03_solution.py) · [RS](solution/JPEG/JE03_solution.rs) · [IEEE](solution/JPEG/JE03_IEEE.pdf) |
+| JPEG | **JE04** | Easy | JPEG AC Run-Length Encoding (ZRL 15-Zero Splitting & EOB Pruning) | `0.0889` | `0.0597` | `1.5×` | `0.829` | `0.330` | [PY](solution/JPEG/JE04_solution.py) · [RS](solution/JPEG/JE04_solution.rs) · [IEEE](solution/JPEG/JE04_IEEE.pdf) |
+| JPEG | **JE05** | Easy | IJG Quality-Factor Quantization Scaling & Minimum Quality Search | `0.0817` | `0.0273` | `3.0×` | `1.180` | `0.375` | [PY](solution/JPEG/JE05_solution.py) · [RS](solution/JPEG/JE05_solution.rs) · [IEEE](solution/JPEG/JE05_IEEE.pdf) |
+| JPEG | **JM01** | Medium | Lossless DCT-Domain Dihedral (D4) Rotation & Flip Without IDCT | `0.0994` | `0.0210` | `4.7×` | `1.159` | `0.268` | [PY](solution/JPEG/JM01_solution.py) · [RS](solution/JPEG/JM01_solution.rs) · [IEEE](solution/JPEG/JM01_IEEE.pdf) |
+| JPEG | **JM02** | Medium | Progressive JPEG — Spectral Selection, Bitplane Refinement & EOBn Runs | `0.4008` | `0.0909` | `4.4×` | `3.639` | `0.849` | [PY](solution/JPEG/JM02_solution.py) · [RS](solution/JPEG/JM02_solution.rs) · [IEEE](solution/JPEG/JM02_IEEE.pdf) |
+| JPEG | **JM03** | Medium | Optimal JPEG Restart Interval (DRI) vs. Error Blast Radius | `0.5165` | `0.0537` | `9.6×` | `2.994` | `0.690` | [PY](solution/JPEG/JM03_solution.py) · [RS](solution/JPEG/JM03_solution.rs) · [IEEE](solution/JPEG/JM03_IEEE.pdf) |
+| JPEG | **JM04** | Medium | Forensic Double-JPEG Quantization Ghost Detector (Comb Support Matching) | `0.1617` | `0.0337` | `4.8×` | `2.112` | `0.454` | [PY](solution/JPEG/JM04_solution.py) · [RS](solution/JPEG/JM04_solution.rs) · [IEEE](solution/JPEG/JM04_IEEE.pdf) |
+| JPEG | **JM05** | Medium | Lossless 4:2:0 MCU Crop & Differential DC Chain Re-Encoding | `0.1140` | `0.0357` | `3.2×` | `1.515` | `0.426` | [PY](solution/JPEG/JM05_solution.py) · [RS](solution/JPEG/JM05_solution.rs) · [IEEE](solution/JPEG/JM05_IEEE.pdf) |
+| JPEG | **JH01** | Hard | MozJPEG Trellis-Coded Quantization (Rate-Distortion Viterbi DP) | `0.2781` | `0.1126` | `2.5×` | `2.802` | `1.173` | [PY](solution/JPEG/JH01_solution.py) · [RS](solution/JPEG/JH01_solution.rs) · [IEEE](solution/JPEG/JH01_IEEE.pdf) |
+| JPEG | **JH02** | Hard | Optimal Multi-Segment JPEG Huffman Table Partitioning (DHT vs. Entropy) | `0.2421` | `0.0290` | `8.4×` | `2.632` | `0.300` | [PY](solution/JPEG/JH02_solution.py) · [RS](solution/JPEG/JH02_solution.rs) · [IEEE](solution/JPEG/JH02_IEEE.pdf) |
+| JPEG | **JH03** | Hard | Optimal Custom JPEG Quantization Table Under a Strict Bit Budget | `0.2698` | `0.1181` | `2.3×` | `1.826` | `0.935` | [PY](solution/JPEG/JH03_solution.py) · [RS](solution/JPEG/JH03_solution.rs) · [IEEE](solution/JPEG/JH03_IEEE.pdf) |
+| JPEG | **JH04** | Hard | Direct DCT-Domain 2x2 Block Merging for Thumbnail Downscaling | `0.3438` | `0.0724` | `4.7×` | `3.463` | `0.655` | [PY](solution/JPEG/JH04_solution.py) · [RS](solution/JPEG/JH04_solution.rs) · [IEEE](solution/JPEG/JH04_IEEE.pdf) |
+| JPEG | **JH05** | Hard | Optimal Progressive JPEG AC Scan-Script Partitioning (EOBn Band-Split DP) | `0.0990` | `0.0253` | `3.9×` | `1.089` | `0.229` | [PY](solution/JPEG/JH05_solution.py) · [RS](solution/JPEG/JH05_solution.rs) · [IEEE](solution/JPEG/JH05_IEEE.pdf) |
 | LZ | **XE11** | Easy | Longest Earlier Match in an LZ Sliding Window | `0.0395` | `0.0150` | `2.6×` | `0.561` | `0.214` | [PY](solution/LZ/XE11_solution.py) · [RS](solution/LZ/XE11_solution.rs) · [IEEE](solution/LZ/XE11_IEEE.pdf) |
 | LZ | **XE12** | Easy | LZSS Flag-Bit Packing (8 Tokens per Control Byte) | `0.0369` | `0.0167` | `2.2×` | `0.558` | `0.226` | [PY](solution/LZ/XE12_solution.py) · [RS](solution/LZ/XE12_solution.rs) · [IEEE](solution/LZ/XE12_IEEE.pdf) |
 | LZ | **M08** | Medium | LZ77 Sliding Window Compression | `0.0424` | `0.0168` | `2.5×` | `0.592` | `0.212` | [PY](solution/LZ/M08_solution.py) · [RS](solution/LZ/M08_solution.rs) · [IEEE](solution/LZ/M08_IEEE.pdf) |
@@ -495,6 +558,21 @@ Complete, verified solutions for all **180 competitive programming problems** (2
 | LZ | **XM09** | Medium | LZ4 Block Decoder (Token + Overlapping Copies) | `0.0440` | `0.0157` | `2.8×` | `0.557` | `0.213` | [PY](solution/LZ/XM09_solution.py) · [RS](solution/LZ/XM09_solution.rs) · [IEEE](solution/LZ/XM09_IEEE.pdf) |
 | LZ | **V18** | Hard | Random Access in an LZ77-Compressed Stream | `0.3033` | `0.0459` | `6.6×` | `1.316` | `0.288` | [PY](solution/LZ/V18_solution.py) · [RS](solution/LZ/V18_solution.rs) · [IEEE](solution/LZ/V18_IEEE.pdf) |
 | LZ | **XH09** | Hard | Longest Previous Factor (LPF) and Greedy LZ77 in O(N log N) | `0.0606` | `0.0313` | `1.9×` | `0.519` | `0.311` | [PY](solution/LZ/XH09_solution.py) · [RS](solution/LZ/XH09_solution.rs) · [IEEE](solution/LZ/XH09_IEEE.pdf) |
+| MP3 | **AE01** | Easy | MP3 Frame Header Bit-Field Parser, Sync-Chain Validator & CBR/VBR Inspector | `0.0591` | `0.0167` | `3.5×` | `0.869` | `0.202` | [PY](solution/MP3/AE01_solution.py) · [RS](solution/MP3/AE01_solution.rs) · [IEEE](solution/MP3/AE01_IEEE.pdf) |
+| MP3 | **AE02** | Easy | Zwicker 24-Band Bark Critical-Band Energy & Tonal Concentration | `0.0612` | `0.0141` | `4.3×` | `0.909` | `0.213` | [PY](solution/MP3/AE02_solution.py) · [RS](solution/MP3/AE02_solution.rs) · [IEEE](solution/MP3/AE02_IEEE.pdf) |
+| MP3 | **AE03** | Easy | Mid-Side (M/S) vs. Left-Right (L/R) Joint Stereo Mode Selector | `0.0891` | `0.0152` | `5.9×` | `0.843` | `0.180` | [PY](solution/MP3/AE03_solution.py) · [RS](solution/MP3/AE03_solution.rs) · [IEEE](solution/MP3/AE03_IEEE.pdf) |
+| MP3 | **AE04** | Easy | MP3 Non-Uniform Power-Law Quantizer (\|x\|^{3/4}) & Exact Thresholding | `0.1061` | `0.0180` | `5.9×` | `0.963` | `0.255` | [PY](solution/MP3/AE04_solution.py) · [RS](solution/MP3/AE04_solution.rs) · [IEEE](solution/MP3/AE04_IEEE.pdf) |
+| MP3 | **AE05** | Easy | MP3 3-Region MDCT Partitioning (big_values, count1 Quadruples, rzero) | `0.0732` | `0.0163` | `4.5×` | `0.890` | `0.191` | [PY](solution/MP3/AE05_solution.py) · [RS](solution/MP3/AE05_solution.rs) · [IEEE](solution/MP3/AE05_IEEE.pdf) |
+| MP3 | **AM01** | Medium | MDCT & Time-Domain Aliasing Cancellation (TDAC) Verification | `0.0547` | `0.0128` | `4.3×` | `0.784` | `0.184` | [PY](solution/MP3/AM01_solution.py) · [RS](solution/MP3/AM01_solution.rs) · [IEEE](solution/MP3/AM01_IEEE.pdf) |
+| MP3 | **AM02** | Medium | MP3 Hybrid Filterbank Alias-Reduction Givens Butterflies & Energy Conservation | `0.0566` | `0.0133` | `4.2×` | `0.765` | `0.186` | [PY](solution/MP3/AM02_solution.py) · [RS](solution/MP3/AM02_solution.rs) · [IEEE](solution/MP3/AM02_IEEE.pdf) |
+| MP3 | **AM03** | Medium | Psychoacoustic Simultaneous Masking & Schroeder Bark Spreading Threshold | `0.0712` | `0.0153` | `4.6×` | `0.768` | `0.193` | [PY](solution/MP3/AM03_solution.py) · [RS](solution/MP3/AM03_solution.rs) · [IEEE](solution/MP3/AM03_IEEE.pdf) |
+| MP3 | **AM04** | Medium | Causal MP3 Bit Reservoir Scheduling (main_data_begin Back-Pointers) | `0.2915` | `0.0290` | `10.0×` | `1.656` | `0.385` | [PY](solution/MP3/AM04_solution.py) · [RS](solution/MP3/AM04_solution.rs) · [IEEE](solution/MP3/AM04_IEEE.pdf) |
+| MP3 | **AM05** | Medium | MP3 4-State TDAC Window-Switching Automaton (Viterbi DP) | `0.1566` | `0.0475` | `3.3×` | `1.323` | `0.438` | [PY](solution/MP3/AM05_solution.py) · [RS](solution/MP3/AM05_solution.rs) · [IEEE](solution/MP3/AM05_IEEE.pdf) |
+| MP3 | **AH01** | Hard | Optimal MP3 big_values 3-Region Split and 32-Table Huffman Assignment | `0.1079` | `0.0237` | `4.6×` | `1.190` | `0.320` | [PY](solution/MP3/AH01_solution.py) · [RS](solution/MP3/AH01_solution.rs) · [IEEE](solution/MP3/AH01_IEEE.pdf) |
+| MP3 | **AH02** | Hard | MP3 Nested Dual-Loop Quantizer (Rate Control + Psychoacoustic Noise Shaping) | `0.0828` | `0.0235` | `3.5×` | `1.171` | `0.313` | [PY](solution/MP3/AH02_solution.py) · [RS](solution/MP3/AH02_solution.rs) · [IEEE](solution/MP3/AH02_IEEE.pdf) |
+| MP3 | **AH03** | Hard | Fast 32-Band MP3 PQMF Polyphase Analysis Filterbank via DCT-III | `0.1321` | `0.0255` | `5.2×` | `1.233` | `0.330` | [PY](solution/MP3/AH03_solution.py) · [RS](solution/MP3/AH03_solution.rs) · [IEEE](solution/MP3/AH03_IEEE.pdf) |
+| MP3 | **AH04** | Hard | Non-Causal Lookahead Optimal MP3 Bit-Reservoir Allocation (DP) | `0.1582` | `0.0725` | `2.2×` | `1.417` | `0.669` | [PY](solution/MP3/AH04_solution.py) · [RS](solution/MP3/AH04_solution.rs) · [IEEE](solution/MP3/AH04_IEEE.pdf) |
+| MP3 | **AH05** | Hard | Fast Power-of-Two MDCT via Length-N/4 Complex FFT (Duhamel–Mahieux–Petit) | `0.1259` | `0.0179` | `7.0×` | `1.358` | `0.274` | [PY](solution/MP3/AH05_solution.py) · [RS](solution/MP3/AH05_solution.rs) · [IEEE](solution/MP3/AH05_IEEE.pdf) |
 | Optimal Parsing | **XE13** | Easy | Optimal Mode Switching Between Fixed-Width and Unary Coding | `0.0435` | `0.0156` | `2.8×` | `0.567` | `0.216` | [PY](solution/Optimal_Parsing/XE13_solution.py) · [RS](solution/Optimal_Parsing/XE13_solution.rs) · [IEEE](solution/Optimal_Parsing/XE13_IEEE.pdf) |
 | Optimal Parsing | **XM10** | Medium | Optimal Frame-of-Reference (FOR) Block Bitpacking (DP) | `0.0630` | `0.0164` | `3.9×` | `0.686` | `0.217` | [PY](solution/Optimal_Parsing/XM10_solution.py) · [RS](solution/Optimal_Parsing/XM10_solution.rs) · [IEEE](solution/Optimal_Parsing/XM10_IEEE.pdf) |
 | Optimal Parsing | **XM11** | Medium | Minimum RLE Length with at Most K Edits (DP) | `0.0631` | `0.0150` | `4.2×` | `0.582` | `0.207` | [PY](solution/Optimal_Parsing/XM11_solution.py) · [RS](solution/Optimal_Parsing/XM11_solution.rs) · [IEEE](solution/Optimal_Parsing/XM11_IEEE.pdf) |
