@@ -1,23 +1,23 @@
-# LocalJudge — All 210 Solutions (Python 3 & Rust)
+# LocalJudge — All 220 Solutions (Python 3 & Rust)
 
-Complete, verified solutions for all **210 competitive programming problems** (3,360 test cases, 16 tests per problem) from [LocalJudge](https://github.com/roblar658/localJudge), organized by category inside [`solution/`](solution/).
+Complete, verified solutions for all **220 competitive programming problems** (3,520 test cases, 16 tests per problem) from [LocalJudge](https://github.com/roblar658/localJudge), organized by category inside [`solution/`](solution/).
 
 ### Methodology
-- **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 210 problems (**630 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
+- **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 220 problems (**660 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
 - **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
-- **Uncontended final 10× benchmark:** All **420 winning solutions** (210 Python 3 + 210 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
-- **IEEE Technical Papers (Complete 210-Paper Collection):** Every one of the **210 problems across all 19 categories** includes a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, verified complexity & 16-test (`10×`) benchmarks, and engineering/scientific applications.
+- **Uncontended final 10× benchmark:** All **440 winning solutions** (220 Python 3 + 220 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
+- **IEEE Technical Papers (Complete 220-Paper Collection):** Every one of the **220 problems across all 20 categories** includes a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, verified complexity & 16-test (`10×`) benchmarks, and engineering/scientific applications.
 
 ### Overall Summary
 
 | Metric | Python 3 | Rust (`rustc -O`) | Rust Speedup |
 | :--- | ---: | ---: | ---: |
-| **Problems solved (16/16 AC)** | 210 / 210 | 210 / 210 | — |
-| **IEEE 2-page technical papers** | 210 / 210 | *(Gemini, AI made by Google)* | — |
-| **Median peak test time** | `0.0489 s` | `0.0163 s` | `3.08×` |
-| **Mean peak test time** | `0.0737 s` | `0.0196 s` | `3.72×` |
-| **Sum of peak test times (210 problems)** | `15.483 s` | `4.122 s` | `3.76×` |
-| **Sum of all 3,360 tests (total time)** | `157.579 s` | `50.490 s` | `3.12×` |
+| **Problems solved (16/16 AC)** | 220 / 220 | 220 / 220 | — |
+| **IEEE 2-page technical papers** | 220 / 220 | *(Gemini, AI made by Google)* | — |
+| **Median peak test time** | `0.0484 s` | `0.0162 s` | `3.10×` |
+| **Mean peak test time** | `0.0722 s` | `0.0193 s` | `3.71×` |
+| **Sum of peak test times (220 problems)** | `15.894 s` | `4.238 s` | `3.75×` |
+| **Sum of all 3,520 tests (total time)** | `162.950 s` | `52.045 s` | `3.13×` |
 
 ### Summary by Category (`solution/<Category>/`)
 
@@ -40,10 +40,11 @@ Complete, verified solutions for all **210 competitive programming problems** (3
 | [`solution/Optimal_Parsing/`](solution/Optimal_Parsing) | 9 | 9 / 9 | `0.0644 s` | `0.0161 s` | `4.00×` |
 | [`solution/Prediction/`](solution/Prediction) | 7 | 7 / 7 | `0.0532 s` | `0.0165 s` | `3.21×` |
 | [`solution/RLE/`](solution/RLE) | 8 | 8 / 8 | `0.0490 s` | `0.0140 s` | `3.49×` |
+| [`solution/Test_Diagnostics/`](solution/Test_Diagnostics) | 10 | 10 / 10 | `0.0410 s` | `0.0116 s` | `3.55×` |
 | [`solution/Transform/`](solution/Transform) | 7 | 7 / 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
 | [`solution/Wavelet/`](solution/Wavelet) | 19 | 19 / 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
 
-### IEEE Technical Papers (210 Papers, 2 Pages Each)
+### IEEE Technical Papers (220 Papers, 2 Pages Each)
 
 *Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications.*
 
@@ -368,6 +369,24 @@ Complete, verified solutions for all **210 competitive programming problems** (3
 </details>
 
 <details>
+<summary><strong>Test Diagnostics Series (10 Papers — <code>solution/Test_Diagnostics/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **SE15** | Easy | When the Z-Test Fails at Small n: Naive Normal Z vs. Exact Student's t | [SE15_IEEE.pdf](solution/Test_Diagnostics/SE15_IEEE.pdf) |
+| **SE16** | Easy | Simpson's Paradox Detector & Mantel–Haenszel Odds Ratio | [SE16_IEEE.pdf](solution/Test_Diagnostics/SE16_IEEE.pdf) |
+| **SE17** | Easy | One Outlier Destroys Student's t While Mann–Whitney Stays Invariant | [SE17_IEEE.pdf](solution/Test_Diagnostics/SE17_IEEE.pdf) |
+| **SM15** | Medium | The Behrens-Fisher Trap: Analytic Type-I Error Rate of Student's Pooled t-Test | [SM15_IEEE.pdf](solution/Test_Diagnostics/SM15_IEEE.pdf) |
+| **SM16** | Medium | Multiple Testing & p-Hacking at Scale: FWER, Holm-Bonferroni & BH-FDR | [SM16_IEEE.pdf](solution/Test_Diagnostics/SM16_IEEE.pdf) |
+| **SM17** | Medium | The AR(1) Time-Series Autocorrelation Trap: VIF, Bartlett n_eff & False Alarms | [SM17_IEEE.pdf](solution/Test_Diagnostics/SM17_IEEE.pdf) |
+| **SH13** | Hard | Two-Stage "Levene-Then-t" Conditional Pre-Testing Trap vs. Always-Welch | [SH13_IEEE.pdf](solution/Test_Diagnostics/SH13_IEEE.pdf) |
+| **SH14** | Hard | Pseudoreplication in Clustered Data: ICC, Kish DEFF & Cluster-Summary Welch | [SH14_IEEE.pdf](solution/Test_Diagnostics/SH14_IEEE.pdf) |
+| **SH15** | Hard | Exact Two-Sample Permutation Test via Meet-in-the-Middle (N ≤ 36) | [SH15_IEEE.pdf](solution/Test_Diagnostics/SH15_IEEE.pdf) |
+| **SH16** | Hard | Parametric vs. Non-Parametric Diagnostic Audit Engine | [SH16_IEEE.pdf](solution/Test_Diagnostics/SH16_IEEE.pdf) |
+
+</details>
+
+<details>
 <summary><strong>Transform Series (7 Papers — <code>solution/Transform/</code>)</strong></summary>
 
 | Code | Difficulty | Topic | IEEE Paper (2 pp.) |
@@ -409,7 +428,7 @@ Complete, verified solutions for all **210 competitive programming problems** (3
 
 </details>
 
-### Complete Runtime Table — All 210 Problems (10× Benchmark, in seconds)
+### Complete Runtime Table — All 220 Problems (10× Benchmark, in seconds)
 
 | Category | Code | Difficulty | Problem | Python 3 Peak (s) | Rust Peak (s) | Speedup | Python 3 Total 16t (s) | Rust Total 16t (s) | Solutions |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
@@ -597,6 +616,16 @@ Complete, verified solutions for all **210 competitive programming problems** (3
 | RLE | **XM15** | Medium | PackBits Decoding (TIFF / MacPaint) | `0.0500` | `0.0147` | `3.4×` | `0.514` | `0.217` | [PY](solution/RLE/XM15_solution.py) · [RS](solution/RLE/XM15_solution.rs) · [IEEE](solution/RLE/XM15_IEEE.pdf) |
 | RLE | **XH14** | Hard | Exact Pattern Matching Directly on RLE Strings (Without Decompression) | `0.0334` | `0.0079` | `4.2×` | `0.450` | `0.106` | [PY](solution/RLE/XH14_solution.py) · [RS](solution/RLE/XH14_solution.rs) · [IEEE](solution/RLE/XH14_IEEE.pdf) |
 | RLE | **XH15** | Hard | Longest Common Subsequence (LCS) Directly on RLE Strings | `0.0282` | `0.0073` | `3.9×` | `0.418` | `0.103` | [PY](solution/RLE/XH15_solution.py) · [RS](solution/RLE/XH15_solution.rs) · [IEEE](solution/RLE/XH15_IEEE.pdf) |
+| Test Diagnostics | **SE15** | Easy | When the Z-Test Fails at Small n: Naive Normal Z vs. Exact Student's t | `0.0429` | `0.0104` | `4.1×` | `0.624` | `0.151` | [PY](solution/Test_Diagnostics/SE15_solution.py) · [RS](solution/Test_Diagnostics/SE15_solution.rs) · [IEEE](solution/Test_Diagnostics/SE15_IEEE.pdf) |
+| Test Diagnostics | **SE16** | Easy | Simpson's Paradox Detector & Mantel–Haenszel Odds Ratio | `0.0332` | `0.0100` | `3.3×` | `0.491` | `0.148` | [PY](solution/Test_Diagnostics/SE16_solution.py) · [RS](solution/Test_Diagnostics/SE16_solution.rs) · [IEEE](solution/Test_Diagnostics/SE16_IEEE.pdf) |
+| Test Diagnostics | **SE17** | Easy | One Outlier Destroys Student's t While Mann–Whitney Stays Invariant | `0.0388` | `0.0107` | `3.6×` | `0.510` | `0.151` | [PY](solution/Test_Diagnostics/SE17_solution.py) · [RS](solution/Test_Diagnostics/SE17_solution.rs) · [IEEE](solution/Test_Diagnostics/SE17_IEEE.pdf) |
+| Test Diagnostics | **SM15** | Medium | The Behrens-Fisher Trap: Analytic Type-I Error Rate of Student's Pooled t-Test | `0.0367` | `0.0107` | `3.4×` | `0.502` | `0.151` | [PY](solution/Test_Diagnostics/SM15_solution.py) · [RS](solution/Test_Diagnostics/SM15_solution.rs) · [IEEE](solution/Test_Diagnostics/SM15_IEEE.pdf) |
+| Test Diagnostics | **SM16** | Medium | Multiple Testing & p-Hacking at Scale: FWER, Holm-Bonferroni & BH-FDR | `0.0416` | `0.0120` | `3.5×` | `0.522` | `0.160` | [PY](solution/Test_Diagnostics/SM16_solution.py) · [RS](solution/Test_Diagnostics/SM16_solution.rs) · [IEEE](solution/Test_Diagnostics/SM16_IEEE.pdf) |
+| Test Diagnostics | **SM17** | Medium | The AR(1) Time-Series Autocorrelation Trap: VIF, Bartlett n_eff & False Alarms | `0.0369` | `0.0109` | `3.4×` | `0.513` | `0.156` | [PY](solution/Test_Diagnostics/SM17_solution.py) · [RS](solution/Test_Diagnostics/SM17_solution.rs) · [IEEE](solution/Test_Diagnostics/SM17_IEEE.pdf) |
+| Test Diagnostics | **SH13** | Hard | Two-Stage "Levene-Then-t" Conditional Pre-Testing Trap vs. Always-Welch | `0.0375` | `0.0123` | `3.0×` | `0.510` | `0.165` | [PY](solution/Test_Diagnostics/SH13_solution.py) · [RS](solution/Test_Diagnostics/SH13_solution.rs) · [IEEE](solution/Test_Diagnostics/SH13_IEEE.pdf) |
+| Test Diagnostics | **SH14** | Hard | Pseudoreplication in Clustered Data: ICC, Kish DEFF & Cluster-Summary Welch | `0.0339` | `0.0113` | `3.0×` | `0.496` | `0.152` | [PY](solution/Test_Diagnostics/SH14_solution.py) · [RS](solution/Test_Diagnostics/SH14_solution.rs) · [IEEE](solution/Test_Diagnostics/SH14_IEEE.pdf) |
+| Test Diagnostics | **SH15** | Hard | Exact Two-Sample Permutation Test via Meet-in-the-Middle (N ≤ 36) | `0.0691` | `0.0169` | `4.1×` | `0.635` | `0.169` | [PY](solution/Test_Diagnostics/SH15_solution.py) · [RS](solution/Test_Diagnostics/SH15_solution.rs) · [IEEE](solution/Test_Diagnostics/SH15_IEEE.pdf) |
+| Test Diagnostics | **SH16** | Hard | Parametric vs. Non-Parametric Diagnostic Audit Engine | `0.0399` | `0.0104` | `3.8×` | `0.570` | `0.151` | [PY](solution/Test_Diagnostics/SH16_solution.py) · [RS](solution/Test_Diagnostics/SH16_solution.rs) · [IEEE](solution/Test_Diagnostics/SH16_IEEE.pdf) |
 | Transform | **E12** | Easy | Move-To-Front (MTF) Transform | `0.0580` | `0.0171` | `3.4×` | `0.640` | `0.221` | [PY](solution/Transform/E12_solution.py) · [RS](solution/Transform/E12_solution.rs) · [IEEE](solution/Transform/E12_IEEE.pdf) |
 | Transform | **E13** | Easy | Inverse Move-To-Front (MTF) | `0.0525` | `0.0179` | `2.9×` | `0.615` | `0.219` | [PY](solution/Transform/E13_solution.py) · [RS](solution/Transform/E13_solution.rs) · [IEEE](solution/Transform/E13_IEEE.pdf) |
 | Transform | **XE15** | Easy | Reflected Binary Gray Code (Encoding and Decoding) | `0.0404` | `0.0161` | `2.5×` | `0.557` | `0.224` | [PY](solution/Transform/XE15_solution.py) · [RS](solution/Transform/XE15_solution.rs) · [IEEE](solution/Transform/XE15_IEEE.pdf) |
