@@ -1,23 +1,23 @@
-# LocalJudge — All 220 Solutions (Python 3 & Rust)
+# LocalJudge — All 230 Solutions (Python 3 & Rust)
 
-Complete, verified solutions for all **220 competitive programming problems** (3,520 test cases, 16 tests per problem) from [LocalJudge](https://github.com/roblar658/localJudge), organized by category inside [`solution/`](solution/).
+Complete, verified solutions for all **230 competitive programming problems** (3,680 test cases, 16 tests per problem) from [LocalJudge](https://github.com/roblar658/localJudge), organized by category inside [`solution/`](solution/).
 
 ### Methodology
-- **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 220 problems (**660 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
+- **Python 3 optimization (3 distinct approaches × 10× runs):** For each of the 230 problems (**690 distinct Python 3 candidates total**), 3 genuinely different algorithmic/CPython implementations were verified against all 16 tests and benchmarked **10×**; the fastest candidate was selected as `<ID>_solution.py`.
 - **Rust translation:** Each winning Python 3 solution was translated into standalone pure-`std` Rust (`<ID>_solution.rs`), compiled with `rustc -O --edition=2021` (0 compiler warnings), and verified 16/16.
-- **Uncontended final 10× benchmark:** All **440 winning solutions** (220 Python 3 + 220 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
-- **IEEE Technical Papers (Complete 220-Paper Collection):** Every one of the **220 problems across all 20 categories** includes a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, verified complexity & 16-test (`10×`) benchmarks, and engineering/scientific applications.
+- **Uncontended final 10× benchmark:** All **460 winning solutions** (230 Python 3 + 230 Rust) were benchmarked sequentially (`10×` runs per test) on `Python 3.13.7` and `rustc 1.99.1 (58cf8f9c3 2026-10-13)`. Times below report **Peak test time** (max across the 16 tests of each test's 10-run median, matching LocalJudge's `10×` benchmark metric) and **Total 16-test time**, all in **seconds (`s`)**.
+- **IEEE Technical Papers (Complete 230-Paper Collection):** Every one of the **230 problems across all 21 categories** includes a standalone **2-page IEEE two-column technical paper** (`<ID>_IEEE.pdf`, authored by **Gemini, AI made by Google**) covering background & motivation, formal mathematical correctness & proofs, verified complexity & 16-test (`10×`) benchmarks, and engineering/scientific applications.
 
 ### Overall Summary
 
 | Metric | Python 3 | Rust (`rustc -O`) | Rust Speedup |
 | :--- | ---: | ---: | ---: |
-| **Problems solved (16/16 AC)** | 220 / 220 | 220 / 220 | — |
-| **IEEE 2-page technical papers** | 220 / 220 | *(Gemini, AI made by Google)* | — |
-| **Median peak test time** | `0.0484 s` | `0.0162 s` | `3.10×` |
-| **Mean peak test time** | `0.0722 s` | `0.0193 s` | `3.71×` |
-| **Sum of peak test times (220 problems)** | `15.894 s` | `4.238 s` | `3.75×` |
-| **Sum of all 3,520 tests (total time)** | `162.950 s` | `52.045 s` | `3.13×` |
+| **Problems solved (16/16 AC)** | 230 / 230 | 230 / 230 | — |
+| **IEEE 2-page technical papers** | 230 / 230 | *(Gemini, AI made by Google)* | — |
+| **Median peak test time** | `0.0473 s` | `0.0161 s` | `3.19×` |
+| **Mean peak test time** | `0.0702 s` | `0.0187 s` | `3.75×` |
+| **Sum of peak test times (230 problems)** | `16.152 s` | `4.293 s` | `3.76×` |
+| **Sum of all 3,680 tests (total time)** | `166.555 s` | `52.835 s` | `3.15×` |
 
 ### Summary by Category (`solution/<Category>/`)
 
@@ -43,8 +43,9 @@ Complete, verified solutions for all **220 competitive programming problems** (3
 | [`solution/Test_Diagnostics/`](solution/Test_Diagnostics) | 10 | 10 / 10 | `0.0410 s` | `0.0116 s` | `3.55×` |
 | [`solution/Transform/`](solution/Transform) | 7 | 7 / 7 | `0.0810 s` | `0.0165 s` | `4.90×` |
 | [`solution/Wavelet/`](solution/Wavelet) | 19 | 19 / 19 | `0.0484 s` | `0.0157 s` | `3.08×` |
+| [`solution/Z_and_t-Tests/`](solution/Z_and_t-Tests) | 10 | 10 / 10 | `0.0259 s` | `0.0055 s` | `4.72×` |
 
-### IEEE Technical Papers (220 Papers, 2 Pages Each)
+### IEEE Technical Papers (230 Papers, 2 Pages Each)
 
 *Author: **Gemini, AI made by Google** — Two-column IEEE conference papers (`IEEEtran`) covering background & motivation, formal mathematical proofs, and real-world applications.*
 
@@ -428,7 +429,25 @@ Complete, verified solutions for all **220 competitive programming problems** (3
 
 </details>
 
-### Complete Runtime Table — All 220 Problems (10× Benchmark, in seconds)
+<details>
+<summary><strong>Z & t-Tests Series (10 Papers — <code>solution/Z_and_t-Tests/</code>)</strong></summary>
+
+| Code | Difficulty | Topic | IEEE Paper (2 pp.) |
+| :--- | :--- | :--- | :--- |
+| **SE01** | Easy | Z-Score Standardization, 68–95–99.7 Bands & Extreme-Value Outlier Detector | [SE01_IEEE.pdf](solution/Z_and_t-Tests/SE01_IEEE.pdf) |
+| **SE02** | Easy | Standard Normal CDF Φ(z), Tail Probabilities & Z-Test Decision | [SE02_IEEE.pdf](solution/Z_and_t-Tests/SE02_IEEE.pdf) |
+| **SE03** | Easy | One-Sample & Paired Student's t-Test with Cohen's d | [SE03_IEEE.pdf](solution/Z_and_t-Tests/SE03_IEEE.pdf) |
+| **SE04** | Easy | Pooled Student's t vs. Welch's t & Welch–Satterthwaite Degrees of Freedom | [SE04_IEEE.pdf](solution/Z_and_t-Tests/SE04_IEEE.pdf) |
+| **SM01** | Medium | Inverse Normal Quantiles, Statistical Power & Unbalanced Two-Sample Z-Test | [SM01_IEEE.pdf](solution/Z_and_t-Tests/SM01_IEEE.pdf) |
+| **SM02** | Medium | Exact Student-t CDF via Incomplete Beta: Pooled vs. Welch t-Test & 95% CI | [SM02_IEEE.pdf](solution/Z_and_t-Tests/SM02_IEEE.pdf) |
+| **SM03** | Medium | TOST Equivalence Testing (Two One-Sided Welch t-Tests) vs. NHST | [SM03_IEEE.pdf](solution/Z_and_t-Tests/SM03_IEEE.pdf) |
+| **SH01** | Hard | Non-Central Student-t: Exact Power Analysis & Minimum Sample Size | [SH01_IEEE.pdf](solution/Z_and_t-Tests/SH01_IEEE.pdf) |
+| **SH02** | Hard | Yuen's Trimmed t-Test & Winsorized Variance vs. Student-t & Welch-t | [SH02_IEEE.pdf](solution/Z_and_t-Tests/SH02_IEEE.pdf) |
+| **SH03** | Hard | Group-Sequential Z-Test: Pocock, O'Brien-Fleming & Naive Peeking Inflation | [SH03_IEEE.pdf](solution/Z_and_t-Tests/SH03_IEEE.pdf) |
+
+</details>
+
+### Complete Runtime Table — All 230 Problems (10× Benchmark, in seconds)
 
 | Category | Code | Difficulty | Problem | Python 3 Peak (s) | Rust Peak (s) | Speedup | Python 3 Total 16t (s) | Rust Total 16t (s) | Solutions |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
@@ -652,3 +671,13 @@ Complete, verified solutions for all **220 competitive programming problems** (3
 | Wavelet | **FH13** | Hard | Continuous Morlet Wavelet Scalogram (CWT via FFT) | `0.0813` | `0.0129` | `6.3×` | `0.718` | `0.188` | [PY](solution/Wavelet/FH13_solution.py) · [RS](solution/Wavelet/FH13_solution.rs) · [IEEE](solution/Wavelet/FH13_IEEE.pdf) |
 | Wavelet | **FH18** | Hard | Multi-Level Periodic Daubechies-6 (db3) DWT | `0.0414` | `0.0162` | `2.6×` | `0.582` | `0.224` | [PY](solution/Wavelet/FH18_solution.py) · [RS](solution/Wavelet/FH18_solution.rs) · [IEEE](solution/Wavelet/FH18_IEEE.pdf) |
 | Wavelet | **XH19** | Hard | 2D Separable Orthogonal Daubechies-6 (db3) Periodic DWT | `0.0325` | `0.0097` | `3.3×` | `0.426` | `0.122` | [PY](solution/Wavelet/XH19_solution.py) · [RS](solution/Wavelet/XH19_solution.rs) · [IEEE](solution/Wavelet/XH19_IEEE.pdf) |
+| Z & t-Tests | **SE01** | Easy | Z-Score Standardization, 68–95–99.7 Bands & Extreme-Value Outlier Detector | `0.0277` | `0.0054` | `5.1×` | `0.363` | `0.078` | [PY](solution/Z_and_t-Tests/SE01_solution.py) · [RS](solution/Z_and_t-Tests/SE01_solution.rs) · [IEEE](solution/Z_and_t-Tests/SE01_IEEE.pdf) |
+| Z & t-Tests | **SE02** | Easy | Standard Normal CDF Φ(z), Tail Probabilities & Z-Test Decision | `0.0283` | `0.0065` | `4.3×` | `0.350` | `0.080` | [PY](solution/Z_and_t-Tests/SE02_solution.py) · [RS](solution/Z_and_t-Tests/SE02_solution.rs) · [IEEE](solution/Z_and_t-Tests/SE02_IEEE.pdf) |
+| Z & t-Tests | **SE03** | Easy | One-Sample & Paired Student's t-Test with Cohen's d | `0.0245` | `0.0052` | `4.7×` | `0.345` | `0.078` | [PY](solution/Z_and_t-Tests/SE03_solution.py) · [RS](solution/Z_and_t-Tests/SE03_solution.rs) · [IEEE](solution/Z_and_t-Tests/SE03_IEEE.pdf) |
+| Z & t-Tests | **SE04** | Easy | Pooled Student's t vs. Welch's t & Welch–Satterthwaite Degrees of Freedom | `0.0245` | `0.0051` | `4.8×` | `0.346` | `0.078` | [PY](solution/Z_and_t-Tests/SE04_solution.py) · [RS](solution/Z_and_t-Tests/SE04_solution.rs) · [IEEE](solution/Z_and_t-Tests/SE04_IEEE.pdf) |
+| Z & t-Tests | **SM01** | Medium | Inverse Normal Quantiles, Statistical Power & Unbalanced Two-Sample Z-Test | `0.0243` | `0.0059` | `4.1×` | `0.352` | `0.079` | [PY](solution/Z_and_t-Tests/SM01_solution.py) · [RS](solution/Z_and_t-Tests/SM01_solution.rs) · [IEEE](solution/Z_and_t-Tests/SM01_IEEE.pdf) |
+| Z & t-Tests | **SM02** | Medium | Exact Student-t CDF via Incomplete Beta: Pooled vs. Welch t-Test & 95% CI | `0.0233` | `0.0054` | `4.3×` | `0.359` | `0.078` | [PY](solution/Z_and_t-Tests/SM02_solution.py) · [RS](solution/Z_and_t-Tests/SM02_solution.rs) · [IEEE](solution/Z_and_t-Tests/SM02_IEEE.pdf) |
+| Z & t-Tests | **SM03** | Medium | TOST Equivalence Testing (Two One-Sided Welch t-Tests) vs. NHST | `0.0229` | `0.0050` | `4.5×` | `0.360` | `0.077` | [PY](solution/Z_and_t-Tests/SM03_solution.py) · [RS](solution/Z_and_t-Tests/SM03_solution.rs) · [IEEE](solution/Z_and_t-Tests/SM03_IEEE.pdf) |
+| Z & t-Tests | **SH01** | Hard | Non-Central Student-t: Exact Power Analysis & Minimum Sample Size | `0.0240` | `0.0051` | `4.7×` | `0.371` | `0.079` | [PY](solution/Z_and_t-Tests/SH01_solution.py) · [RS](solution/Z_and_t-Tests/SH01_solution.rs) · [IEEE](solution/Z_and_t-Tests/SH01_IEEE.pdf) |
+| Z & t-Tests | **SH02** | Hard | Yuen's Trimmed t-Test & Winsorized Variance vs. Student-t & Welch-t | `0.0290` | `0.0059` | `5.0×` | `0.367` | `0.081` | [PY](solution/Z_and_t-Tests/SH02_solution.py) · [RS](solution/Z_and_t-Tests/SH02_solution.rs) · [IEEE](solution/Z_and_t-Tests/SH02_IEEE.pdf) |
+| Z & t-Tests | **SH03** | Hard | Group-Sequential Z-Test: Pocock, O'Brien-Fleming & Naive Peeking Inflation | `0.0300` | `0.0052` | `5.7×` | `0.390` | `0.080` | [PY](solution/Z_and_t-Tests/SH03_solution.py) · [RS](solution/Z_and_t-Tests/SH03_solution.rs) · [IEEE](solution/Z_and_t-Tests/SH03_IEEE.pdf) |
